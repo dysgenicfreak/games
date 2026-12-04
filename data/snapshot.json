@@ -1,0 +1,7284 @@
+{
+  "version": 1,
+  "wikidataCheckedAt": "2026-12-02T00:47:06.733Z",
+  "steamCheckedAt": "2026-12-02T00:48:23.628Z",
+  "igdbCheckedAt": null,
+  "metadata": {
+    "half-life": {
+      "qid": "Q279744",
+      "title": "Half-Life",
+      "revision": 2569872599,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [
+        70
+      ],
+      "igdb": {
+        "slug": "half-life",
+        "id": 231
+      },
+      "developers": [
+        "Valve Corporation"
+      ]
+    },
+    "hollow-knight": {
+      "qid": "Q29300592",
+      "title": "Hollow Knight",
+      "revision": 2567887873,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        367520
+      ],
+      "igdb": {
+        "slug": "hollow-knight",
+        "id": 14593
+      },
+      "developers": [
+        "Team Cherry"
+      ]
+    },
+    "bg3": {
+      "qid": "Q64441774",
+      "title": "Baldur's Gate 3",
+      "revision": 2573949215,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        1086940
+      ],
+      "igdb": {
+        "slug": "baldurs-gate-iii",
+        "id": 119171
+      },
+      "developers": [
+        "Larian Studios"
+      ]
+    },
+    "hades": {
+      "qid": "Q59756366",
+      "title": "Hades",
+      "revision": 2567426064,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1145360
+      ],
+      "igdb": {
+        "slug": "hades--1",
+        "id": 113112
+      },
+      "developers": [
+        "Supergiant Games"
+      ]
+    },
+    "re4": {
+      "qid": "Q275950",
+      "title": "Resident Evil 4",
+      "revision": 2573271563,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        254700
+      ],
+      "igdb": {
+        "slug": "resident-evil-4",
+        "id": 974
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "celeste": {
+      "qid": "Q28451532",
+      "title": "Celeste",
+      "revision": 2572066254,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        504230
+      ],
+      "igdb": {
+        "slug": "celeste",
+        "id": 26226
+      },
+      "developers": [
+        "Maddy Makes Games"
+      ]
+    },
+    "elden-ring": {
+      "qid": "Q64826862",
+      "title": "Elden Ring",
+      "revision": 2576278598,
+      "year": 2022,
+      "stage": null,
+      "steamIds": [
+        1245620
+      ],
+      "igdb": {
+        "slug": "elden-ring",
+        "id": 119133
+      },
+      "developers": [
+        "FromSoftware"
+      ]
+    },
+    "portal": {
+      "qid": "Q274897",
+      "title": "Portal",
+      "revision": 2569872691,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        400
+      ],
+      "igdb": {
+        "slug": "portal",
+        "id": 71
+      },
+      "developers": [
+        "Valve Corporation"
+      ]
+    },
+    "the-witness": {
+      "qid": "Q1711359",
+      "title": "The Witness",
+      "revision": 2569265211,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        210970
+      ],
+      "igdb": {
+        "slug": "the-witness",
+        "id": 5601
+      },
+      "developers": [
+        "Thekla"
+      ]
+    },
+    "outer-wilds": {
+      "qid": "Q19631660",
+      "title": "Outer Wilds",
+      "revision": 2574123460,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        753640
+      ],
+      "igdb": {
+        "slug": "outer-wilds",
+        "id": 11737
+      },
+      "developers": [
+        "Mobius Digital"
+      ]
+    },
+    "dishonored": {
+      "qid": "Q323264",
+      "title": "Dishonored",
+      "revision": 2569106730,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        205100
+      ],
+      "igdb": {
+        "slug": "dishonored",
+        "id": 533
+      },
+      "developers": [
+        "Arkane Studios"
+      ]
+    },
+    "stardew": {
+      "qid": "Q23013817",
+      "title": "Stardew Valley",
+      "revision": 2569975509,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        413150
+      ],
+      "igdb": {
+        "slug": "stardew-valley",
+        "id": 17000
+      },
+      "developers": [
+        "ConcernedApe LLC",
+        "Eric Barone"
+      ]
+    },
+    "half-life-2": {
+      "qid": "Q193581",
+      "title": "Half-Life 2",
+      "revision": 2569872641,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        220
+      ],
+      "igdb": {
+        "slug": "half-life-2",
+        "id": 233
+      },
+      "developers": [
+        "Valve Corporation"
+      ]
+    },
+    "doom": {
+      "qid": "Q189784",
+      "title": "Doom",
+      "revision": 2576453338,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [
+        2280
+      ],
+      "igdb": {
+        "slug": "doom",
+        "id": 673
+      },
+      "developers": [
+        "id Software"
+      ]
+    },
+    "quake": {
+      "qid": "Q217423",
+      "title": "Quake",
+      "revision": 2576452880,
+      "year": 1996,
+      "stage": null,
+      "steamIds": [
+        2310
+      ],
+      "igdb": {
+        "slug": "quake",
+        "id": 333
+      },
+      "developers": [
+        "id Software",
+        "Nightdive Studios"
+      ]
+    },
+    "bioshock": {
+      "qid": "Q57270",
+      "title": "BioShock",
+      "revision": 2573628092,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        7670
+      ],
+      "igdb": {
+        "slug": "bioshock",
+        "id": 20
+      },
+      "developers": [
+        "Irrational Games"
+      ]
+    },
+    "deus-ex": {
+      "qid": "Q644793",
+      "title": "Deus Ex",
+      "revision": 2569262447,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [
+        6910
+      ],
+      "igdb": {
+        "slug": "deus-ex",
+        "id": 41
+      },
+      "developers": [
+        "Ion Storm"
+      ]
+    },
+    "system-shock-2": {
+      "qid": "Q1371495",
+      "title": "System Shock 2",
+      "revision": 2569338201,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [
+        238210
+      ],
+      "igdb": {
+        "slug": "system-shock-2",
+        "id": 22
+      },
+      "developers": [
+        "Irrational Games",
+        "Looking Glass Studios"
+      ]
+    },
+    "doom-eternal": {
+      "qid": "Q55662649",
+      "title": "Doom Eternal",
+      "revision": 2569966395,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        782330
+      ],
+      "igdb": {
+        "slug": "doom-eternal",
+        "id": 103298
+      },
+      "developers": [
+        "id Software"
+      ]
+    },
+    "prey-2017": {
+      "qid": "Q4047343",
+      "title": "Prey",
+      "revision": 2570324025,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        480490
+      ],
+      "igdb": {
+        "slug": "prey--1",
+        "id": 19531
+      },
+      "developers": [
+        "Arkane Studios"
+      ]
+    },
+    "bg2": {
+      "qid": "Q804859",
+      "title": "Baldur's Gate II: Shadows of Amn",
+      "revision": 2569509476,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "baldurs-gate-ii-shadows-of-amn",
+        "id": 6
+      },
+      "developers": [
+        "BioWare"
+      ]
+    },
+    "planescape": {
+      "qid": "Q847638",
+      "title": "Planescape: Torment",
+      "revision": 2569438313,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "planescape-torment",
+        "id": 832
+      },
+      "developers": [
+        "Black Isle Studios"
+      ]
+    },
+    "mass-effect": {
+      "qid": "Q101246186",
+      "title": "Mass Effect Legendary Edition",
+      "revision": 2519382658,
+      "year": 2021,
+      "stage": null,
+      "steamIds": [
+        1328670
+      ],
+      "igdb": {
+        "slug": "mass-effect-legendary-edition",
+        "id": 140839
+      },
+      "developers": [
+        "BioWare"
+      ]
+    },
+    "dao": {
+      "qid": "Q735926",
+      "title": "Dragon Age: Origins",
+      "revision": 2569293226,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        47810
+      ],
+      "igdb": {
+        "slug": "dragon-age-origins",
+        "id": 76
+      },
+      "developers": [
+        "BioWare"
+      ]
+    },
+    "witcher-3": {
+      "qid": "Q4267401",
+      "title": "The Witcher 3: Wild Hunt",
+      "revision": 2576675118,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        292030
+      ],
+      "igdb": {
+        "slug": "the-witcher-3-wild-hunt",
+        "id": 1942
+      },
+      "developers": [
+        "CD Projekt RED"
+      ]
+    },
+    "dark-souls": {
+      "qid": "Q55728812",
+      "title": "Dark Souls: Remastered",
+      "revision": 2572577712,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        570940
+      ],
+      "igdb": {
+        "slug": "dark-souls-remastered",
+        "id": 81085
+      },
+      "developers": [
+        "QLOC"
+      ]
+    },
+    "dark-souls-3": {
+      "qid": "Q20112508",
+      "title": "Dark Souls III",
+      "revision": 2571589556,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        374320
+      ],
+      "igdb": {
+        "slug": "dark-souls-iii",
+        "id": 11133
+      },
+      "developers": [
+        "FromSoftware"
+      ]
+    },
+    "sekiro": {
+      "qid": "Q54906424",
+      "title": "Sekiro: Shadows Die Twice",
+      "revision": 2567425991,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        814380
+      ],
+      "igdb": {
+        "slug": "sekiro-shadows-die-twice",
+        "id": 76882
+      },
+      "developers": [
+        "FromSoftware",
+        "Yoshitaka Suzuki"
+      ]
+    },
+    "new-vegas": {
+      "qid": "Q753749",
+      "title": "Fallout: New Vegas",
+      "revision": 2569999777,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        22380
+      ],
+      "igdb": {
+        "slug": "fallout-new-vegas",
+        "id": 16
+      },
+      "developers": [
+        "Obsidian Entertainment"
+      ]
+    },
+    "morrowind": {
+      "qid": "Q718448",
+      "title": "The Elder Scrolls III: Morrowind",
+      "revision": 2558576806,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        22320
+      ],
+      "igdb": {
+        "slug": "the-elder-scrolls-iii-morrowind",
+        "id": 56
+      },
+      "developers": [
+        "Bethesda Game Studios"
+      ]
+    },
+    "oblivion": {
+      "qid": "Q49607",
+      "title": "The Elder Scrolls IV: Oblivion",
+      "revision": 2568855483,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        22330
+      ],
+      "igdb": {
+        "slug": "the-elder-scrolls-iv-oblivion",
+        "id": 59
+      },
+      "developers": [
+        "Bethesda Game Studios",
+        "Superscape",
+        "4J Studios"
+      ]
+    },
+    "skyrim": {
+      "qid": "Q323862",
+      "title": "The Elder Scrolls V: Skyrim",
+      "revision": 2576652118,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        72850
+      ],
+      "igdb": {
+        "slug": "the-elder-scrolls-v-skyrim",
+        "id": 472
+      },
+      "developers": [
+        "Bethesda Game Studios"
+      ]
+    },
+    "cyberpunk": {
+      "qid": "Q3182559",
+      "title": "Cyberpunk 2077",
+      "revision": 2573155707,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1091500
+      ],
+      "igdb": {
+        "slug": "cyberpunk-2077",
+        "id": 1877
+      },
+      "developers": [
+        "CD Projekt RED"
+      ]
+    },
+    "dos2": {
+      "qid": "Q20899735",
+      "title": "Divinity: Original Sin 2",
+      "revision": 2571682596,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        435150
+      ],
+      "igdb": {
+        "slug": "divinity-original-sin-ii",
+        "id": 11800
+      },
+      "developers": [
+        "Larian Studios"
+      ]
+    },
+    "wrath": {
+      "qid": "Q106795987",
+      "title": "Pathfinder: Wrath of the Righteous",
+      "revision": 2566495872,
+      "year": 2021,
+      "stage": null,
+      "steamIds": [
+        1184370
+      ],
+      "igdb": {
+        "slug": "pathfinder-wrath-of-the-righteous",
+        "id": 127254
+      },
+      "developers": [
+        "Owlcat Games"
+      ]
+    },
+    "starcraft": {
+      "qid": "Q165929",
+      "title": "StarCraft",
+      "revision": 2575157015,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "starcraft",
+        "id": 230
+      },
+      "developers": [
+        "Blizzard Entertainment"
+      ]
+    },
+    "warcraft-3": {
+      "qid": "Q207948",
+      "title": "Warcraft III: Reign of Chaos",
+      "revision": 2568922866,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "warcraft-iii-reign-of-chaos",
+        "id": 132
+      },
+      "developers": [
+        "Blizzard Entertainment"
+      ]
+    },
+    "aoe2": {
+      "qid": "Q63463133",
+      "title": "Age of Empires II: Definitive Edition",
+      "revision": 2574014926,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        813780
+      ],
+      "igdb": {
+        "slug": "age-of-empires-ii-definitive-edition",
+        "id": 55056
+      },
+      "developers": [
+        "Forgotten Empires",
+        "World's Edge",
+        "Tantalus Media",
+        "Wicked Witch Software"
+      ]
+    },
+    "civ": {
+      "qid": "Q2385",
+      "title": "Civilization V",
+      "revision": 2559537377,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        8930
+      ],
+      "igdb": {
+        "slug": "sid-meier-s-civilization-v",
+        "id": 866
+      },
+      "developers": [
+        "Firaxis Games"
+      ]
+    },
+    "xcom2": {
+      "qid": "Q20030150",
+      "title": "XCOM 2",
+      "revision": 2571608970,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        268500
+      ],
+      "igdb": {
+        "slug": "xcom-2",
+        "id": 10919
+      },
+      "developers": [
+        "Firaxis Games",
+        "Feral Interactive"
+      ]
+    },
+    "tw-warhammer": {
+      "qid": "Q105427208",
+      "title": "Total War: Warhammer III",
+      "revision": 2575489154,
+      "year": 2022,
+      "stage": null,
+      "steamIds": [
+        1142710
+      ],
+      "igdb": {
+        "slug": "total-war-warhammer-iii",
+        "id": 143114
+      },
+      "developers": [
+        "Creative Assembly"
+      ]
+    },
+    "tw-warhammer-2": {
+      "qid": "Q29061507",
+      "title": "Total War: Warhammer II",
+      "revision": 2575490185,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        594570
+      ],
+      "igdb": {
+        "slug": "total-war-warhammer-ii",
+        "id": 28028
+      },
+      "developers": [
+        "Creative Assembly"
+      ]
+    },
+    "coh": {
+      "qid": "Q500851",
+      "title": "Company of Heroes",
+      "revision": 2529288716,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        4560,
+        228200
+      ],
+      "igdb": {
+        "slug": "company-of-heroes",
+        "id": 654
+      },
+      "developers": [
+        "Relic Entertainment"
+      ]
+    },
+    "coh-2": {
+      "qid": "Q2096469",
+      "title": "Company of Heroes 2",
+      "revision": 2569822112,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        231430
+      ],
+      "igdb": {
+        "slug": "company-of-heroes-2",
+        "id": 1369
+      },
+      "developers": [
+        "Relic Entertainment"
+      ]
+    },
+    "coh-3": {
+      "qid": "Q107518015",
+      "title": "Company of Heroes 3",
+      "revision": 2546735403,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        1677280
+      ],
+      "igdb": {
+        "slug": "company-of-heroes-3",
+        "id": 156150
+      },
+      "developers": [
+        "Relic Entertainment"
+      ]
+    },
+    "zelda-lttp": {
+      "qid": "Q370055",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "revision": 2576580683,
+      "year": 1991,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-a-link-to-the-past",
+        "id": 1026
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "zelda-oot": {
+      "qid": "Q213911",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "revision": 2576580764,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-ocarina-of-time",
+        "id": 1029
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development",
+        "Nintendo"
+      ]
+    },
+    "super-metroid": {
+      "qid": "Q1194825",
+      "title": "Super Metroid",
+      "revision": 2569260465,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "super-metroid",
+        "id": 1103
+      },
+      "developers": [
+        "Nintendo Research & Development 1"
+      ]
+    },
+    "sotn": {
+      "qid": "Q2007022",
+      "title": "Castlevania: Symphony of the Night",
+      "revision": 2568448417,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "castlevania-symphony-of-the-night",
+        "id": 1128
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "mario-canon": {
+      "qid": "Q853143",
+      "title": "Super Mario World",
+      "revision": 2569882126,
+      "year": 1990,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "super-mario-world",
+        "id": 1070
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "gta-sa": {
+      "qid": "Q83265",
+      "title": "Grand Theft Auto: San Andreas",
+      "revision": 2572511561,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        12120,
+        12250
+      ],
+      "igdb": {
+        "slug": "grand-theft-auto-san-andreas",
+        "id": 732
+      },
+      "developers": [
+        "Rockstar North"
+      ]
+    },
+    "gta-v": {
+      "qid": "Q17452",
+      "title": "Grand Theft Auto V",
+      "revision": 2576201635,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        271590
+      ],
+      "igdb": {
+        "slug": "grand-theft-auto-v",
+        "id": 1020
+      },
+      "developers": [
+        "Rockstar North"
+      ]
+    },
+    "rdr2": {
+      "qid": "Q27438121",
+      "title": "Red Dead Redemption 2",
+      "revision": 2572778431,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        1174180
+      ],
+      "igdb": {
+        "slug": "red-dead-redemption-2",
+        "id": 25076
+      },
+      "developers": [
+        "Rockstar San Diego"
+      ]
+    },
+    "mgs1": {
+      "qid": "Q6582527",
+      "title": "Metal Gear Solid",
+      "revision": 2559936034,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "metal-gear-solid",
+        "id": 375
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "mgs3": {
+      "qid": "Q247935",
+      "title": "Metal Gear Solid 3: Snake Eater",
+      "revision": 2565315375,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        2131650
+      ],
+      "igdb": {
+        "slug": "metal-gear-solid-3-snake-eater",
+        "id": 379
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "botw": {
+      "qid": "Q17185964",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "revision": 2576582319,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-breath-of-the-wild",
+        "id": 7346
+      },
+      "developers": [
+        "Nintendo Entertainment Planning & Development",
+        "Monolith Soft Inc."
+      ]
+    },
+    "sh2": {
+      "qid": "Q752835",
+      "title": "Silent Hill 2",
+      "revision": 2569494407,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "silent-hill-2",
+        "id": 481
+      },
+      "developers": [
+        "Team Silent"
+      ]
+    },
+    "alien-iso": {
+      "qid": "Q15613717",
+      "title": "Alien: Isolation",
+      "revision": 2575813402,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        214490
+      ],
+      "igdb": {
+        "slug": "alien-isolation",
+        "id": 4754
+      },
+      "developers": [
+        "Creative Assembly"
+      ]
+    },
+    "stalker": {
+      "qid": "Q215861",
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "revision": 2569148186,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        4500
+      ],
+      "igdb": {
+        "slug": "s-t-a-l-k-e-r-shadow-of-chernobyl",
+        "id": 320
+      },
+      "developers": [
+        "GSC Game World"
+      ]
+    },
+    "stalker-cop": {
+      "qid": "Q788762",
+      "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+      "revision": 2548905979,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        41700
+      ],
+      "igdb": {
+        "slug": "s-dot-t-a-dot-l-k-dot-e-r-dot-call-of-pripyat",
+        "id": 7605
+      },
+      "developers": [
+        "GSC Game World"
+      ]
+    },
+    "thief": {
+      "qid": "Q931737",
+      "title": "Thief: The Dark Project",
+      "revision": 2569320063,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [
+        211600
+      ],
+      "igdb": {
+        "slug": "thief-the-dark-project",
+        "id": 2
+      },
+      "developers": [
+        "Looking Glass Studios"
+      ]
+    },
+    "grim-fandango": {
+      "qid": "Q107424189",
+      "title": "Grim Fandango Remastered",
+      "revision": 2576104661,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        316790
+      ],
+      "igdb": {
+        "slug": "grim-fandango-remastered",
+        "id": 8682
+      },
+      "developers": []
+    },
+    "kotor": {
+      "qid": "Q725902",
+      "title": "Star Wars: Knights of the Old Republic",
+      "revision": 2569375027,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [
+        32370
+      ],
+      "igdb": {
+        "slug": "star-wars-knights-of-the-old-republic",
+        "id": 116
+      },
+      "developers": [
+        "BioWare"
+      ]
+    },
+    "ff-golden": {
+      "qid": "Q535940",
+      "title": "Final Fantasy VI",
+      "revision": 2568848500,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [
+        382900
+      ],
+      "igdb": {
+        "slug": "final-fantasy-iii--7",
+        "id": 426
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "chrono-trigger": {
+      "qid": "Q761815",
+      "title": "Chrono Trigger",
+      "revision": 2575731321,
+      "year": 1995,
+      "stage": null,
+      "steamIds": [
+        613830
+      ],
+      "igdb": {
+        "slug": "chrono-trigger",
+        "id": 1802
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "persona": {
+      "qid": "Q568609",
+      "title": "Persona 4",
+      "revision": 2568960019,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "persona-4",
+        "id": 9600
+      },
+      "developers": [
+        "Atlus"
+      ]
+    },
+    "counter-strike": {
+      "qid": "Q163628",
+      "title": "Counter-Strike",
+      "revision": 2571394745,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [
+        10
+      ],
+      "igdb": {
+        "slug": "counter-strike",
+        "id": 241
+      },
+      "developers": [
+        "Valve Corporation"
+      ]
+    },
+    "counter-strike-source": {
+      "qid": "Q473673",
+      "title": "Counter-Strike: Source",
+      "revision": 2573917721,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        240
+      ],
+      "igdb": {
+        "slug": "counter-strike-source",
+        "id": 307
+      },
+      "developers": [
+        "Valve Corporation",
+        "Turtle Rock Studios"
+      ]
+    },
+    "minecraft": {
+      "qid": "Q49740",
+      "title": "Minecraft",
+      "revision": 2575398858,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "minecraft-java-edition",
+        "id": 121
+      },
+      "developers": [
+        "Mojang Studios"
+      ]
+    },
+    "half-life-alyx": {
+      "qid": "Q75653574",
+      "title": "Half-Life: Alyx",
+      "revision": 2569872676,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        546560
+      ],
+      "igdb": {
+        "slug": "half-life-alyx",
+        "id": 126098
+      },
+      "developers": [
+        "Valve Corporation"
+      ]
+    },
+    "doom-2016": {
+      "qid": "Q513867",
+      "title": "Doom",
+      "revision": 2570278233,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        379720
+      ],
+      "igdb": null,
+      "developers": [
+        "id Software"
+      ]
+    },
+    "doom-3": {
+      "qid": "Q203310",
+      "title": "Doom 3",
+      "revision": 2565919908,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        9050
+      ],
+      "igdb": {
+        "slug": "doom-3",
+        "id": 280
+      },
+      "developers": [
+        "id Software",
+        "Blizzard Albany"
+      ]
+    },
+    "quake-ii": {
+      "qid": "Q737103",
+      "title": "Quake II",
+      "revision": 2568154688,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [
+        2320
+      ],
+      "igdb": {
+        "slug": "quake-ii",
+        "id": 286
+      },
+      "developers": [
+        "id Software"
+      ]
+    },
+    "unreal": {
+      "qid": "Q588147",
+      "title": "Unreal",
+      "revision": 2568981357,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [
+        13250
+      ],
+      "igdb": {
+        "slug": "unreal",
+        "id": 273
+      },
+      "developers": [
+        "Epic Games"
+      ]
+    },
+    "duke-nukem-3d": {
+      "qid": "Q728061",
+      "title": "Duke Nukem 3D",
+      "revision": 2576451148,
+      "year": 1996,
+      "stage": null,
+      "steamIds": [
+        225140
+      ],
+      "igdb": {
+        "slug": "duke-nukem-3d",
+        "id": 342
+      },
+      "developers": [
+        "3D Realms",
+        "Gearbox Software",
+        "Nerve Software"
+      ]
+    },
+    "wolfenstein-3d-return-to-castle-wolfenstein": {
+      "qid": "Q18940",
+      "title": "Wolfenstein 3D",
+      "revision": 2573647011,
+      "year": 1992,
+      "stage": null,
+      "steamIds": [
+        2270
+      ],
+      "igdb": {
+        "slug": "wolfenstein-3d",
+        "id": 284
+      },
+      "developers": [
+        "Raven Software"
+      ]
+    },
+    "serious-sam-the-second-encounter": {
+      "qid": "Q840206",
+      "title": "Serious Sam: The Second Encounter",
+      "revision": 2569244151,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        41060
+      ],
+      "igdb": {
+        "slug": "serious-sam-the-second-encounter",
+        "id": 858
+      },
+      "developers": [
+        "Croteam"
+      ]
+    },
+    "painkiller": {
+      "qid": "Q939447",
+      "title": "Painkiller",
+      "revision": 2549453141,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        3200
+      ],
+      "igdb": {
+        "slug": "painkiller",
+        "id": 828
+      },
+      "developers": [
+        "People Can Fly"
+      ]
+    },
+    "halo-combat-evolved-master-chief-collection": {
+      "qid": "Q276217",
+      "title": "Halo: Combat Evolved",
+      "revision": 2558473291,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "halo-combat-evolved",
+        "id": 740
+      },
+      "developers": [
+        "Bungie"
+      ]
+    },
+    "call-of-duty-4-modern-warfare": {
+      "qid": "Q76255",
+      "title": "Call of Duty 4: Modern Warfare",
+      "revision": 2568951176,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        7940
+      ],
+      "igdb": {
+        "slug": "call-of-duty-4-modern-warfare",
+        "id": 623
+      },
+      "developers": [
+        "Infinity Ward"
+      ]
+    },
+    "crysis": {
+      "qid": "Q237484",
+      "title": "Crysis",
+      "revision": 2565817126,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        17300
+      ],
+      "igdb": {
+        "slug": "crysis",
+        "id": 296
+      },
+      "developers": [
+        "Crytek"
+      ]
+    },
+    "far-cry-3": {
+      "qid": "Q796529",
+      "title": "Far Cry 3",
+      "revision": 2569552579,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        220240
+      ],
+      "igdb": {
+        "slug": "far-cry-3",
+        "id": 529
+      },
+      "developers": [
+        "Massive Entertainment",
+        "Ubisoft Shanghai",
+        "Red Storm Entertainment"
+      ]
+    },
+    "titanfall-2": {
+      "qid": "Q24044813",
+      "title": "Titanfall 2",
+      "revision": 2558802160,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        1237970
+      ],
+      "igdb": {
+        "slug": "titanfall-2",
+        "id": 17447
+      },
+      "developers": [
+        "Respawn Entertainment"
+      ]
+    },
+    "metro-2033-metro-last-light": {
+      "qid": "Q162751",
+      "title": "Metro 2033",
+      "revision": 2558392836,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        43110
+      ],
+      "igdb": {
+        "slug": "metro-2033",
+        "id": 495
+      },
+      "developers": [
+        "4A Games"
+      ]
+    },
+    "metro-exodus": {
+      "qid": "Q30238508",
+      "title": "Metro Exodus",
+      "revision": 2567670098,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        412020
+      ],
+      "igdb": {
+        "slug": "metro-exodus",
+        "id": 37016
+      },
+      "developers": [
+        "4A Games"
+      ]
+    },
+    "black-mesa": {
+      "qid": "Q211229",
+      "title": "Black Mesa",
+      "revision": 2567426365,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        362890
+      ],
+      "igdb": {
+        "slug": "black-mesa",
+        "id": 6739
+      },
+      "developers": [
+        "Crowbar Collective"
+      ]
+    },
+    "borderlands-2": {
+      "qid": "Q893422",
+      "title": "Borderlands 2",
+      "revision": 2576444789,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        49520
+      ],
+      "igdb": {
+        "slug": "borderlands-2",
+        "id": 1011
+      },
+      "developers": [
+        "Gearbox Software"
+      ]
+    },
+    "mirror-s-edge": {
+      "qid": "Q526350",
+      "title": "Mirror's Edge",
+      "revision": 2558571423,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        17410
+      ],
+      "igdb": {
+        "slug": "mirror-s-edge",
+        "id": 1051
+      },
+      "developers": [
+        "DICE"
+      ]
+    },
+    "goldeneye-007": {
+      "qid": "Q369086",
+      "title": "GoldenEye 007",
+      "revision": 2568144904,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "goldeneye-007",
+        "id": 1638
+      },
+      "developers": [
+        "Rare Ltd."
+      ]
+    },
+    "perfect-dark": {
+      "qid": "Q1408723",
+      "title": "Perfect Dark",
+      "revision": 2569254172,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "perfect-dark",
+        "id": 1463
+      },
+      "developers": [
+        "Rare Ltd."
+      ]
+    },
+    "dusk": {
+      "qid": "Q30599476",
+      "title": "Dusk",
+      "revision": 2572294659,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        519860
+      ],
+      "igdb": {
+        "slug": "dusk",
+        "id": 25260
+      },
+      "developers": [
+        "David Szymanski"
+      ]
+    },
+    "ultrakill": {
+      "qid": "Q107921253",
+      "title": "Ultrakill",
+      "revision": 2575026802,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1229490
+      ],
+      "igdb": {
+        "slug": "ultrakill",
+        "id": 124333
+      },
+      "developers": [
+        "Arsi Patala"
+      ]
+    },
+    "star-wars-jedi-knight-ii-jedi-academy": {
+      "qid": "Q55298",
+      "title": "Star Wars Jedi Knight II: Jedi Outcast",
+      "revision": 2568906652,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        6030
+      ],
+      "igdb": {
+        "slug": "star-wars-jedi-knight-ii-jedi-outcast",
+        "id": 152
+      },
+      "developers": [
+        "Raven Software"
+      ]
+    },
+    "timesplitters-2": {
+      "qid": "Q282008",
+      "title": "TimeSplitters 2",
+      "revision": 2569177711,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "timesplitters-2",
+        "id": 2143
+      },
+      "developers": [
+        "Crytek UK"
+      ]
+    },
+    "f-e-a-r": {
+      "qid": "Q817163",
+      "title": "F.E.A.R.",
+      "revision": 2576389256,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        21090
+      ],
+      "igdb": {
+        "slug": "f-e-a-r",
+        "id": 517
+      },
+      "developers": [
+        "Monolith Productions"
+      ]
+    },
+    "deus-ex-human-revolution": {
+      "qid": "Q642107",
+      "title": "Deus Ex: Human Revolution",
+      "revision": 2569286644,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        28050
+      ],
+      "igdb": {
+        "slug": "deus-ex-human-revolution",
+        "id": 43
+      },
+      "developers": [
+        "Eidos Montreal"
+      ]
+    },
+    "system-shock-2023-remake": {
+      "qid": "Q26206438",
+      "title": "System Shock",
+      "revision": 2569747134,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        482400
+      ],
+      "igdb": {
+        "slug": "system-shock--1",
+        "id": 18375
+      },
+      "developers": [
+        "Nightdive Studios"
+      ]
+    },
+    "baldur-s-gate-enhanced-edition": {
+      "qid": "Q5242331",
+      "title": "Baldur's Gate: Enhanced Edition",
+      "revision": 2558793351,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        228280
+      ],
+      "igdb": {
+        "slug": "baldur-s-gate-enhanced-edition",
+        "id": 1880
+      },
+      "developers": [
+        "Beamdog"
+      ]
+    },
+    "icewind-dale-enhanced-edition": {
+      "qid": "Q19636615",
+      "title": "Icewind Dale: Enhanced Edition",
+      "revision": 2574362440,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        321800
+      ],
+      "igdb": {
+        "slug": "icewind-dale-enhanced-edition",
+        "id": 36240
+      },
+      "developers": [
+        "Beamdog"
+      ]
+    },
+    "neverwinter-nights-2-mask-of-the-betrayer": {
+      "qid": "Q629577",
+      "title": "Neverwinter Nights 2",
+      "revision": 2569440048,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        2760
+      ],
+      "igdb": {
+        "slug": "neverwinter-nights-2",
+        "id": 214
+      },
+      "developers": [
+        "Obsidian Entertainment"
+      ]
+    },
+    "fallout": {
+      "qid": "Q60102",
+      "title": "Fallout",
+      "revision": 2569999704,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [
+        38400
+      ],
+      "igdb": {
+        "slug": "fallout-a-post-nuclear-role-playing-game",
+        "id": 13
+      },
+      "developers": [
+        "Black Isle Studios"
+      ]
+    },
+    "fallout-2": {
+      "qid": "Q910938",
+      "title": "Fallout 2",
+      "revision": 2569999817,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [
+        38410
+      ],
+      "igdb": {
+        "slug": "fallout-2",
+        "id": 14
+      },
+      "developers": [
+        "Black Isle Studios"
+      ]
+    },
+    "fallout-3": {
+      "qid": "Q221164",
+      "title": "Fallout 3",
+      "revision": 2575282870,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        22300
+      ],
+      "igdb": {
+        "slug": "fallout-3",
+        "id": 15
+      },
+      "developers": [
+        "Bethesda Game Studios"
+      ]
+    },
+    "fallout-4": {
+      "qid": "Q10493813",
+      "title": "Fallout 4",
+      "revision": 2570261567,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        377160
+      ],
+      "igdb": {
+        "slug": "fallout-4",
+        "id": 9630
+      },
+      "developers": [
+        "Bethesda Game Studios"
+      ]
+    },
+    "the-witcher-enhanced-edition": {
+      "qid": "Q287637",
+      "title": "The Witcher",
+      "revision": 2569151289,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-witcher",
+        "id": 80
+      },
+      "developers": [
+        "CD Projekt RED"
+      ]
+    },
+    "the-witcher-2-assassins-of-kings": {
+      "qid": "Q917272",
+      "title": "The Witcher 2: Assassins of Kings",
+      "revision": 2575735013,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        20920
+      ],
+      "igdb": {
+        "slug": "the-witcher-2-assassins-of-kings",
+        "id": 478
+      },
+      "developers": [
+        "CD Projekt RED"
+      ]
+    },
+    "star-wars-kotor-ii-the-sith-lords": {
+      "qid": "Q74669",
+      "title": "Star Wars Knights of the Old Republic II: The Sith Lords",
+      "revision": 2569002463,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        208580
+      ],
+      "igdb": {
+        "slug": "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+        "id": 118
+      },
+      "developers": [
+        "Obsidian Entertainment",
+        "Roger Cruz"
+      ]
+    },
+    "vampire-the-masquerade-bloodlines": {
+      "qid": "Q1755927",
+      "title": "Vampire: The Masquerade – Bloodlines",
+      "revision": 2569527237,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        2600
+      ],
+      "igdb": {
+        "slug": "vampire-the-masquerade-bloodlines",
+        "id": 11
+      },
+      "developers": [
+        "Troika Games"
+      ]
+    },
+    "arcanum-of-steamworks-and-magick-obscura": {
+      "qid": "Q631704",
+      "title": "Arcanum: Of Steamworks and Magick Obscura",
+      "revision": 2569242270,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [
+        500810
+      ],
+      "igdb": {
+        "slug": "arcanum-of-steamworks-and-magick-obscura",
+        "id": 255
+      },
+      "developers": [
+        "Troika Games"
+      ]
+    },
+    "gothic-ii-night-of-the-raven": {
+      "qid": "Q2662055",
+      "title": "Gothic II: Night of the Raven",
+      "revision": 2569750685,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "gothic-ii-the-night-of-the-raven--1",
+        "id": 2481
+      },
+      "developers": [
+        "Piranha Bytes"
+      ]
+    },
+    "pillars-of-eternity": {
+      "qid": "Q2617930",
+      "title": "Pillars of Eternity",
+      "revision": 2574912044,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        291650
+      ],
+      "igdb": {
+        "slug": "pillars-of-eternity",
+        "id": 1593
+      },
+      "developers": [
+        "Obsidian Entertainment"
+      ]
+    },
+    "pathfinder-kingmaker": {
+      "qid": "Q39059386",
+      "title": "Pathfinder: Kingmaker",
+      "revision": 2553703906,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        640820
+      ],
+      "igdb": {
+        "slug": "pathfinder-kingmaker",
+        "id": 36929
+      },
+      "developers": [
+        "Owlcat Games"
+      ]
+    },
+    "underrail": {
+      "qid": "Q18758128",
+      "title": "Underrail",
+      "revision": 2571708616,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        250520
+      ],
+      "igdb": {
+        "slug": "underrail",
+        "id": 16657
+      },
+      "developers": []
+    },
+    "wizardry-8": {
+      "qid": "Q2026848",
+      "title": "Wizardry 8",
+      "revision": 2569559500,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [
+        245450
+      ],
+      "igdb": {
+        "slug": "wizardry-8",
+        "id": 939
+      },
+      "developers": [
+        "Sir-Tech"
+      ]
+    },
+    "kingdom-come-deliverance": {
+      "qid": "Q15408545",
+      "title": "Kingdom Come: Deliverance",
+      "revision": 2574890605,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        379430
+      ],
+      "igdb": {
+        "slug": "kingdom-come-deliverance",
+        "id": 4843
+      },
+      "developers": [
+        "Warhorse Studios"
+      ]
+    },
+    "kingdom-come-deliverance-ii": {
+      "qid": "Q125430996",
+      "title": "Kingdom Come: Deliverance II",
+      "revision": 2574014334,
+      "year": 2025,
+      "stage": null,
+      "steamIds": [
+        1771300
+      ],
+      "igdb": {
+        "slug": "kingdom-come-deliverance-ii",
+        "id": 298526
+      },
+      "developers": [
+        "Warhorse Studios"
+      ]
+    },
+    "mount-blade-warband-bannerlord": {
+      "qid": "Q2666353",
+      "title": "Mount & Blade: Warband",
+      "revision": 2569775008,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        48700
+      ],
+      "igdb": {
+        "slug": "mount-blade-warband",
+        "id": 2025
+      },
+      "developers": [
+        "TaleWorlds Entertainment"
+      ]
+    },
+    "sid-meier-s-civilization-iv": {
+      "qid": "Q2377",
+      "title": "Civilization IV",
+      "revision": 2553609252,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        3900
+      ],
+      "igdb": {
+        "slug": "sid-meier-s-civilization-iv",
+        "id": 293
+      },
+      "developers": [
+        "Firaxis Games",
+        "Soren Johnson"
+      ]
+    },
+    "sid-meier-s-alpha-centauri": {
+      "qid": "Q372412",
+      "title": "Sid Meier's Alpha Centauri",
+      "revision": 2568924304,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [
+        2204130
+      ],
+      "igdb": {
+        "slug": "sid-meier-s-alpha-centauri",
+        "id": 863
+      },
+      "developers": [
+        "Firaxis Games"
+      ]
+    },
+    "master-of-orion-ii": {
+      "qid": "Q2493744",
+      "title": "Master of Orion II: Battle at Antares",
+      "revision": 2570057064,
+      "year": 1996,
+      "stage": null,
+      "steamIds": [
+        410980
+      ],
+      "igdb": {
+        "slug": "master-of-orion-ii-battle-at-antares",
+        "id": 68
+      },
+      "developers": [
+        "Simtex"
+      ]
+    },
+    "rome-total-war-medieval-ii-total-war": {
+      "qid": "Q471803",
+      "title": "Rome: Total War",
+      "revision": 2569208874,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        4760
+      ],
+      "igdb": {
+        "slug": "rome-total-war",
+        "id": 438
+      },
+      "developers": [
+        "Creative Assembly",
+        "Feral Interactive"
+      ]
+    },
+    "total-war-shogun-2": {
+      "qid": "Q754403",
+      "title": "Total War: Shogun 2",
+      "revision": 2569598619,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        34330
+      ],
+      "igdb": {
+        "slug": "total-war-shogun-2",
+        "id": 432
+      },
+      "developers": [
+        "Creative Assembly"
+      ]
+    },
+    "starcraft-ii-campaigns": {
+      "qid": "Q239288",
+      "title": "StarCraft II: Wings of Liberty",
+      "revision": 2549618909,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "starcraft-ii-wings-of-liberty",
+        "id": 239
+      },
+      "developers": [
+        "Blizzard Entertainment"
+      ]
+    },
+    "command-conquer-red-alert-2-yuri-s-revenge": {
+      "qid": "Q684904",
+      "title": "Command & Conquer: Red Alert 2",
+      "revision": 2569381782,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [
+        2229850
+      ],
+      "igdb": {
+        "slug": "command-conquer-red-alert-2",
+        "id": 245
+      },
+      "developers": [
+        "Westwood Studios"
+      ]
+    },
+    "command-conquer-generals-zero-hour": {
+      "qid": "Q1069497",
+      "title": "Command & Conquer: Generals – Zero Hour",
+      "revision": 2551699593,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [
+        2732960
+      ],
+      "igdb": {
+        "slug": "command-conquer-generals-zero-hour",
+        "id": 650
+      },
+      "developers": [
+        "Danger Close Games"
+      ]
+    },
+    "supreme-commander": {
+      "qid": "Q728983",
+      "title": "Supreme Commander",
+      "revision": 2537716732,
+      "year": 2007,
+      "stage": null,
+      "steamIds": [
+        9350
+      ],
+      "igdb": {
+        "slug": "supreme-commander",
+        "id": 276
+      },
+      "developers": [
+        "Wargaming Seattle"
+      ]
+    },
+    "homeworld-remastered-collection": {
+      "qid": "Q113579036",
+      "title": "Homeworld Remastered Collection",
+      "revision": 2539699987,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        244160
+      ],
+      "igdb": {
+        "slug": "homeworld-remastered-collection",
+        "id": 8773
+      },
+      "developers": [
+        "Gearbox Software"
+      ]
+    },
+    "warhammer-40-000-dawn-of-war": {
+      "qid": "Q1061708",
+      "title": "Warhammer 40,000: Dawn of War",
+      "revision": 2569331938,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        4570
+      ],
+      "igdb": {
+        "slug": "warhammer-40-000-dawn-of-war",
+        "id": 257
+      },
+      "developers": [
+        "Relic Entertainment"
+      ]
+    },
+    "age-of-mythology": {
+      "qid": "Q271062",
+      "title": "Age of Mythology",
+      "revision": 2558048557,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "age-of-mythology",
+        "id": 324
+      },
+      "developers": [
+        "Ensemble Studios",
+        "SkyBox Labs"
+      ]
+    },
+    "rise-of-nations": {
+      "qid": "Q454621",
+      "title": "Rise of Nations",
+      "revision": 2569051444,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [
+        287450
+      ],
+      "igdb": {
+        "slug": "rise-of-nations",
+        "id": 848
+      },
+      "developers": [
+        "Big Huge Games"
+      ]
+    },
+    "stellaris": {
+      "qid": "Q20829312",
+      "title": "Stellaris",
+      "revision": 2574417709,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        281990
+      ],
+      "igdb": {
+        "slug": "stellaris",
+        "id": 11582
+      },
+      "developers": [
+        "Paradox Development Studio"
+      ]
+    },
+    "crusader-kings-iii": {
+      "qid": "Q71701894",
+      "title": "Crusader Kings III",
+      "revision": 2528806312,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1158310
+      ],
+      "igdb": {
+        "slug": "crusader-kings-iii",
+        "id": 124954
+      },
+      "developers": [
+        "Paradox Development Studio"
+      ]
+    },
+    "europa-universalis-iv": {
+      "qid": "Q2625075",
+      "title": "Europa Universalis IV",
+      "revision": 2569965719,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        236850
+      ],
+      "igdb": {
+        "slug": "europa-universalis-iv",
+        "id": 1904
+      },
+      "developers": [
+        "Paradox Development Studio"
+      ]
+    },
+    "hearts-of-iron-iv": {
+      "qid": "Q15712701",
+      "title": "Hearts of Iron IV",
+      "revision": 2571383667,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        394360
+      ],
+      "igdb": {
+        "slug": "hearts-of-iron-iv",
+        "id": 15894
+      },
+      "developers": [
+        "Paradox Development Studio"
+      ]
+    },
+    "heroes-of-might-and-magic-iii": {
+      "qid": "Q220965",
+      "title": "Heroes of Might and Magic III: The Restoration of Erathia",
+      "revision": 2566691063,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [
+        4921760
+      ],
+      "igdb": {
+        "slug": "heroes-of-might-and-magic-iii-complete",
+        "id": 51820
+      },
+      "developers": [
+        "New World Computing"
+      ]
+    },
+    "ufo-enemy-unknown-x-com": {
+      "qid": "Q1261715",
+      "title": "UFO: Enemy Unknown",
+      "revision": 2567774181,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [
+        7760
+      ],
+      "igdb": {
+        "slug": "x-com-ufo-defense",
+        "id": 24
+      },
+      "developers": [
+        "Mythos Games"
+      ]
+    },
+    "xcom-enemy-unknown": {
+      "qid": "Q26097",
+      "title": "XCOM: Enemy Unknown",
+      "revision": 2568858474,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        200510
+      ],
+      "igdb": {
+        "slug": "xcom-enemy-unknown",
+        "id": 1318
+      },
+      "developers": [
+        "Firaxis Games"
+      ]
+    },
+    "jagged-alliance-2": {
+      "qid": "Q2996015",
+      "title": "Jagged Alliance 2",
+      "revision": 2569834011,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [
+        1620
+      ],
+      "igdb": {
+        "slug": "jagged-alliance-2",
+        "id": 9
+      },
+      "developers": [
+        "Sir-Tech"
+      ]
+    },
+    "battletech": {
+      "qid": "Q21043311",
+      "title": "BattleTech",
+      "revision": 2572005883,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        637090
+      ],
+      "igdb": {
+        "slug": "battletech",
+        "id": 18279
+      },
+      "developers": [
+        "Harebrained Schemes"
+      ]
+    },
+    "the-battle-for-wesnoth": {
+      "qid": "Q214142",
+      "title": "The Battle for Wesnoth",
+      "revision": 2568993052,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        599390
+      ],
+      "igdb": {
+        "slug": "battle-for-wesnoth",
+        "id": 2365
+      },
+      "developers": [
+        "Nils Kneuper"
+      ]
+    },
+    "ori-and-the-blind-forest-ori-and-the-will-of-the-wisps": {
+      "qid": "Q17513672",
+      "title": "Ori and the Blind Forest",
+      "revision": 2571301198,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        261570
+      ],
+      "igdb": {
+        "slug": "ori-and-the-blind-forest",
+        "id": 7344
+      },
+      "developers": [
+        "Moon Studios"
+      ]
+    },
+    "hollow-knight-silksong": {
+      "qid": "Q63294487",
+      "title": "Hollow Knight: Silksong",
+      "revision": 2566937961,
+      "year": 2025,
+      "stage": null,
+      "steamIds": [
+        1030300
+      ],
+      "igdb": {
+        "slug": "hollow-knight-silksong",
+        "id": 115289
+      },
+      "developers": [
+        "Team Cherry"
+      ]
+    },
+    "cuphead": {
+      "qid": "Q18149495",
+      "title": "Cuphead",
+      "revision": 2576096424,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        268910
+      ],
+      "igdb": {
+        "slug": "cuphead",
+        "id": 9061
+      },
+      "developers": [
+        "Studio MDHR"
+      ]
+    },
+    "shovel-knight": {
+      "qid": "Q13427374",
+      "title": "Shovel Knight",
+      "revision": 2575815083,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        589500
+      ],
+      "igdb": {
+        "slug": "shovel-knight",
+        "id": 7444
+      },
+      "developers": [
+        "Yacht Club Games"
+      ]
+    },
+    "rayman-legends-rayman-origins": {
+      "qid": "Q2255492",
+      "title": "Rayman Legends",
+      "revision": 2569939962,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        242550
+      ],
+      "igdb": {
+        "slug": "rayman-legends",
+        "id": 1968
+      },
+      "developers": [
+        "Ubisoft Montpellier"
+      ]
+    },
+    "super-meat-boy": {
+      "qid": "Q1784048",
+      "title": "Super Meat Boy",
+      "revision": 2573017615,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        40800
+      ],
+      "igdb": {
+        "slug": "super-meat-boy",
+        "id": 885
+      },
+      "developers": [
+        "Edmund McMillen"
+      ]
+    },
+    "braid": {
+      "qid": "Q897376",
+      "title": "Braid",
+      "revision": 2573664322,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        26800
+      ],
+      "igdb": {
+        "slug": "braid",
+        "id": 2853
+      },
+      "developers": [
+        "Jonathan Blow"
+      ]
+    },
+    "inside-limbo": {
+      "qid": "Q22019785",
+      "title": "INSIDE",
+      "revision": 2522363711,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        304430
+      ],
+      "igdb": {
+        "slug": "inside",
+        "id": 7342
+      },
+      "developers": [
+        "Playdead"
+      ]
+    },
+    "the-talos-principle": {
+      "qid": "Q18620506",
+      "title": "The Talos Principle",
+      "revision": 2575788627,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        257510
+      ],
+      "igdb": {
+        "slug": "the-talos-principle",
+        "id": 7386
+      },
+      "developers": [
+        "Croteam"
+      ]
+    },
+    "return-of-the-obra-dinn": {
+      "qid": "Q48987695",
+      "title": "Return of the Obra Dinn",
+      "revision": 2520526910,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        653530
+      ],
+      "igdb": {
+        "slug": "return-of-the-obra-dinn",
+        "id": 9643
+      },
+      "developers": [
+        "Lucas Pope"
+      ]
+    },
+    "shadow-of-the-colossus-ico": {
+      "qid": "Q846051",
+      "title": "Shadow of the Colossus",
+      "revision": 2569451485,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "shadow-of-the-colossus",
+        "id": 2207
+      },
+      "developers": [
+        "Team Ico"
+      ]
+    },
+    "metroid-prime": {
+      "qid": "Q1765733",
+      "title": "Metroid Prime",
+      "revision": 2569444081,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "metroid-prime",
+        "id": 1105
+      },
+      "developers": [
+        "Retro Studios"
+      ]
+    },
+    "metroid-dread": {
+      "qid": "Q17006956",
+      "title": "Metroid Dread",
+      "revision": 2576478030,
+      "year": 2021,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "metroid-dread",
+        "id": 15698
+      },
+      "developers": [
+        "Nintendo Entertainment Planning & Development",
+        "MercurySteam"
+      ]
+    },
+    "the-legend-of-zelda-majora-s-mask": {
+      "qid": "Q732943",
+      "title": "The Legend of Zelda: Majora's Mask",
+      "revision": 2576580792,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-majora-s-mask",
+        "id": 1030
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "the-legend-of-zelda-the-wind-waker": {
+      "qid": "Q852563",
+      "title": "The Legend of Zelda: The Wind Waker",
+      "revision": 2576580990,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-the-wind-waker",
+        "id": 1033
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "the-legend-of-zelda-tears-of-the-kingdom": {
+      "qid": "Q64577191",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "revision": 2576582424,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-tears-of-the-kingdom",
+        "id": 119388
+      },
+      "developers": [
+        "Nintendo Entertainment Planning & Development",
+        "Monolith Soft Inc."
+      ]
+    },
+    "blasphemous": {
+      "qid": "Q67317244",
+      "title": "Blasphemous",
+      "revision": 2576429791,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        774361
+      ],
+      "igdb": {
+        "slug": "blasphemous",
+        "id": 26820
+      },
+      "developers": [
+        "The Game Kitchen"
+      ]
+    },
+    "grand-theft-auto-iii": {
+      "qid": "Q149106",
+      "title": "Grand Theft Auto III",
+      "revision": 2576586952,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [
+        12100
+      ],
+      "igdb": {
+        "slug": "grand-theft-auto-iii",
+        "id": 730
+      },
+      "developers": [
+        "Rockstar North"
+      ]
+    },
+    "grand-theft-auto-vice-city": {
+      "qid": "Q94671",
+      "title": "Grand Theft Auto: Vice City",
+      "revision": 2576027735,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        12110
+      ],
+      "igdb": {
+        "slug": "grand-theft-auto-vice-city",
+        "id": 733
+      },
+      "developers": [
+        "Rockstar North"
+      ]
+    },
+    "grand-theft-auto-iv": {
+      "qid": "Q94797",
+      "title": "Grand Theft Auto IV",
+      "revision": 2576027168,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        12210
+      ],
+      "igdb": {
+        "slug": "grand-theft-auto-iv",
+        "id": 731
+      },
+      "developers": [
+        "Rockstar North",
+        "Rockstar Toronto"
+      ]
+    },
+    "red-dead-redemption": {
+      "qid": "Q548203",
+      "title": "Red Dead Redemption",
+      "revision": 2576370039,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        2668510
+      ],
+      "igdb": {
+        "slug": "red-dead-redemption",
+        "id": 434
+      },
+      "developers": [
+        "Rockstar San Diego"
+      ]
+    },
+    "bully": {
+      "qid": "Q822849",
+      "title": "Bully",
+      "revision": 2569588732,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        12200
+      ],
+      "igdb": {
+        "slug": "bully",
+        "id": 2720
+      },
+      "developers": [
+        "Rockstar Vancouver",
+        "Rockstar New England",
+        "Rockstar Toronto"
+      ]
+    },
+    "l-a-noire": {
+      "qid": "Q1129094",
+      "title": "L.A. Noire",
+      "revision": 2572310073,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        110800
+      ],
+      "igdb": {
+        "slug": "l-a-noire",
+        "id": 109
+      },
+      "developers": [
+        "Team Bondi"
+      ]
+    },
+    "mafia-mafia-definitive-edition": {
+      "qid": "Q213217",
+      "title": "Mafia",
+      "revision": 2561390951,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        40990
+      ],
+      "igdb": {
+        "slug": "mafia",
+        "id": 39
+      },
+      "developers": [
+        "2K Czech"
+      ]
+    },
+    "mafia-ii": {
+      "qid": "Q59154",
+      "title": "Mafia II",
+      "revision": 2565343494,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        50130
+      ],
+      "igdb": {
+        "slug": "mafia-ii",
+        "id": 40
+      },
+      "developers": [
+        "2K Czech"
+      ]
+    },
+    "just-cause-2": {
+      "qid": "Q1114167",
+      "title": "Just Cause 2",
+      "revision": 2572987017,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        8190
+      ],
+      "igdb": {
+        "slug": "just-cause-2",
+        "id": 558
+      },
+      "developers": [
+        "Avalanche Studios Group"
+      ]
+    },
+    "saints-row-iv": {
+      "qid": "Q13060351",
+      "title": "Saints Row IV",
+      "revision": 2571462743,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        206420
+      ],
+      "igdb": {
+        "slug": "saints-row-iv",
+        "id": 1981
+      },
+      "developers": [
+        "Volition"
+      ]
+    },
+    "sleeping-dogs": {
+      "qid": "Q960786",
+      "title": "Sleeping Dogs",
+      "revision": 2565346309,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        202170
+      ],
+      "igdb": {
+        "slug": "sleeping-dogs",
+        "id": 1267
+      },
+      "developers": [
+        "United Front Games"
+      ]
+    },
+    "assassin-s-creed-ii": {
+      "qid": "Q211735",
+      "title": "Assassin's Creed II",
+      "revision": 2573210167,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        33230
+      ],
+      "igdb": {
+        "slug": "assassin-s-creed-ii",
+        "id": 127
+      },
+      "developers": [
+        "Ubisoft Montreal"
+      ]
+    },
+    "assassin-s-creed-iv-black-flag": {
+      "qid": "Q6052688",
+      "title": "Assassin's Creed IV: Black Flag",
+      "revision": 2573464021,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        242050
+      ],
+      "igdb": {
+        "slug": "assassins-creed-iv-black-flag",
+        "id": 1970
+      },
+      "developers": [
+        "Ubisoft Montreal",
+        "Ubisoft Annecy",
+        "Ubisoft Romania",
+        "Ubisoft Kyiv",
+        "Ubisoft Montpellier",
+        "Ubisoft Quebec"
+      ]
+    },
+    "middle-earth-shadow-of-mordor": {
+      "qid": "Q15709637",
+      "title": "Middle-earth: Shadow of Mordor",
+      "revision": 2575813746,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        241930
+      ],
+      "igdb": {
+        "slug": "middle-earth-shadow-of-mordor",
+        "id": 3025
+      },
+      "developers": [
+        "Monolith Productions",
+        "Feral Interactive"
+      ]
+    },
+    "dying-light": {
+      "qid": "Q13415292",
+      "title": "Dying Light",
+      "revision": 2573030097,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        239140
+      ],
+      "igdb": {
+        "slug": "dying-light",
+        "id": 3042
+      },
+      "developers": [
+        "Techland"
+      ]
+    },
+    "yakuza-0": {
+      "qid": "Q17634308",
+      "title": "Yakuza 0",
+      "revision": 2571290339,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        638970
+      ],
+      "igdb": {
+        "slug": "yakuza-0",
+        "id": 11397
+      },
+      "developers": [
+        "Sega"
+      ]
+    },
+    "resident-evil-1996-2002-remake": {
+      "qid": "Q1248594",
+      "title": "Resident Evil",
+      "revision": 2559008371,
+      "year": 1996,
+      "stage": null,
+      "steamIds": [
+        4249100
+      ],
+      "igdb": {
+        "slug": "resident-evil-directors-cut",
+        "id": 23377
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "resident-evil-2-2019-remake": {
+      "qid": "Q54920200",
+      "title": "Resident Evil 2",
+      "revision": 2570082580,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        883710
+      ],
+      "igdb": {
+        "slug": "resident-evil-2--1",
+        "id": 19686
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "resident-evil-7-biohazard": {
+      "qid": "Q24577667",
+      "title": "Resident Evil 7: Biohazard",
+      "revision": 2559706732,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        418370
+      ],
+      "igdb": {
+        "slug": "resident-evil-7-biohazard",
+        "id": 19562
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "dead-space-2023-remake": {
+      "qid": "Q107616212",
+      "title": "Dead Space",
+      "revision": 2548890584,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        1693980
+      ],
+      "igdb": {
+        "slug": "dead-space--1",
+        "id": 159119
+      },
+      "developers": [
+        "Motive Studio"
+      ]
+    },
+    "amnesia-the-dark-descent": {
+      "qid": "Q22986",
+      "title": "Amnesia: The Dark Descent",
+      "revision": 2569141664,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        57300
+      ],
+      "igdb": {
+        "slug": "amnesia-the-dark-descent",
+        "id": 111
+      },
+      "developers": [
+        "Frictional Games"
+      ]
+    },
+    "soma": {
+      "qid": "Q15121353",
+      "title": "SOMA",
+      "revision": 2571428727,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        282140
+      ],
+      "igdb": {
+        "slug": "soma",
+        "id": 9727
+      },
+      "developers": [
+        "Frictional Games"
+      ]
+    },
+    "alan-wake-alan-wake-2": {
+      "qid": "Q575505",
+      "title": "Alan Wake",
+      "revision": 2573200858,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [
+        108710
+      ],
+      "igdb": {
+        "slug": "alan-wake",
+        "id": 1062
+      },
+      "developers": [
+        "Remedy Entertainment"
+      ]
+    },
+    "fatal-frame-ii-crimson-butterfly": {
+      "qid": "Q2289776",
+      "title": "Fatal Frame II: Crimson Butterfly",
+      "revision": 2569878430,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "fatal-frame-ii-crimson-butterfly",
+        "id": 5105
+      },
+      "developers": [
+        "Tecmo",
+        "Koei Tecmo Holdings"
+      ]
+    },
+    "darkwood": {
+      "qid": "Q26694917",
+      "title": "Darkwood",
+      "revision": 2572026729,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        274520
+      ],
+      "igdb": {
+        "slug": "darkwood",
+        "id": 17032
+      },
+      "developers": []
+    },
+    "bloodborne": {
+      "qid": "Q17154554",
+      "title": "Bloodborne",
+      "revision": 2564947637,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "bloodborne",
+        "id": 7334
+      },
+      "developers": [
+        "FromSoftware",
+        "Japan Studio"
+      ]
+    },
+    "demon-s-souls-2020-remake": {
+      "qid": "Q96227146",
+      "title": "Demon's Souls",
+      "revision": 2546821822,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "demons-souls",
+        "id": 134606
+      },
+      "developers": [
+        "Bluepoint Games"
+      ]
+    },
+    "dark-souls-ii-scholar-of-the-first-sin": {
+      "qid": "Q3702740",
+      "title": "Dark Souls II",
+      "revision": 2570273106,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        236430
+      ],
+      "igdb": {
+        "slug": "dark-souls-ii",
+        "id": 2368
+      },
+      "developers": [
+        "FromSoftware"
+      ]
+    },
+    "armored-core-vi-fires-of-rubicon": {
+      "qid": "Q115641899",
+      "title": "Armored Core VI: Fires of Rubicon",
+      "revision": 2567426796,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        1888160
+      ],
+      "igdb": {
+        "slug": "armored-core-vi-fires-of-rubicon",
+        "id": 228542
+      },
+      "developers": [
+        "FromSoftware"
+      ]
+    },
+    "nioh-2": {
+      "qid": "Q67482292",
+      "title": "Nioh 2",
+      "revision": 2567630769,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1325200
+      ],
+      "igdb": {
+        "slug": "nioh-2",
+        "id": 103330
+      },
+      "developers": [
+        "Team Ninja"
+      ]
+    },
+    "lies-of-p": {
+      "qid": "Q109820884",
+      "title": "Lies of P",
+      "revision": 2576139645,
+      "year": 2023,
+      "stage": null,
+      "steamIds": [
+        1627720
+      ],
+      "igdb": {
+        "slug": "lies-of-p",
+        "id": 148241
+      },
+      "developers": [
+        "Round 8 Studio"
+      ]
+    },
+    "black-myth-wukong": {
+      "qid": "Q98582386",
+      "title": "Black Myth: Wukong",
+      "revision": 2561946300,
+      "year": 2024,
+      "stage": null,
+      "steamIds": [
+        2358720
+      ],
+      "igdb": {
+        "slug": "black-myth-wukong",
+        "id": 136879
+      },
+      "developers": [
+        "Game Science"
+      ]
+    },
+    "diablo-ii-resurrected": {
+      "qid": "Q105592900",
+      "title": "Diablo II: Resurrected",
+      "revision": 2558056937,
+      "year": 2021,
+      "stage": null,
+      "steamIds": [
+        2536520
+      ],
+      "igdb": {
+        "slug": "diablo-ii-resurrected",
+        "id": 142803
+      },
+      "developers": [
+        "Blizzard Albany",
+        "Blizzard Entertainment"
+      ]
+    },
+    "grim-dawn": {
+      "qid": "Q5609186",
+      "title": "Grim Dawn",
+      "revision": 2570897379,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        219990
+      ],
+      "igdb": {
+        "slug": "grim-dawn",
+        "id": 1907
+      },
+      "developers": [
+        "Crate Entertainment"
+      ]
+    },
+    "titan-quest-anniversary-edition": {
+      "qid": "Q118905576",
+      "title": "Titan Quest Anniversary Edition",
+      "revision": 2550791718,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        475150
+      ],
+      "igdb": {
+        "slug": "titan-quest-anniversary-edition",
+        "id": 32614
+      },
+      "developers": []
+    },
+    "torchlight-ii": {
+      "qid": "Q226805",
+      "title": "Torchlight II",
+      "revision": 2568974031,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        200710
+      ],
+      "igdb": {
+        "slug": "torchlight-ii",
+        "id": 1337
+      },
+      "developers": [
+        "Runic Games"
+      ]
+    },
+    "last-epoch": {
+      "qid": "Q65040605",
+      "title": "Last Epoch",
+      "revision": 2519461821,
+      "year": 2024,
+      "stage": null,
+      "steamIds": [
+        899770
+      ],
+      "igdb": {
+        "slug": "last-epoch",
+        "id": 95118
+      },
+      "developers": []
+    },
+    "monster-hunter-world": {
+      "qid": "Q30252256",
+      "title": "Monster Hunter: World",
+      "revision": 2567426564,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        582010
+      ],
+      "igdb": {
+        "slug": "monster-hunter-world",
+        "id": 36926
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "dragon-s-dogma-dark-arisen": {
+      "qid": "Q3083413",
+      "title": "Dragon's Dogma",
+      "revision": 2576443623,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        367500
+      ],
+      "igdb": {
+        "slug": "dragon-s-dogma",
+        "id": 3968
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "hades-ii": {
+      "qid": "Q115641620",
+      "title": "Hades II",
+      "revision": 2576104724,
+      "year": 2025,
+      "stage": null,
+      "steamIds": [
+        1145350
+      ],
+      "igdb": {
+        "slug": "hades-ii",
+        "id": 228525
+      },
+      "developers": [
+        "Supergiant Games"
+      ]
+    },
+    "max-payne-max-payne-2": {
+      "qid": "Q1175156",
+      "title": "Max Payne",
+      "revision": 2576177228,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [
+        12140
+      ],
+      "igdb": {
+        "slug": "max-payne",
+        "id": 18
+      },
+      "developers": [
+        "Remedy Entertainment"
+      ]
+    },
+    "max-payne-3": {
+      "qid": "Q736040",
+      "title": "Max Payne 3",
+      "revision": 2569961763,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        204100
+      ],
+      "igdb": {
+        "slug": "max-payne-3",
+        "id": 960
+      },
+      "developers": [
+        "Rockstar Vancouver",
+        "Rockstar Studios"
+      ]
+    },
+    "hitman-blood-money": {
+      "qid": "Q239889",
+      "title": "Hitman: Blood Money",
+      "revision": 2569099495,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        6860
+      ],
+      "igdb": {
+        "slug": "hitman-blood-money",
+        "id": 1048
+      },
+      "developers": [
+        "IO Interactive",
+        "Feral Interactive"
+      ]
+    },
+    "hitman-world-of-assassination": {
+      "qid": "Q96216496",
+      "title": "Hitman 3",
+      "revision": 2548919123,
+      "year": 2021,
+      "stage": null,
+      "steamIds": [
+        1659040
+      ],
+      "igdb": {
+        "slug": "hitman-3",
+        "id": 134595
+      },
+      "developers": [
+        "IO Interactive"
+      ]
+    },
+    "splinter-cell-chaos-theory": {
+      "qid": "Q533304",
+      "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+      "revision": 2575731955,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        13570
+      ],
+      "igdb": {
+        "slug": "tom-clancy-s-splinter-cell-chaos-theory",
+        "id": 911
+      },
+      "developers": [
+        "Ubisoft"
+      ]
+    },
+    "metal-gear-solid-2-sons-of-liberty": {
+      "qid": "Q907226",
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "revision": 2569964660,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "metal-gear-solid-2-sons-of-liberty",
+        "id": 376
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "metal-gear-solid-v-the-phantom-pain": {
+      "qid": "Q717600",
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "revision": 2570281576,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        287700
+      ],
+      "igdb": {
+        "slug": "metal-gear-solid-v-the-phantom-pain",
+        "id": 1985
+      },
+      "developers": [
+        "Kojima Productions"
+      ]
+    },
+    "metal-gear-rising-revengeance": {
+      "qid": "Q930345",
+      "title": "Metal Gear Rising: Revengeance",
+      "revision": 2569965531,
+      "year": 2013,
+      "stage": null,
+      "steamIds": [
+        235460
+      ],
+      "igdb": {
+        "slug": "metal-gear-rising-revengeance",
+        "id": 378
+      },
+      "developers": [
+        "PlatinumGames"
+      ]
+    },
+    "batman-arkham-asylum-arkham-city": {
+      "qid": "Q746228",
+      "title": "Batman: Arkham Asylum",
+      "revision": 2573627017,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        35140
+      ],
+      "igdb": {
+        "slug": "batman-arkham-asylum",
+        "id": 500
+      },
+      "developers": [
+        "Rocksteady Studios"
+      ]
+    },
+    "uncharted-2-among-thieves": {
+      "qid": "Q17146",
+      "title": "Uncharted 2: Among Thieves",
+      "revision": 2565828766,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "uncharted-2-among-thieves",
+        "id": 565
+      },
+      "developers": [
+        "Naughty Dog"
+      ]
+    },
+    "uncharted-4-a-thief-s-end": {
+      "qid": "Q16681843",
+      "title": "Uncharted 4: A Thief's End",
+      "revision": 2565828857,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "uncharted-4-a-thief-s-end",
+        "id": 7331
+      },
+      "developers": [
+        "Naughty Dog"
+      ]
+    },
+    "god-of-war-2005": {
+      "qid": "Q817369",
+      "title": "God of War",
+      "revision": 2569284613,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "god-of-war",
+        "id": 549
+      },
+      "developers": [
+        "Santa Monica Studio"
+      ]
+    },
+    "god-of-war-2018": {
+      "qid": "Q18345138",
+      "title": "God of War",
+      "revision": 2566141272,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        1593500
+      ],
+      "igdb": {
+        "slug": "god-of-war--1",
+        "id": 19560
+      },
+      "developers": [
+        "Santa Monica Studio",
+        "Jetpack Interactive"
+      ]
+    },
+    "god-of-war-ragnarok": {
+      "qid": "Q99397916",
+      "title": "God of War Ragnarök",
+      "revision": 2575439906,
+      "year": 2022,
+      "stage": null,
+      "steamIds": [
+        2322010
+      ],
+      "igdb": {
+        "slug": "god-of-war-ragnarok",
+        "id": 112875
+      },
+      "developers": [
+        "Santa Monica Studio",
+        "Jetpack Interactive"
+      ]
+    },
+    "devil-may-cry-3-special-edition": {
+      "qid": "Q112064791",
+      "title": "Devil May Cry 3: Special Edition",
+      "revision": 2569426803,
+      "year": 2006,
+      "stage": null,
+      "steamIds": [
+        6550
+      ],
+      "igdb": {
+        "slug": "devil-may-cry-3-dantes-awakening-special-edition",
+        "id": 20545
+      },
+      "developers": []
+    },
+    "devil-may-cry-5": {
+      "qid": "Q55076932",
+      "title": "Devil May Cry 5",
+      "revision": 2570278871,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        601150
+      ],
+      "igdb": {
+        "slug": "devil-may-cry-5",
+        "id": 76253
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "bayonetta": {
+      "qid": "Q791569",
+      "title": "Bayonetta",
+      "revision": 2573644935,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        460790
+      ],
+      "igdb": {
+        "slug": "bayonetta",
+        "id": 2136
+      },
+      "developers": [
+        "PlatinumGames"
+      ]
+    },
+    "ninja-gaiden-black": {
+      "qid": "Q6043187",
+      "title": "Ninja Gaiden Black",
+      "revision": 2570939344,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "ninja-gaiden-black",
+        "id": 18735
+      },
+      "developers": [
+        "Team Ninja"
+      ]
+    },
+    "nier-automata": {
+      "qid": "Q21078985",
+      "title": "NieR: Automata",
+      "revision": 2576612934,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        524220
+      ],
+      "igdb": {
+        "slug": "nier-automata",
+        "id": 11208
+      },
+      "developers": [
+        "PlatinumGames"
+      ]
+    },
+    "prince-of-persia-the-sands-of-time": {
+      "qid": "Q715292",
+      "title": "Prince of Persia: The Sands of Time",
+      "revision": 2569166033,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [
+        13600
+      ],
+      "igdb": {
+        "slug": "prince-of-persia-the-sands-of-time",
+        "id": 836
+      },
+      "developers": [
+        "Ubisoft Montreal"
+      ]
+    },
+    "tomb-raider-1996-remastered": {
+      "qid": "Q123272433",
+      "title": "Tomb Raider I–III Remastered",
+      "revision": 2572760947,
+      "year": 2024,
+      "stage": null,
+      "steamIds": [
+        2478970
+      ],
+      "igdb": {
+        "slug": "tomb-raider-i-star-ii-star-iii-remastered",
+        "id": 266683
+      },
+      "developers": [
+        "Roger Cruz"
+      ]
+    },
+    "star-wars-jedi-fallen-order": {
+      "qid": "Q55449345",
+      "title": "Star Wars Jedi: Fallen Order",
+      "revision": 2575795984,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        1172380
+      ],
+      "igdb": {
+        "slug": "star-wars-jedi-fallen-order",
+        "id": 74701
+      },
+      "developers": [
+        "Respawn Entertainment",
+        "Criterion Games",
+        "Panic Button"
+      ]
+    },
+    "control": {
+      "qid": "Q54935655",
+      "title": "Control",
+      "revision": 2559642365,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        870780
+      ],
+      "igdb": {
+        "slug": "control",
+        "id": 103329
+      },
+      "developers": [
+        "Remedy Entertainment"
+      ]
+    },
+    "ghost-of-tsushima": {
+      "qid": "Q42564798",
+      "title": "Ghost of Tsushima",
+      "revision": 2569333204,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "ghost-of-tsushima",
+        "id": 75235
+      },
+      "developers": [
+        "Sucker Punch Productions"
+      ]
+    },
+    "marvel-s-spider-man": {
+      "qid": "Q25340029",
+      "title": "Spider-Man",
+      "revision": 2571643988,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [],
+      "igdb": null,
+      "developers": [
+        "Insomniac Games"
+      ]
+    },
+    "star-wars-republic-commando": {
+      "qid": "Q862542",
+      "title": "Star Wars: Republic Commando",
+      "revision": 2569460246,
+      "year": 2005,
+      "stage": null,
+      "steamIds": [
+        6000
+      ],
+      "igdb": {
+        "slug": "star-wars-republic-commando",
+        "id": 148
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "shadow-tactics-blades-of-the-shogun": {
+      "qid": "Q28032616",
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "revision": 2574013311,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        418240
+      ],
+      "igdb": {
+        "slug": "shadow-tactics-blades-of-the-shogun",
+        "id": 19085
+      },
+      "developers": [
+        "Mimimi Productions"
+      ]
+    },
+    "final-fantasy-x": {
+      "qid": "Q223381",
+      "title": "Final Fantasy X",
+      "revision": 2569965454,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "final-fantasy-x",
+        "id": 418
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "final-fantasy-tactics": {
+      "qid": "Q591378",
+      "title": "Final Fantasy Tactics",
+      "revision": 2573454031,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "final-fantasy-tactics",
+        "id": 428
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "dragon-quest-xi-s": {
+      "qid": "Q125554306",
+      "title": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition",
+      "revision": 2553496404,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        1295510
+      ],
+      "igdb": {
+        "slug": "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition",
+        "id": 110069
+      },
+      "developers": [
+        "Square Enix"
+      ]
+    },
+    "chrono-cross": {
+      "qid": "Q1088142",
+      "title": "Chrono Cross",
+      "revision": 2569225224,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "chrono-cross",
+        "id": 1804
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "xenoblade-chronicles-definitive-edition": {
+      "qid": "Q1287714",
+      "title": "Xenoblade Chronicles",
+      "revision": 2576584098,
+      "year": 2010,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "xenoblade-chronicles",
+        "id": 2364
+      },
+      "developers": [
+        "Monolith Soft Inc."
+      ]
+    },
+    "earthbound": {
+      "qid": "Q2529000",
+      "title": "EarthBound",
+      "revision": 2532267195,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "earthbound",
+        "id": 2899
+      },
+      "developers": [
+        "Creatures",
+        "HAL Laboratory"
+      ]
+    },
+    "suikoden-ii": {
+      "qid": "Q3503174",
+      "title": "Suikoden II",
+      "revision": 2570070321,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "suikoden-ii",
+        "id": 1454
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "pokemon-gold-silver-heartgold-soulsilver": {
+      "qid": "Q837346",
+      "title": "Pokémon Gold and Silver",
+      "revision": 2567010433,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "pokemon-gold-version",
+        "id": 1558
+      },
+      "developers": [
+        "Game Freak"
+      ]
+    },
+    "shin-megami-tensei-iii-nocturne": {
+      "qid": "Q1067771",
+      "title": "Shin Megami Tensei III: Nocturne",
+      "revision": 2569396096,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "shin-megami-tensei-nocturne",
+        "id": 9669
+      },
+      "developers": [
+        "Atlus"
+      ]
+    },
+    "valkyria-chronicles": {
+      "qid": "Q1154150",
+      "title": "Valkyria Chronicles",
+      "revision": 2573004416,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        294860
+      ],
+      "igdb": {
+        "slug": "valkyria-chronicles",
+        "id": 7477
+      },
+      "developers": [
+        "Sega Wow"
+      ]
+    },
+    "vagrant-story": {
+      "qid": "Q1536626",
+      "title": "Vagrant Story",
+      "revision": 2569581610,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "vagrant-story",
+        "id": 2216
+      },
+      "developers": [
+        "Square"
+      ]
+    },
+    "terraria": {
+      "qid": "Q332697",
+      "title": "Terraria",
+      "revision": 2562195164,
+      "year": 2011,
+      "stage": null,
+      "steamIds": [
+        105600
+      ],
+      "igdb": {
+        "slug": "terraria",
+        "id": 1879
+      },
+      "developers": [
+        "Engine Software",
+        "505 Games",
+        "Re-Logic"
+      ]
+    },
+    "valheim": {
+      "qid": "Q105100327",
+      "title": "Valheim",
+      "revision": 2568353728,
+      "year": 2026,
+      "stage": null,
+      "steamIds": [
+        892970
+      ],
+      "igdb": {
+        "slug": "valheim",
+        "id": 104967
+      },
+      "developers": [
+        "Iron Gate Studio"
+      ]
+    },
+    "subnautica": {
+      "qid": "Q21039915",
+      "title": "Subnautica",
+      "revision": 2575792060,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        264710
+      ],
+      "igdb": {
+        "slug": "subnautica",
+        "id": 9254
+      },
+      "developers": [
+        "Unknown Worlds Entertainment"
+      ]
+    },
+    "project-zomboid": {
+      "qid": "Q3603390",
+      "title": "Project Zomboid",
+      "revision": 2534118644,
+      "year": 2013,
+      "stage": "early access",
+      "steamIds": [
+        108600
+      ],
+      "igdb": {
+        "slug": "project-zomboid",
+        "id": 3189
+      },
+      "developers": [
+        "The Indie Stone"
+      ]
+    },
+    "satisfactory": {
+      "qid": "Q62049495",
+      "title": "Satisfactory",
+      "revision": 2548918518,
+      "year": 2024,
+      "stage": null,
+      "steamIds": [
+        526870
+      ],
+      "igdb": {
+        "slug": "satisfactory",
+        "id": 90558
+      },
+      "developers": [
+        "Coffee Stain Studios"
+      ]
+    },
+    "factorio": {
+      "qid": "Q16972008",
+      "title": "Factorio",
+      "revision": 2561683443,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        427520
+      ],
+      "igdb": {
+        "slug": "factorio",
+        "id": 7046
+      },
+      "developers": [
+        "Wube Software"
+      ]
+    },
+    "rimworld": {
+      "qid": "Q19581568",
+      "title": "RimWorld",
+      "revision": 2571786475,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        294100
+      ],
+      "igdb": {
+        "slug": "rimworld",
+        "id": 9789
+      },
+      "developers": [
+        "Ludeon Studios"
+      ]
+    },
+    "dwarf-fortress": {
+      "qid": "Q248810",
+      "title": "Dwarf Fortress",
+      "revision": 2576674304,
+      "year": 2022,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "dwarf-fortress",
+        "id": 6341
+      },
+      "developers": [
+        "Tarn Adams"
+      ]
+    },
+    "cities-skylines": {
+      "qid": "Q18149274",
+      "title": "Cities: Skylines",
+      "revision": 2575782875,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        255710
+      ],
+      "igdb": {
+        "slug": "cities-skylines",
+        "id": 9066
+      },
+      "developers": [
+        "Colossal Order"
+      ]
+    },
+    "simcity-2000": {
+      "qid": "Q1767176",
+      "title": "SimCity 2000",
+      "revision": 2570135519,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "simcity-2000",
+        "id": 330
+      },
+      "developers": [
+        "Maxis",
+        "Full Fat"
+      ]
+    },
+    "the-sims-2": {
+      "qid": "Q182771",
+      "title": "The Sims 2",
+      "revision": 2570314107,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        3314070
+      ],
+      "igdb": {
+        "slug": "the-sims-2",
+        "id": 224
+      },
+      "developers": [
+        "Maxis"
+      ]
+    },
+    "openttd-transport-tycoon-deluxe": {
+      "qid": "Q725120",
+      "title": "OpenTTD",
+      "revision": 2518116377,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "openttd",
+        "id": 18074
+      },
+      "developers": [
+        "Ludvig Strigeus"
+      ]
+    },
+    "rollercoaster-tycoon-2": {
+      "qid": "Q928874",
+      "title": "RollerCoaster Tycoon 2",
+      "revision": 2575733608,
+      "year": 2002,
+      "stage": null,
+      "steamIds": [
+        285330
+      ],
+      "igdb": {
+        "slug": "rollercoaster-tycoon-2",
+        "id": 331
+      },
+      "developers": [
+        "Chris Sawyer"
+      ]
+    },
+    "anno-1800": {
+      "qid": "Q52432849",
+      "title": "Anno 1800",
+      "revision": 2572303918,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        916440
+      ],
+      "igdb": {
+        "slug": "anno-1800",
+        "id": 55036
+      },
+      "developers": [
+        "Blue Byte"
+      ]
+    },
+    "frostpunk": {
+      "qid": "Q50356175",
+      "title": "Frostpunk",
+      "revision": 2555236171,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        323190
+      ],
+      "igdb": {
+        "slug": "frostpunk",
+        "id": 23248
+      },
+      "developers": [
+        "11 Bit Studios"
+      ]
+    },
+    "kenshi": {
+      "qid": "Q60770258",
+      "title": "Kenshi",
+      "revision": 2535461867,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        233860
+      ],
+      "igdb": {
+        "slug": "kenshi",
+        "id": 30225
+      },
+      "developers": [
+        "Lo-Fi Games"
+      ]
+    },
+    "the-long-dark": {
+      "qid": "Q18085691",
+      "title": "The Long Dark",
+      "revision": 2561991851,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        305620
+      ],
+      "igdb": {
+        "slug": "the-long-dark",
+        "id": 8347
+      },
+      "developers": [
+        "Hinterland Studio"
+      ]
+    },
+    "euro-truck-simulator-2": {
+      "qid": "Q2632206",
+      "title": "Euro Truck Simulator 2",
+      "revision": 2570487431,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        227300
+      ],
+      "igdb": {
+        "slug": "euro-truck-simulator-2",
+        "id": 3070
+      },
+      "developers": [
+        "SCS Software"
+      ]
+    },
+    "freelancer": {
+      "qid": "Q937066",
+      "title": "Freelancer",
+      "revision": 2575735817,
+      "year": 2003,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "freelancer",
+        "id": 2124
+      },
+      "developers": [
+        "Digital Anvil"
+      ]
+    },
+    "freespace-2": {
+      "qid": "Q1354428",
+      "title": "FreeSpace 2",
+      "revision": 2529315234,
+      "year": 1999,
+      "stage": null,
+      "steamIds": [
+        273620
+      ],
+      "igdb": {
+        "slug": "freespace-2",
+        "id": 722
+      },
+      "developers": [
+        "Volition"
+      ]
+    },
+    "star-wars-tie-fighter": {
+      "qid": "Q55312",
+      "title": "Star Wars: TIE Fighter",
+      "revision": 2576104092,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [
+        355250
+      ],
+      "igdb": {
+        "slug": "star-wars-tie-fighter",
+        "id": 166
+      },
+      "developers": [
+        "Totally Games"
+      ]
+    },
+    "kerbal-space-program": {
+      "qid": "Q1471545",
+      "title": "Kerbal Space Program",
+      "revision": 2569607619,
+      "year": 2015,
+      "stage": null,
+      "steamIds": [
+        220200
+      ],
+      "igdb": {
+        "slug": "kerbal-space-program",
+        "id": 3102
+      },
+      "developers": [
+        "Squad"
+      ]
+    },
+    "microsoft-flight-simulator-2020": {
+      "qid": "Q69523972",
+      "title": "Microsoft Flight Simulator",
+      "revision": 2546980869,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        1250410
+      ],
+      "igdb": {
+        "slug": "microsoft-flight-simulator",
+        "id": 119295
+      },
+      "developers": [
+        "Asobo Studio"
+      ]
+    },
+    "dcs-world": {
+      "qid": "Q684607",
+      "title": "Digital Combat Simulator",
+      "revision": 2569589294,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        223750
+      ],
+      "igdb": {
+        "slug": "dcs-world",
+        "id": 3769
+      },
+      "developers": [
+        "Eagle Dynamics"
+      ]
+    },
+    "no-man-s-sky": {
+      "qid": "Q15297043",
+      "title": "No Man's Sky",
+      "revision": 2571404517,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        275850
+      ],
+      "igdb": {
+        "slug": "no-man-s-sky",
+        "id": 3225
+      },
+      "developers": [
+        "Hello Games"
+      ]
+    },
+    "starsector": {
+      "qid": "Q96406433",
+      "title": "Starsector",
+      "revision": 2519403560,
+      "year": null,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "starsector",
+        "id": 18349
+      },
+      "developers": []
+    },
+    "the-secret-of-monkey-island-monkey-island-2": {
+      "qid": "Q179247",
+      "title": "The Secret of Monkey Island",
+      "revision": 2569026978,
+      "year": 1990,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-secret-of-monkey-island",
+        "id": 60
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "day-of-the-tentacle": {
+      "qid": "Q845645",
+      "title": "Day of the Tentacle",
+      "revision": 2563114760,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [
+        388210
+      ],
+      "igdb": {
+        "slug": "day-of-the-tentacle",
+        "id": 193
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "indiana-jones-and-the-fate-of-atlantis": {
+      "qid": "Q74401",
+      "title": "Indiana Jones and the Fate of Atlantis",
+      "revision": 2569028423,
+      "year": 1992,
+      "stage": null,
+      "steamIds": [
+        6010
+      ],
+      "igdb": {
+        "slug": "indiana-jones-and-the-fate-of-atlantis--1",
+        "id": 184
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "full-throttle": {
+      "qid": "Q847471",
+      "title": "Full Throttle",
+      "revision": 2569438282,
+      "year": 1995,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "full-throttle",
+        "id": 180
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "sam-max-hit-the-road": {
+      "qid": "Q1430706",
+      "title": "Sam & Max Hit the Road",
+      "revision": 2569577077,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [
+        355170
+      ],
+      "igdb": {
+        "slug": "sam-max-hit-the-road",
+        "id": 202
+      },
+      "developers": [
+        "Lucasfilm Games"
+      ]
+    },
+    "myst-riven": {
+      "qid": "Q6497116",
+      "title": "Myst",
+      "revision": 2573116672,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "myst",
+        "id": 236
+      },
+      "developers": [
+        "Cyan Worlds"
+      ]
+    },
+    "broken-sword-shadow-of-the-templars": {
+      "qid": "Q2291123",
+      "title": "Broken Sword: The Shadow of the Templars",
+      "revision": 2569997693,
+      "year": 1996,
+      "stage": null,
+      "steamIds": [
+        580430
+      ],
+      "igdb": {
+        "slug": "circle-of-blood",
+        "id": 616
+      },
+      "developers": [
+        "Revolution Software"
+      ]
+    },
+    "beneath-a-steel-sky": {
+      "qid": "Q816823",
+      "title": "Beneath a Steel Sky",
+      "revision": 2569298932,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [
+        1368340
+      ],
+      "igdb": {
+        "slug": "beneath-a-steel-sky",
+        "id": 612
+      },
+      "developers": [
+        "Revolution Software"
+      ]
+    },
+    "machinarium": {
+      "qid": "Q856950",
+      "title": "Machinarium",
+      "revision": 2569485794,
+      "year": 2009,
+      "stage": null,
+      "steamIds": [
+        40700
+      ],
+      "igdb": {
+        "slug": "machinarium",
+        "id": 2990
+      },
+      "developers": [
+        "Amanita Design"
+      ]
+    },
+    "thimbleweed-park": {
+      "qid": "Q18558295",
+      "title": "Thimbleweed Park",
+      "revision": 2568094869,
+      "year": 2017,
+      "stage": null,
+      "steamIds": [
+        569860
+      ],
+      "igdb": {
+        "slug": "thimbleweed-park",
+        "id": 10232
+      },
+      "developers": [
+        "Terrible Toybox"
+      ]
+    },
+    "dead-cells": {
+      "qid": "Q30639210",
+      "title": "Dead Cells",
+      "revision": 2571933342,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        588650
+      ],
+      "igdb": {
+        "slug": "dead-cells",
+        "id": 26855
+      },
+      "developers": [
+        "Motion Twin"
+      ]
+    },
+    "slay-the-spire": {
+      "qid": "Q48078440",
+      "title": "Slay the Spire",
+      "revision": 2572283868,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        646570
+      ],
+      "igdb": {
+        "slug": "slay-the-spire",
+        "id": 40477
+      },
+      "developers": [
+        "Mega Crit"
+      ]
+    },
+    "into-the-breach": {
+      "qid": "Q30591391",
+      "title": "Into the Breach",
+      "revision": 2519479122,
+      "year": 2018,
+      "stage": null,
+      "steamIds": [
+        590380
+      ],
+      "igdb": {
+        "slug": "into-the-breach",
+        "id": 27117
+      },
+      "developers": [
+        "Subset Games"
+      ]
+    },
+    "the-binding-of-isaac-rebirth": {
+      "qid": "Q16267631",
+      "title": "The Binding of Isaac: Rebirth",
+      "revision": 2575811249,
+      "year": 2014,
+      "stage": null,
+      "steamIds": [
+        250900
+      ],
+      "igdb": {
+        "slug": "the-binding-of-isaac-rebirth",
+        "id": 7789
+      },
+      "developers": [
+        "Nicalis"
+      ]
+    },
+    "spelunky": {
+      "qid": "Q2700296",
+      "title": "Spelunky",
+      "revision": 2547487762,
+      "year": 2008,
+      "stage": null,
+      "steamIds": [
+        239350
+      ],
+      "igdb": {
+        "slug": "spelunky",
+        "id": 3029
+      },
+      "developers": [
+        "Derek Yu"
+      ]
+    },
+    "vampire-survivors": {
+      "qid": "Q110726215",
+      "title": "Vampire Survivors — First Survivaton",
+      "revision": 2572343624,
+      "year": 2022,
+      "stage": null,
+      "steamIds": [
+        1794680
+      ],
+      "igdb": {
+        "slug": "vampire-survivors",
+        "id": 186725
+      },
+      "developers": [
+        "poncle"
+      ]
+    },
+    "balatro": {
+      "qid": "Q124357469",
+      "title": "Balatro",
+      "revision": 2568355430,
+      "year": 2024,
+      "stage": null,
+      "steamIds": [
+        2379780
+      ],
+      "igdb": {
+        "slug": "balatro",
+        "id": 251833
+      },
+      "developers": [
+        "LocalThunk"
+      ]
+    },
+    "hotline-miami": {
+      "qid": "Q3389836",
+      "title": "Hotline Miami",
+      "revision": 2575211988,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        219150
+      ],
+      "igdb": {
+        "slug": "hotline-miami",
+        "id": 1384
+      },
+      "developers": [
+        "Dennaton Games"
+      ]
+    },
+    "superhot": {
+      "qid": "Q16267745",
+      "title": "Superhot",
+      "revision": 2575781277,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        322500
+      ],
+      "igdb": {
+        "slug": "superhot",
+        "id": 7205
+      },
+      "developers": [
+        "Superhot Team"
+      ]
+    },
+    "darkest-dungeon": {
+      "qid": "Q16259390",
+      "title": "Darkest Dungeon",
+      "revision": 2571201052,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        262060
+      ],
+      "igdb": {
+        "slug": "darkest-dungeon",
+        "id": 8965
+      },
+      "developers": [
+        "Red Hook Studios"
+      ]
+    },
+    "risk-of-rain-2": {
+      "qid": "Q62569141",
+      "title": "Risk of Rain 2",
+      "revision": 2562195119,
+      "year": 2019,
+      "stage": null,
+      "steamIds": [
+        632360
+      ],
+      "igdb": {
+        "slug": "risk-of-rain-2",
+        "id": 28512
+      },
+      "developers": [
+        "Hopoo Games, LLC"
+      ]
+    },
+    "ftl-faster-than-light": {
+      "qid": "Q4308783",
+      "title": "FTL: Faster Than Light",
+      "revision": 2570480939,
+      "year": 2012,
+      "stage": null,
+      "steamIds": [
+        212680
+      ],
+      "igdb": {
+        "slug": "ftl-faster-than-light",
+        "id": 3075
+      },
+      "developers": [
+        "Subset Games"
+      ]
+    },
+    "noita": {
+      "qid": "Q68680176",
+      "title": "Noita",
+      "revision": 2519448339,
+      "year": 2020,
+      "stage": null,
+      "steamIds": [
+        881100
+      ],
+      "igdb": {
+        "slug": "noita",
+        "id": 52006
+      },
+      "developers": [
+        "Nolla Games"
+      ]
+    },
+    "enter-the-gungeon": {
+      "qid": "Q23759338",
+      "title": "Enter the Gungeon",
+      "revision": 2572159842,
+      "year": 2016,
+      "stage": null,
+      "steamIds": [
+        311690
+      ],
+      "igdb": {
+        "slug": "enter-the-gungeon",
+        "id": 11182
+      },
+      "developers": [
+        "Dodge Roll"
+      ]
+    },
+    "cave-story": {
+      "qid": "Q1051853",
+      "title": "Cave Story",
+      "revision": 2569436037,
+      "year": 2004,
+      "stage": null,
+      "steamIds": [
+        200900
+      ],
+      "igdb": {
+        "slug": "cave-story",
+        "id": 6189
+      },
+      "developers": [
+        "Daisuke Amaya"
+      ]
+    },
+    "super-mario-bros-3": {
+      "qid": "Q639619",
+      "title": "Super Mario Bros. 3",
+      "revision": 2573067449,
+      "year": 1988,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "super-mario-bros-3",
+        "id": 1068
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "sonic-the-hedgehog-3-knuckles": {
+      "qid": "Q856562",
+      "title": "Sonic the Hedgehog 3",
+      "revision": 2569412993,
+      "year": 1994,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "sonic-the-hedgehog-3",
+        "id": 6797
+      },
+      "developers": [
+        "Sonic Team"
+      ]
+    },
+    "streets-of-rage-2": {
+      "qid": "Q2569030",
+      "title": "Streets of Rage 2",
+      "revision": 2569957646,
+      "year": 1992,
+      "stage": null,
+      "steamIds": [
+        71165
+      ],
+      "igdb": {
+        "slug": "streets-of-rage-2",
+        "id": 1653
+      },
+      "developers": [
+        "Sega"
+      ]
+    },
+    "mega-man-2": {
+      "qid": "Q2014882",
+      "title": "Mega Man 2",
+      "revision": 2569366371,
+      "year": 1988,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "mega-man-2",
+        "id": 1715
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "mega-man-x": {
+      "qid": "Q1196400",
+      "title": "Mega Man X",
+      "revision": 2569635976,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "mega-man-x",
+        "id": 1741
+      },
+      "developers": [
+        "Capcom"
+      ]
+    },
+    "castlevania-iii-rondo-of-blood-aria-of-sorrow": {
+      "qid": "Q2321818",
+      "title": "Castlevania III: Dracula's Curse",
+      "revision": 2570045045,
+      "year": 1989,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "castlevania-iii-dracula-s-curse",
+        "id": 1119
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "contra-iii-the-alien-wars": {
+      "qid": "Q1368099",
+      "title": "Contra III: The Alien Wars",
+      "revision": 2569433868,
+      "year": 1992,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "contra-iii-the-alien-wars",
+        "id": 6351
+      },
+      "developers": [
+        "Konami"
+      ]
+    },
+    "metal-slug-3": {
+      "qid": "Q1334705",
+      "title": "Metal Slug 3",
+      "revision": 2569474401,
+      "year": 2000,
+      "stage": null,
+      "steamIds": [
+        250180
+      ],
+      "igdb": {
+        "slug": "metal-slug-3",
+        "id": 1408
+      },
+      "developers": [
+        "SNK"
+      ]
+    },
+    "ikaruga": {
+      "qid": "Q1658068",
+      "title": "Ikaruga",
+      "revision": 2569624621,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [
+        253750
+      ],
+      "igdb": {
+        "slug": "ikaruga",
+        "id": 3953
+      },
+      "developers": [
+        "Treasure"
+      ]
+    },
+    "gunstar-heroes": {
+      "qid": "Q1069752",
+      "title": "Gunstar Heroes",
+      "revision": 2569265044,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [
+        71117
+      ],
+      "igdb": {
+        "slug": "gunstar-heroes",
+        "id": 6405
+      },
+      "developers": [
+        "Treasure"
+      ]
+    },
+    "r-type-gradius-iii": {
+      "qid": "Q55673",
+      "title": "R-Type",
+      "revision": 2568879454,
+      "year": 1987,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "r-type",
+        "id": 6840
+      },
+      "developers": [
+        "Irem"
+      ]
+    },
+    "tetris": {
+      "qid": "Q71910",
+      "title": "Tetris",
+      "revision": 2576330769,
+      "year": 1985,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "tetris",
+        "id": 8197
+      },
+      "developers": [
+        "Alexey Pajitnov",
+        "Vadim Gerasimov"
+      ]
+    },
+    "donkey-kong-country-2": {
+      "qid": "Q1072051",
+      "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "revision": 2576673716,
+      "year": 1995,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "donkey-kong-country-2-diddy-s-kong-quest",
+        "id": 1092
+      },
+      "developers": [
+        "Rare Ltd."
+      ]
+    },
+    "banjo-kazooie": {
+      "qid": "Q129000",
+      "title": "Banjo-Kazooie",
+      "revision": 2573622663,
+      "year": 1998,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "banjo-kazooie",
+        "id": 2148
+      },
+      "developers": [
+        "Rare Ltd."
+      ]
+    },
+    "star-fox-64": {
+      "qid": "Q1141963",
+      "title": "Star Fox 64",
+      "revision": 2569584345,
+      "year": 1997,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "star-fox-64",
+        "id": 2591
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    },
+    "advance-wars": {
+      "qid": "Q953229",
+      "title": "Advance Wars",
+      "revision": 2569367402,
+      "year": 2001,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "advance-wars",
+        "id": 1691
+      },
+      "developers": [
+        "Intelligent Systems"
+      ]
+    },
+    "the-legend-of-zelda-link-s-awakening": {
+      "qid": "Q1060323",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "revision": 2576580729,
+      "year": 1993,
+      "stage": null,
+      "steamIds": [],
+      "igdb": {
+        "slug": "the-legend-of-zelda-links-awakening",
+        "id": 1028
+      },
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ]
+    }
+  },
+  "steam": {
+    "half-life": {
+      "id": 70,
+      "name": "Half-Life",
+      "scope": false,
+      "critic": {
+        "score": 96
+      },
+      "release": null,
+      "positive": 114941,
+      "total": 118983
+    },
+    "hades": {
+      "id": 1145360,
+      "name": "Hades",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 282652,
+      "total": 288491
+    },
+    "hollow-knight": {
+      "id": 367520,
+      "name": "Hollow Knight",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 495394,
+      "total": 510810
+    },
+    "bg3": {
+      "id": 1086940,
+      "name": "Baldur's Gate 3",
+      "scope": false,
+      "critic": {
+        "score": 96
+      },
+      "release": null,
+      "positive": 745470,
+      "total": 769825
+    },
+    "the-witness": {
+      "id": 210970,
+      "name": "The Witness",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 14984,
+      "total": 17586
+    },
+    "re4": {
+      "id": 254700,
+      "name": "Resident Evil 4 (2005)",
+      "scope": false,
+      "critic": {
+        "score": 79
+      },
+      "release": null,
+      "positive": 75637,
+      "total": 79999
+    },
+    "outer-wilds": {
+      "id": 753640,
+      "name": "Outer Wilds",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 87801,
+      "total": 91933
+    },
+    "celeste": {
+      "id": 504230,
+      "name": "Celeste",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 131562,
+      "total": 135042
+    },
+    "quake": {
+      "id": 2310,
+      "name": "Quake",
+      "scope": false,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 13699,
+      "total": 14187
+    },
+    "stardew": {
+      "id": 413150,
+      "name": "Stardew Valley",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 894985,
+      "total": 908327
+    },
+    "doom-eternal": {
+      "id": 782330,
+      "name": "DOOM Eternal",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 172174,
+      "total": 188177
+    },
+    "system-shock-2": {
+      "id": 238210,
+      "name": "System Shock® 2 (1999)",
+      "scope": false,
+      "critic": {
+        "score": 92
+      },
+      "release": null,
+      "positive": 5952,
+      "total": 6309
+    },
+    "prey-2017": {
+      "id": 480490,
+      "name": "Prey",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 34467,
+      "total": 38078
+    },
+    "mass-effect": {
+      "id": 1328670,
+      "name": "Mass Effect™ Legendary Edition",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 58943,
+      "total": 64523
+    },
+    "dao": {
+      "id": 47810,
+      "name": "Dragon Age: Origins - Ultimate Edition",
+      "scope": true,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 24888,
+      "total": 29139
+    },
+    "dark-souls": {
+      "id": 570940,
+      "name": "DARK SOULS™: REMASTERED",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": {
+        "year": 2018,
+        "developers": [
+          "QLOC",
+          "FromSoftware, Inc."
+        ]
+      },
+      "positive": 95158,
+      "total": 103179
+    },
+    "deus-ex": {
+      "id": 6910,
+      "name": "Deus Ex: Game of the Year Edition",
+      "scope": true,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 13183,
+      "total": 13902
+    },
+    "sekiro": {
+      "id": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "scope": true,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 251332,
+      "total": 264372
+    },
+    "new-vegas": {
+      "id": 22380,
+      "name": "Fallout: New Vegas",
+      "scope": true,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 204978,
+      "total": 213722
+    },
+    "morrowind": {
+      "id": 22320,
+      "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
+      "scope": true,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 21445,
+      "total": 22558
+    },
+    "oblivion": {
+      "id": 22330,
+      "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
+      "scope": true,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 40998,
+      "total": 43201
+    },
+    "skyrim": {
+      "id": 72850,
+      "name": "The Elder Scrolls V: Skyrim",
+      "scope": false,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 170886,
+      "total": 180917
+    },
+    "dos2": {
+      "id": 435150,
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "scope": true,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 174133,
+      "total": 182300
+    },
+    "wrath": {
+      "id": 1184370,
+      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+      "scope": true,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 28945,
+      "total": 34885
+    },
+    "aoe2": {
+      "id": 813780,
+      "name": "Age of Empires II: Definitive Edition",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 153445,
+      "total": 161516
+    },
+    "bioshock": {
+      "id": 7670,
+      "name": "BioShock™",
+      "scope": false,
+      "critic": {
+        "score": 96
+      },
+      "release": null,
+      "positive": 23765,
+      "total": 25307
+    },
+    "dark-souls-3": {
+      "id": 374320,
+      "name": "DARK SOULS™ III",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 265046,
+      "total": 280792
+    },
+    "tw-warhammer": {
+      "id": 1142710,
+      "name": "Total War: WARHAMMER III",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 79282,
+      "total": 108871
+    },
+    "tw-warhammer-2": {
+      "id": 594570,
+      "name": "Total War: WARHAMMER II",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 79100,
+      "total": 85167
+    },
+    "coh-3": {
+      "id": 1677280,
+      "name": "Company of Heroes 3",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 15235,
+      "total": 25612
+    },
+    "coh": {
+      "id": 228200,
+      "name": "Company of Heroes",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 12100,
+      "total": 12850
+    },
+    "gta-v": {
+      "id": 271590,
+      "name": "Grand Theft Auto V Legacy",
+      "scope": true,
+      "critic": {
+        "score": 96
+      },
+      "release": null,
+      "positive": 1679153,
+      "total": 1906332
+    },
+    "rdr2": {
+      "id": 1174180,
+      "name": "Red Dead Redemption 2",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 820516,
+      "total": 884682
+    },
+    "mgs3": {
+      "id": 2131650,
+      "name": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 5012,
+      "total": 5593
+    },
+    "alien-iso": {
+      "id": 214490,
+      "name": "Alien: Isolation",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 45695,
+      "total": 49205
+    },
+    "stalker": {
+      "id": 4500,
+      "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "scope": false,
+      "critic": {
+        "score": 82
+      },
+      "release": null,
+      "positive": 36072,
+      "total": 38076
+    },
+    "stalker-cop": {
+      "id": 41700,
+      "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 23901,
+      "total": 24950
+    },
+    "grim-fandango": {
+      "id": 316790,
+      "name": "Grim Fandango Remastered",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": {
+        "year": 2015,
+        "developers": [
+          "Double Fine Productions",
+          "Shiny Shoe"
+        ]
+      },
+      "positive": 6622,
+      "total": 7278
+    },
+    "kotor": {
+      "id": 32370,
+      "name": "STAR WARS™ Knights of the Old Republic™",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 26143,
+      "total": 28742
+    },
+    "chrono-trigger": {
+      "id": 613830,
+      "name": "CHRONO TRIGGER®",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 10941,
+      "total": 12426
+    },
+    "coh-2": {
+      "id": 231430,
+      "name": "Company of Heroes 2",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 55984,
+      "total": 69258
+    },
+    "half-life-alyx": {
+      "id": 546560,
+      "name": "Half-Life: Alyx",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 92223,
+      "total": 93878
+    },
+    "doom-2016": {
+      "id": 379720,
+      "name": "DOOM",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 149631,
+      "total": 156425
+    },
+    "quake-ii": {
+      "id": 2320,
+      "name": "Quake II",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 8226,
+      "total": 8629
+    },
+    "unreal": {
+      "id": 13250,
+      "name": "Unreal Gold",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 1317,
+      "total": 1421
+    },
+    "serious-sam-the-second-encounter": {
+      "id": 41060,
+      "name": "Serious Sam Classic: The Second Encounter",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 1753,
+      "total": 1826
+    },
+    "call-of-duty-4-modern-warfare": {
+      "id": 7940,
+      "name": "Call of Duty® 4: Modern Warfare® (2007)",
+      "scope": false,
+      "critic": {
+        "score": 92
+      },
+      "release": null,
+      "positive": 20962,
+      "total": 22417
+    },
+    "crysis": {
+      "id": 17300,
+      "name": "Crysis",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 9664,
+      "total": 11980
+    },
+    "doom-3": {
+      "id": 9050,
+      "name": "DOOM 3",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 6574,
+      "total": 7362
+    },
+    "counter-strike-source": {
+      "id": 240,
+      "name": "Counter-Strike: Source",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 131528,
+      "total": 136452
+    },
+    "titanfall-2": {
+      "id": 1237970,
+      "name": "Titanfall® 2",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 247748,
+      "total": 258933
+    },
+    "far-cry-3": {
+      "id": 220240,
+      "name": "Far Cry 3",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 109373,
+      "total": 125230
+    },
+    "metro-exodus": {
+      "id": 412020,
+      "name": "Metro Exodus",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 107601,
+      "total": 119608
+    },
+    "black-mesa": {
+      "id": 362890,
+      "name": "Black Mesa",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 129359,
+      "total": 136243
+    },
+    "mirror-s-edge": {
+      "id": 17410,
+      "name": "Mirror's Edge™",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 27518,
+      "total": 31426
+    },
+    "borderlands-2": {
+      "id": 49520,
+      "name": "Borderlands 2",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 189815,
+      "total": 211194
+    },
+    "dusk": {
+      "id": 519860,
+      "name": "DUSK",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 21573,
+      "total": 22229
+    },
+    "ultrakill": {
+      "id": 1229490,
+      "name": "ULTRAKILL",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 215879,
+      "total": 221471
+    },
+    "f-e-a-r": {
+      "id": 21090,
+      "name": "F.E.A.R.",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 13350,
+      "total": 14275
+    },
+    "system-shock-2023-remake": {
+      "id": 482400,
+      "name": "System Shock",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 9036,
+      "total": 9986
+    },
+    "icewind-dale-enhanced-edition": {
+      "id": 321800,
+      "name": "Icewind Dale: Enhanced Edition",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 2878,
+      "total": 3156
+    },
+    "fallout": {
+      "id": 38400,
+      "name": "Fallout: A Post Nuclear Role Playing Game",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 16095,
+      "total": 16916
+    },
+    "fallout-2": {
+      "id": 38410,
+      "name": "Fallout 2: A Post Nuclear Role Playing Game",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 13155,
+      "total": 14019
+    },
+    "fallout-3": {
+      "id": 22300,
+      "name": "Fallout 3",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 14668,
+      "total": 18119
+    },
+    "fallout-4": {
+      "id": 377160,
+      "name": "Fallout 4",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 239801,
+      "total": 292718
+    },
+    "the-witcher-enhanced-edition": {
+      "id": 20900,
+      "name": "The Witcher: Enhanced Edition Director's Cut",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": {
+        "year": 2008,
+        "developers": [
+          "CD PROJEKT RED"
+        ]
+      },
+      "positive": 73914,
+      "total": 82623
+    },
+    "the-witcher-2-assassins-of-kings": {
+      "id": 20920,
+      "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "scope": true,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 73116,
+      "total": 81531
+    },
+    "star-wars-kotor-ii-the-sith-lords": {
+      "id": 208580,
+      "name": "STAR WARS™ Knights of the Old Republic™ II - The Sith Lords™",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 21104,
+      "total": 22537
+    },
+    "arcanum-of-steamworks-and-magick-obscura": {
+      "id": 500810,
+      "name": "Arcanum: Of Steamworks and Magick Obscura",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 1647,
+      "total": 1835
+    },
+    "vampire-the-masquerade-bloodlines": {
+      "id": 2600,
+      "name": "Vampire: The Masquerade - Bloodlines",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 13223,
+      "total": 14042
+    },
+    "pillars-of-eternity": {
+      "id": 291650,
+      "name": "Pillars of Eternity",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 15025,
+      "total": 17083
+    },
+    "pathfinder-kingmaker": {
+      "id": 640820,
+      "name": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+      "scope": true,
+      "critic": {
+        "score": 73
+      },
+      "release": null,
+      "positive": 21979,
+      "total": 28349
+    },
+    "underrail": {
+      "id": 250520,
+      "name": "UnderRail",
+      "scope": false,
+      "critic": {
+        "score": 72
+      },
+      "release": null,
+      "positive": 5601,
+      "total": 6476
+    },
+    "baldur-s-gate-enhanced-edition": {
+      "id": 228280,
+      "name": "Baldur's Gate: Enhanced Edition",
+      "scope": false,
+      "critic": {
+        "score": 78
+      },
+      "release": null,
+      "positive": 14391,
+      "total": 15548
+    },
+    "wizardry-8": {
+      "id": 245450,
+      "name": "Wizardry 8",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 983,
+      "total": 1101
+    },
+    "kingdom-come-deliverance": {
+      "id": 379430,
+      "name": "Kingdom Come: Deliverance",
+      "scope": false,
+      "critic": {
+        "score": 76
+      },
+      "release": null,
+      "positive": 122066,
+      "total": 145378
+    },
+    "kingdom-come-deliverance-ii": {
+      "id": 1771300,
+      "name": "Kingdom Come: Deliverance II",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 140557,
+      "total": 150362
+    },
+    "sid-meier-s-civilization-iv": {
+      "id": 3900,
+      "name": "Sid Meier's Civilization® IV",
+      "scope": false,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 2606,
+      "total": 2824
+    },
+    "sid-meier-s-alpha-centauri": {
+      "id": 2204130,
+      "name": "Sid Meier's Alpha Centauri™ Planetary Pack",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 559,
+      "total": 621
+    },
+    "master-of-orion-ii": {
+      "id": 410980,
+      "name": "Master of Orion 2",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 1622,
+      "total": 1683
+    },
+    "total-war-shogun-2": {
+      "id": 34330,
+      "name": "Total War: SHOGUN 2",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 35192,
+      "total": 39136
+    },
+    "command-conquer-generals-zero-hour": {
+      "id": 2732960,
+      "name": "Command & Conquer™ Generals Zero Hour",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 5909,
+      "total": 6525
+    },
+    "supreme-commander": {
+      "id": 9350,
+      "name": "Supreme Commander",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 2066,
+      "total": 2348
+    },
+    "homeworld-remastered-collection": {
+      "id": 244160,
+      "name": "Homeworld Remastered Collection",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": {
+        "year": 2015,
+        "developers": [
+          "Gearbox Software",
+          "Aspyr (Mac)"
+        ]
+      },
+      "positive": 10572,
+      "total": 12023
+    },
+    "warhammer-40-000-dawn-of-war": {
+      "id": 4570,
+      "name": "Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)",
+      "scope": true,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 8411,
+      "total": 8858
+    },
+    "rise-of-nations": {
+      "id": 287450,
+      "name": "Rise of Nations: Extended Edition",
+      "scope": true,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 12832,
+      "total": 13563
+    },
+    "stellaris": {
+      "id": 281990,
+      "name": "Stellaris",
+      "scope": false,
+      "critic": {
+        "score": 78
+      },
+      "release": null,
+      "positive": 120155,
+      "total": 140340
+    },
+    "crusader-kings-iii": {
+      "id": 1158310,
+      "name": "Crusader Kings III",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 86528,
+      "total": 95885
+    },
+    "europa-universalis-iv": {
+      "id": 236850,
+      "name": "Europa Universalis IV",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 79875,
+      "total": 92480
+    },
+    "hearts-of-iron-iv": {
+      "id": 394360,
+      "name": "Hearts of Iron IV",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 240289,
+      "total": 267128
+    },
+    "heroes-of-might-and-magic-iii": {
+      "id": 4921760,
+      "name": "Heroes Of Might And Magic III",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 197,
+      "total": 353
+    },
+    "ufo-enemy-unknown-x-com": {
+      "id": 7760,
+      "name": "X-COM: UFO Defense",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 3123,
+      "total": 3224
+    },
+    "xcom-enemy-unknown": {
+      "id": 200510,
+      "name": "XCOM: Enemy Unknown",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 37743,
+      "total": 40541
+    },
+    "jagged-alliance-2": {
+      "id": 1620,
+      "name": "Jagged Alliance 2 Gold",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 0,
+      "total": 0
+    },
+    "battletech": {
+      "id": 637090,
+      "name": "BATTLETECH",
+      "scope": false,
+      "critic": {
+        "score": 78
+      },
+      "release": null,
+      "positive": 19501,
+      "total": 23152
+    },
+    "the-battle-for-wesnoth": {
+      "id": 599390,
+      "name": "Battle for Wesnoth",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 0,
+      "total": 0
+    },
+    "cuphead": {
+      "id": 268910,
+      "name": "Cuphead",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 194421,
+      "total": 201970
+    },
+    "hollow-knight-silksong": {
+      "id": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 360030,
+      "total": 401447
+    },
+    "shovel-knight": {
+      "id": 589500,
+      "name": "Shovel Knight: Shovel of Hope",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 877,
+      "total": 934
+    },
+    "the-talos-principle": {
+      "id": 257510,
+      "name": "The Talos Principle",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 28000,
+      "total": 29432
+    },
+    "braid": {
+      "id": 26800,
+      "name": "Braid",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 6472,
+      "total": 6962
+    },
+    "return-of-the-obra-dinn": {
+      "id": 653530,
+      "name": "Return of the Obra Dinn",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 31945,
+      "total": 33072
+    },
+    "grand-theft-auto-iii": {
+      "id": 12100,
+      "name": "Grand Theft Auto III",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 9629,
+      "total": 11220
+    },
+    "blasphemous": {
+      "id": 774361,
+      "name": "Blasphemous",
+      "scope": false,
+      "critic": {
+        "score": 77
+      },
+      "release": null,
+      "positive": 50558,
+      "total": 56000
+    },
+    "grand-theft-auto-vice-city": {
+      "id": 12110,
+      "name": "Grand Theft Auto: Vice City",
+      "scope": false,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 22498,
+      "total": 24315
+    },
+    "grand-theft-auto-iv": {
+      "id": 12210,
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "scope": true,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 157462,
+      "total": 188131
+    },
+    "red-dead-redemption": {
+      "id": 2668510,
+      "name": "Red Dead Redemption",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 19889,
+      "total": 21530
+    },
+    "bully": {
+      "id": 12200,
+      "name": "Bully: Scholarship Edition",
+      "scope": true,
+      "critic": {
+        "score": 72
+      },
+      "release": null,
+      "positive": 32256,
+      "total": 38291
+    },
+    "l-a-noire": {
+      "id": 110800,
+      "name": "L.A. Noire",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 27070,
+      "total": 31508
+    },
+    "mafia-ii": {
+      "id": 50130,
+      "name": "Mafia II (Classic)",
+      "scope": true,
+      "critic": {
+        "score": 77
+      },
+      "release": null,
+      "positive": 34068,
+      "total": 36697
+    },
+    "just-cause-2": {
+      "id": 8190,
+      "name": "Just Cause 2",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 37087,
+      "total": 41146
+    },
+    "super-meat-boy": {
+      "id": 40800,
+      "name": "Super Meat Boy",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 28598,
+      "total": 30457
+    },
+    "saints-row-iv": {
+      "id": 206420,
+      "name": "Saints Row IV: Re-Elected",
+      "scope": true,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 50454,
+      "total": 57601
+    },
+    "sleeping-dogs": {
+      "id": 202170,
+      "name": "Sleeping Dogs",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 9608,
+      "total": 10259
+    },
+    "assassin-s-creed-ii": {
+      "id": 33230,
+      "name": "Assassin's Creed 2",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 52568,
+      "total": 58744
+    },
+    "assassin-s-creed-iv-black-flag": {
+      "id": 242050,
+      "name": "Assassin’s Creed® IV Black Flag™",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 63773,
+      "total": 72399
+    },
+    "middle-earth-shadow-of-mordor": {
+      "id": 241930,
+      "name": "Middle-earth™: Shadow of Mordor™",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 59417,
+      "total": 64438
+    },
+    "dying-light": {
+      "id": 239140,
+      "name": "Dying Light",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 360253,
+      "total": 378291
+    },
+    "resident-evil-2-2019-remake": {
+      "id": 883710,
+      "name": "Resident Evil 2",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 157013,
+      "total": 161717
+    },
+    "resident-evil-7-biohazard": {
+      "id": 418370,
+      "name": "Resident Evil 7 Biohazard",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 86207,
+      "total": 90340
+    },
+    "dead-space-2023-remake": {
+      "id": 1693980,
+      "name": "Dead Space",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 59187,
+      "total": 65225
+    },
+    "soma": {
+      "id": 282140,
+      "name": "SOMA",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 45691,
+      "total": 47687
+    },
+    "amnesia-the-dark-descent": {
+      "id": 57300,
+      "name": "Amnesia: The Dark Descent",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 19700,
+      "total": 20644
+    },
+    "darkwood": {
+      "id": 274520,
+      "name": "Darkwood",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 21591,
+      "total": 22749
+    },
+    "dark-souls-ii-scholar-of-the-first-sin": {
+      "id": 335300,
+      "name": "DARK SOULS™ II: Scholar of the First Sin",
+      "scope": false,
+      "critic": {
+        "score": 79
+      },
+      "release": {
+        "year": 2015,
+        "developers": [
+          "FromSoftware, Inc."
+        ]
+      },
+      "positive": 72554,
+      "total": 85728
+    },
+    "armored-core-vi-fires-of-rubicon": {
+      "id": 1888160,
+      "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 61816,
+      "total": 67517
+    },
+    "nioh-2": {
+      "id": 1325200,
+      "name": "Nioh 2 – The Complete Edition",
+      "scope": true,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 29934,
+      "total": 34130
+    },
+    "lies-of-p": {
+      "id": 1627720,
+      "name": "Lies of P",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 54967,
+      "total": 60083
+    },
+    "black-myth-wukong": {
+      "id": 2358720,
+      "name": "Black Myth: Wukong",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 853853,
+      "total": 886044
+    },
+    "yakuza-0": {
+      "id": 638970,
+      "name": "Yakuza 0",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 59006,
+      "total": 61813
+    },
+    "diablo-ii-resurrected": {
+      "id": 2536520,
+      "name": "Diablo II: Resurrected – Infernal Edition",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 6365,
+      "total": 7272
+    },
+    "grim-dawn": {
+      "id": 219990,
+      "name": "Grim Dawn",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 88300,
+      "total": 94593
+    },
+    "titan-quest-anniversary-edition": {
+      "id": 475150,
+      "name": "Titan Quest Anniversary Edition",
+      "scope": false,
+      "critic": null,
+      "release": {
+        "year": 2016,
+        "developers": [
+          "Iron Lore Entertainment",
+          "THQ Nordic"
+        ]
+      },
+      "positive": 23679,
+      "total": 26015
+    },
+    "torchlight-ii": {
+      "id": 200710,
+      "name": "Torchlight II",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 30944,
+      "total": 33519
+    },
+    "last-epoch": {
+      "id": 899770,
+      "name": "Last Epoch",
+      "scope": false,
+      "critic": {
+        "score": 80
+      },
+      "release": null,
+      "positive": 82118,
+      "total": 107255
+    },
+    "monster-hunter-world": {
+      "id": 582010,
+      "name": "Monster Hunter: World",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 285661,
+      "total": 319822
+    },
+    "dragon-s-dogma-dark-arisen": {
+      "id": 367500,
+      "name": "Dragon's Dogma: Dark Arisen",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": {
+        "year": 2016,
+        "developers": [
+          "Capcom"
+        ]
+      },
+      "positive": 33434,
+      "total": 37775
+    },
+    "hades-ii": {
+      "id": 1145350,
+      "name": "Hades II",
+      "scope": false,
+      "critic": {
+        "score": 94
+      },
+      "release": null,
+      "positive": 111863,
+      "total": 116878
+    },
+    "max-payne-3": {
+      "id": 204100,
+      "name": "Max Payne 3",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 48739,
+      "total": 56026
+    },
+    "hitman-world-of-assassination": {
+      "id": 1659040,
+      "name": "HITMAN World of Assassination",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": {
+        "year": 2022,
+        "developers": [
+          "IO Interactive A/S"
+        ]
+      },
+      "positive": 54176,
+      "total": 61622
+    },
+    "hitman-blood-money": {
+      "id": 6860,
+      "name": "Hitman: Blood Money",
+      "scope": false,
+      "critic": {
+        "score": 82
+      },
+      "release": null,
+      "positive": 13036,
+      "total": 13892
+    },
+    "splinter-cell-chaos-theory": {
+      "id": 13570,
+      "name": "Tom Clancy's Splinter Cell Chaos Theory®",
+      "scope": false,
+      "critic": {
+        "score": 92
+      },
+      "release": null,
+      "positive": 5110,
+      "total": 5500
+    },
+    "metal-gear-solid-v-the-phantom-pain": {
+      "id": 287700,
+      "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 67844,
+      "total": 73882
+    },
+    "metal-gear-rising-revengeance": {
+      "id": 235460,
+      "name": "METAL GEAR RISING: REVENGEANCE",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 66772,
+      "total": 69492
+    },
+    "god-of-war-2018": {
+      "id": 1593500,
+      "name": "God of War",
+      "scope": false,
+      "critic": {
+        "score": 93
+      },
+      "release": null,
+      "positive": 126575,
+      "total": 131935
+    },
+    "god-of-war-ragnarok": {
+      "id": 2322010,
+      "name": "God of War Ragnarök",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 30105,
+      "total": 33601
+    },
+    "devil-may-cry-3-special-edition": {
+      "id": 6550,
+      "name": "Devil May Cry® 3 Special Edition",
+      "scope": false,
+      "critic": {
+        "score": 66
+      },
+      "release": null,
+      "positive": 1631,
+      "total": 2693
+    },
+    "devil-may-cry-5": {
+      "id": 601150,
+      "name": "Devil May Cry 5",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 116251,
+      "total": 120849
+    },
+    "bayonetta": {
+      "id": 460790,
+      "name": "Bayonetta",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 25749,
+      "total": 27833
+    },
+    "nier-automata": {
+      "id": 524220,
+      "name": "NieR:Automata™",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 103305,
+      "total": 116921
+    },
+    "prince-of-persia-the-sands-of-time": {
+      "id": 13600,
+      "name": "Prince of Persia®: The Sands of Time",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 4471,
+      "total": 5212
+    },
+    "tomb-raider-1996-remastered": {
+      "id": 2478970,
+      "name": "Tomb Raider I-III Remastered Starring Lara Croft",
+      "scope": false,
+      "critic": null,
+      "release": {
+        "year": 2024,
+        "developers": [
+          "Aspyr",
+          "Crystal Dynamics"
+        ]
+      },
+      "positive": 6068,
+      "total": 7075
+    },
+    "star-wars-jedi-fallen-order": {
+      "id": 1172380,
+      "name": "STAR WARS Jedi: Fallen Order™",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 136678,
+      "total": 154895
+    },
+    "control": {
+      "id": 870780,
+      "name": "CONTROL Ultimate Edition",
+      "scope": true,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 46323,
+      "total": 53494
+    },
+    "star-wars-republic-commando": {
+      "id": 6000,
+      "name": "STAR WARS™ Republic Commando™",
+      "scope": false,
+      "critic": {
+        "score": 78
+      },
+      "release": null,
+      "positive": 14116,
+      "total": 14773
+    },
+    "shadow-tactics-blades-of-the-shogun": {
+      "id": 418240,
+      "name": "Shadow Tactics: Blades of the Shogun",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 29728,
+      "total": 30963
+    },
+    "dragon-quest-xi-s": {
+      "id": 1295510,
+      "name": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 9837,
+      "total": 10626
+    },
+    "valkyria-chronicles": {
+      "id": 294860,
+      "name": "Valkyria Chronicles™",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 9782,
+      "total": 10893
+    },
+    "terraria": {
+      "id": 105600,
+      "name": "Terraria",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 1221824,
+      "total": 1252657
+    },
+    "valheim": {
+      "id": 892970,
+      "name": "Valheim",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 472083,
+      "total": 503135
+    },
+    "subnautica": {
+      "id": 264710,
+      "name": "Subnautica",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 335032,
+      "total": 344833
+    },
+    "project-zomboid": {
+      "id": 108600,
+      "name": "Project Zomboid",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 359100,
+      "total": 380816
+    },
+    "satisfactory": {
+      "id": 526870,
+      "name": "Satisfactory",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 233504,
+      "total": 239821
+    },
+    "factorio": {
+      "id": 427520,
+      "name": "Factorio",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 189711,
+      "total": 194465
+    },
+    "rimworld": {
+      "id": 294100,
+      "name": "RimWorld",
+      "scope": false,
+      "critic": {
+        "score": 87
+      },
+      "release": null,
+      "positive": 208098,
+      "total": 212641
+    },
+    "dwarf-fortress": {
+      "id": 975370,
+      "name": "Dwarf Fortress",
+      "scope": true,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 28180,
+      "total": 29722
+    },
+    "cities-skylines": {
+      "id": 255710,
+      "name": "Cities: Skylines",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 204525,
+      "total": 220552
+    },
+    "rollercoaster-tycoon-2": {
+      "id": 285330,
+      "name": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
+      "scope": true,
+      "critic": {
+        "score": 74
+      },
+      "release": null,
+      "positive": 4551,
+      "total": 5093
+    },
+    "the-sims-2": {
+      "id": 3314070,
+      "name": "The Sims™ 2 Legacy Collection",
+      "scope": true,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 3667,
+      "total": 5010
+    },
+    "frostpunk": {
+      "id": 323190,
+      "name": "Frostpunk",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 107430,
+      "total": 115849
+    },
+    "kenshi": {
+      "id": 233860,
+      "name": "Kenshi",
+      "scope": false,
+      "critic": {
+        "score": 75
+      },
+      "release": null,
+      "positive": 95436,
+      "total": 99890
+    },
+    "the-long-dark": {
+      "id": 305620,
+      "name": "The Long Dark",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 99873,
+      "total": 112195
+    },
+    "freespace-2": {
+      "id": 273620,
+      "name": "Freespace 2",
+      "scope": false,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 245,
+      "total": 312
+    },
+    "euro-truck-simulator-2": {
+      "id": 227300,
+      "name": "Euro Truck Simulator 2",
+      "scope": false,
+      "critic": {
+        "score": 79
+      },
+      "release": null,
+      "positive": 751421,
+      "total": 771545
+    },
+    "star-wars-tie-fighter": {
+      "id": 355250,
+      "name": "STAR WARS™: TIE Fighter Special Edition",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 438,
+      "total": 540
+    },
+    "microsoft-flight-simulator-2020": {
+      "id": 1250410,
+      "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+      "scope": true,
+      "critic": {
+        "score": 91
+      },
+      "release": null,
+      "positive": 55802,
+      "total": 70694
+    },
+    "kerbal-space-program": {
+      "id": 220200,
+      "name": "Kerbal Space Program",
+      "scope": false,
+      "critic": {
+        "score": 88
+      },
+      "release": null,
+      "positive": 117424,
+      "total": 122558
+    },
+    "dcs-world": {
+      "id": 223750,
+      "name": "DCS World Steam Edition",
+      "scope": true,
+      "critic": null,
+      "release": null,
+      "positive": 613,
+      "total": 714
+    },
+    "day-of-the-tentacle": {
+      "id": 388210,
+      "name": "Day of the Tentacle Remastered",
+      "scope": true,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 3496,
+      "total": 3576
+    },
+    "no-man-s-sky": {
+      "id": 275850,
+      "name": "No Man's Sky",
+      "scope": false,
+      "critic": {
+        "score": 61
+      },
+      "release": null,
+      "positive": 273321,
+      "total": 324221
+    },
+    "anno-1800": {
+      "id": 916440,
+      "name": "Anno 1800",
+      "scope": false,
+      "critic": {
+        "score": 81
+      },
+      "release": null,
+      "positive": 24882,
+      "total": 30430
+    },
+    "indiana-jones-and-the-fate-of-atlantis": {
+      "id": 6010,
+      "name": "Indiana Jones® and the Fate of Atlantis™",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 1303,
+      "total": 1397
+    },
+    "sam-max-hit-the-road": {
+      "id": 355170,
+      "name": "Sam & Max Hit the Road",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 924,
+      "total": 971
+    },
+    "machinarium": {
+      "id": 40700,
+      "name": "Machinarium",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 17782,
+      "total": 18649
+    },
+    "beneath-a-steel-sky": {
+      "id": 1368340,
+      "name": "Beneath a Steel Sky (1994)",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 0,
+      "total": 0
+    },
+    "dead-cells": {
+      "id": 588650,
+      "name": "Dead Cells",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 153114,
+      "total": 157842
+    },
+    "slay-the-spire": {
+      "id": 646570,
+      "name": "Slay the Spire",
+      "scope": false,
+      "critic": {
+        "score": 89
+      },
+      "release": null,
+      "positive": 188791,
+      "total": 193776
+    },
+    "into-the-breach": {
+      "id": 590380,
+      "name": "Into the Breach",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 18067,
+      "total": 19224
+    },
+    "the-binding-of-isaac-rebirth": {
+      "id": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 415881,
+      "total": 430799
+    },
+    "vampire-survivors": {
+      "id": 1794680,
+      "name": "Vampire Survivors",
+      "scope": false,
+      "critic": {
+        "score": 86
+      },
+      "release": null,
+      "positive": 250293,
+      "total": 254470
+    },
+    "spelunky": {
+      "id": 239350,
+      "name": "Spelunky",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 13555,
+      "total": 14700
+    },
+    "hotline-miami": {
+      "id": 219150,
+      "name": "Hotline Miami",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 107994,
+      "total": 111534
+    },
+    "balatro": {
+      "id": 2379780,
+      "name": "Balatro",
+      "scope": false,
+      "critic": {
+        "score": 90
+      },
+      "release": null,
+      "positive": 160073,
+      "total": 163631
+    },
+    "superhot": {
+      "id": 322500,
+      "name": "SUPERHOT",
+      "scope": false,
+      "critic": {
+        "score": 82
+      },
+      "release": null,
+      "positive": 25700,
+      "total": 27925
+    },
+    "risk-of-rain-2": {
+      "id": 632360,
+      "name": "Risk of Rain 2",
+      "scope": false,
+      "critic": {
+        "score": 85
+      },
+      "release": null,
+      "positive": 228586,
+      "total": 243415
+    },
+    "darkest-dungeon": {
+      "id": 262060,
+      "name": "Darkest Dungeon®",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 130804,
+      "total": 142862
+    },
+    "thimbleweed-park": {
+      "id": 569860,
+      "name": "Thimbleweed Park™",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 3379,
+      "total": 3658
+    },
+    "ftl-faster-than-light": {
+      "id": 212680,
+      "name": "FTL: Faster Than Light",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 59882,
+      "total": 63161
+    },
+    "noita": {
+      "id": 881100,
+      "name": "Noita",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 78285,
+      "total": 82278
+    },
+    "enter-the-gungeon": {
+      "id": 311690,
+      "name": "Enter the Gungeon",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 75913,
+      "total": 79782
+    },
+    "cave-story": {
+      "id": 200900,
+      "name": "Cave Story+",
+      "scope": false,
+      "critic": {
+        "score": 83
+      },
+      "release": null,
+      "positive": 4879,
+      "total": 5297
+    },
+    "metal-slug-3": {
+      "id": 250180,
+      "name": "METAL SLUG 3",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 6342,
+      "total": 7014
+    },
+    "gunstar-heroes": {
+      "id": 71117,
+      "name": "Gunstar Heroes",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 4,
+      "total": 4
+    },
+    "ikaruga": {
+      "id": 253750,
+      "name": "Ikaruga",
+      "scope": false,
+      "critic": {
+        "score": 84
+      },
+      "release": null,
+      "positive": 2118,
+      "total": 2228
+    },
+    "streets-of-rage-2": {
+      "id": 71165,
+      "name": "Streets of Rage 2",
+      "scope": false,
+      "critic": null,
+      "release": null,
+      "positive": 11,
+      "total": 11
+    }
+  },
+  "times": {}
+}

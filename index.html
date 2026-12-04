@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-theme="ember">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse a curated game catalogue and keep a personal play queue.">
+  <meta name="color-scheme" content="dark">
+  <title>Game library | Canon Vault</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <script src="./assets/theme.js"></script>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/vault.js"></script>
+</head>
+<body>
+  <a class="skip-link button" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#library" aria-label="Canon Vault home">
+        <svg class="brand-mark" width="34" height="34" aria-hidden="true"><use href="./assets/icons.svg#vault"/></svg>
+        <span>Canon Vault</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#library" data-view="library" aria-current="page"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#library"/></svg>Library</a>
+        <a href="#queue" data-view="queue"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#queue"/></svg>Play queue <span id="nav-count" class="nav-count" hidden></span></a>
+        <a href="#arcade" data-view="arcade"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arcade"/></svg>Arcade</a>
+      </nav>
+      <div class="select-shell theme-control">
+        <svg class="icon leading-icon" aria-hidden="true"><use href="./assets/icons.svg#moon"/></svg>
+        <select id="theme" aria-label="Theme">
+          <option value="ember">Ember</option>
+          <option value="midnight">Midnight</option>
+          <option value="evergreen">Evergreen</option>
+        </select>
+        <svg class="icon select-chevron" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg>
+      </div>
+    </div>
+  </header>
+  <main class="shell main" id="main" tabindex="-1">
+    <div class="page-head">
+      <div>
+        <h1 id="page-title" tabindex="-1">Game library</h1>
+        <p id="page-description">Browse the collection, find your next game, and track what you finish.</p>
+      </div>
+      <a class="progress-card" id="progress-card" href="#library?status=cleared" hidden>
+        <svg class="icon progress-icon" aria-hidden="true"><use href="./assets/icons.svg#check-circle"/></svg>
+        <span><strong id="progress-count"></strong><span>Games cleared</span></span>
+        <svg class="icon progress-arrow" aria-hidden="true"><use href="./assets/icons.svg#arrow-right"/></svg>
+      </a>
+    </div>
+    <noscript><style>#catalogue-state { display: none; }</style><p class="notice">Enable JavaScript to browse the catalogue and save your play queue.</p></noscript>
+    <p id="storage-warning" class="notice" role="status" hidden></p>
+    <section class="catalogue-state surface" id="catalogue-state" aria-labelledby="load-title">
+      <h2 id="load-title" tabindex="-1">Loading the catalogue</h2>
+      <p id="load-message" role="status">Reading the local catalogue snapshot.</p>
+      <button id="retry" class="button" type="button" hidden>Try again</button>
+    </section>
+    <div class="workspace" id="workspace" data-view="library" hidden>
+      <div class="workspace-main">
+        <section id="library-view" aria-label="Browse games">
+          <form id="filters" class="filters surface" role="search" aria-label="Filter games">
+            <div class="filter-primary">
+              <div class="search-shell">
+                <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search"/></svg>
+                <input id="search" name="q" type="search" aria-label="Search games" placeholder="Search games, studios, or years" autocomplete="off" maxlength="120" aria-keyshortcuts="/">
+                <kbd class="search-key" aria-hidden="true">/</kbd>
+              </div>
+              <div class="select-shell filter-select">
+                <select id="genre" name="genre" aria-label="Genre"><option value="all">All genres</option></select>
+                <svg class="icon select-chevron" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg>
+              </div>
+              <div class="select-shell filter-select">
+                <select id="sort" name="sort" aria-label="Sort games">
+                  <option value="curated">Curated order</option>
+                  <option value="title">Title A–Z</option>
+                  <option value="newest">Newest first</option>
+                  <option value="oldest">Oldest first</option>
+                  <option value="rating">Steam rating</option>
+                  <option value="time" data-time-option>Shortest story</option>
+                </select>
+                <svg class="icon select-chevron" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg>
+              </div>
+            </div>
+            <div class="filter-secondary">
+              <div class="segmented" role="group" aria-label="Play status">
+                <button type="button" data-status="all" aria-pressed="true">All games</button>
+                <button type="button" data-status="queued" aria-pressed="false">Queued</button>
+                <button type="button" data-status="cleared" aria-pressed="false">Cleared</button>
+                <button type="button" data-status="unplayed" aria-pressed="false">Unplayed</button>
+              </div>
+              <div class="filter-actions">
+                <div class="select-shell time-control" id="time-control" hidden>
+                  <select id="time" name="time" aria-label="Main story time">
+                    <option value="all">Any duration</option><option value="short">Up to 15 hours</option>
+                    <option value="medium">Over 15 to 45 hours</option><option value="long">Over 45 hours</option>
+                    <option value="unknown">Time unavailable</option>
+                  </select>
+                  <svg class="icon select-chevron" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg>
+                </div>
+                <button id="reset" class="button button-quiet" type="button" hidden>Reset filters</button>
+              </div>
+            </div>
+          </form>
+          <div class="results-head">
+            <p id="result-count" class="result-count" role="status"></p>
+            <button type="button" id="random" class="button button-quiet" aria-keyshortcuts="R"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#shuffle"/></svg>Random pick</button>
+          </div>
+          <ul class="game-grid" id="game-grid" aria-label="Game results"></ul>
+          <div class="empty surface" id="results-empty" hidden>
+            <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#library"/></svg>
+            <h2 id="empty-title">No matching games</h2>
+            <p id="empty-message">Try another search or clear the filters.</p>
+            <button class="button" type="button" id="empty-reset">Show all games</button>
+          </div>
+          <div class="more-row" id="more-row" hidden><button class="button" type="button" id="more-games">Load more games <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg></button></div>
+        </section>
+        <section id="queue-view" aria-label="Manage your play queue" hidden>
+          <div class="surface queue-panel">
+            <div class="queue-heading">
+              <div>
+                <h2 id="queue-heading" tabindex="-1">Up next</h2>
+                <p id="queue-summary"></p>
+              </div>
+              <button id="mix-queue" type="button" class="button"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#shuffle"/></svg>Mix genres</button>
+            </div>
+            <ol class="queue-list" id="queue-list"></ol>
+            <div class="empty queue-empty" id="queue-empty" hidden>
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#queue"/></svg>
+              <h2>Your queue is empty</h2>
+              <p>Use the bookmark button on a game to add it here.</p>
+              <a class="button button-primary" href="#library">Browse the library</a>
+            </div>
+            <div class="queue-tools" id="queue-tools" hidden>
+              <button type="button" class="button" id="copy-queue"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"/></svg>Copy queue</button>
+              <button type="button" class="button button-quiet" id="clear-queue">Clear queue</button>
+            </div>
+          </div>
+          <div class="surface backup-panel">
+            <div><h2>Save data</h2><p>Move your queue and cleared games between browsers.</p></div>
+            <div class="backup-actions">
+              <button type="button" id="export" class="button"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#download"/></svg>Export</button>
+              <button type="button" id="import" class="button"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#upload"/></svg>Import</button>
+              <input type="file" id="import-file" accept=".json,application/json" hidden>
+            </div>
+          </div>
+          <textarea id="copy-fallback" class="copy-fallback" aria-label="Queue text to copy" readonly hidden></textarea>
+        </section>
+        <section id="arcade-view" aria-label="Backlog Runner arcade" hidden>
+          <div class="arcade-layout">
+            <div class="surface arcade-board">
+              <div class="arcade-header">
+                <div class="segmented" role="group" aria-label="Arcade mode">
+                  <button type="button" id="tab-attract" aria-pressed="true">Attract</button>
+                  <button type="button" id="tab-minigame" aria-pressed="false">Play</button>
+                </div>
+                <p id="crt-score-badge" class="score-label">Best 0000</p>
+              </div>
+              <div class="arcade-screen">
+                <canvas id="arcade-canvas" width="640" height="360" tabindex="0" aria-label="Backlog Runner, press Space, W, or Up to jump" aria-describedby="arcade-instructions">Backlog Runner requires a browser with canvas support.</canvas>
+              </div>
+              <div class="arcade-footer">
+                <p id="crt-hint-text" role="status">Choose Play to start.</p>
+                <div class="arcade-actions">
+                  <button type="button" id="canvas-jump-btn" class="button button-primary" hidden>Jump</button>
+                  <button type="button" id="game-pause-btn" class="button" hidden>Pause</button>
+                  <button type="button" id="game-restart-btn" class="button" hidden>Restart</button>
+                </div>
+              </div>
+            </div>
+            <section class="surface arcade-instructions" aria-labelledby="rules-heading">
+              <h2 id="rules-heading">How to play</h2>
+              <p id="arcade-instructions">Jump over bugs, collect cartridges, and beat your high score. Tap the game or press <kbd>Space</kbd>, <kbd>W</kbd>, or <kbd>↑</kbd> to jump. Press <kbd>P</kbd> to pause while the game is focused.</p>
+              <div class="arcade-actions" role="group" aria-label="Arcade audio">
+                <button type="button" id="sfx-toggle-btn" class="button" aria-pressed="false">Sound effects</button>
+                <button type="button" id="bgm-toggle-btn" class="button" aria-pressed="false">Chiptune</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </div>
+      <aside class="inspector-dock" id="inspector-dock" aria-label="Game record">
+        <section class="inspector surface" id="inspector" aria-labelledby="detail-title">
+          <div class="inspector-bar">
+            <span class="inspector-label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#record"/></svg>Selected game</span>
+            <button id="close-inspector" class="button button-icon" type="button" aria-label="Close game details" hidden><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button>
+          </div>
+          <div class="inspector-main">
+            <div class="inspector-intro">
+              <div id="detail-cover" class="detail-cover"></div>
+              <div class="inspector-identity">
+                <p id="detail-genre" class="genre-label"></p>
+                <h2 id="detail-title" tabindex="-1"></h2>
+                <p id="detail-byline" class="byline"></p>
+                <p id="detail-status" class="status-pill" hidden></p>
+              </div>
+            </div>
+            <p class="detail-description" id="detail-note"></p>
+            <dl class="facts">
+              <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"/></svg>Main story</dt><dd id="detail-time"></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#star"/></svg>Steam rating</dt><dd id="detail-rating"></dd></div>
+              <div id="critic-fact" hidden><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#record"/></svg>Metascore · PC</dt><dd id="detail-critic"></dd></div>
+            </dl>
+            <p id="detail-scope" class="source-note" hidden></p>
+            <details id="detail-sources" class="detail-sources">
+              <summary>Sources &amp; edition</summary>
+              <div class="source-content">
+                <p id="detail-setup" hidden></p>
+                <p id="detail-review-date" hidden></p>
+                <p id="detail-time-source" hidden></p>
+                <p id="detail-cover-source" hidden></p>
+                <ul id="source-links"></ul>
+              </div>
+            </details>
+          </div>
+          <div class="detail-actions">
+            <button type="button" class="button button-primary" id="detail-queue" aria-pressed="false"></button>
+            <button type="button" class="button" id="detail-clear" aria-pressed="false"></button>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Canon Vault</span>
+      <button type="button" id="open-help" class="button button-quiet" aria-keyshortcuts="Shift+/">Help &amp; sources</button>
+    </div>
+  </footer>
+  <dialog id="inspector-dialog" class="dialog inspector-dialog" aria-labelledby="detail-title"></dialog>
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <form method="dialog" class="dialog-content">
+      <h2 id="confirm-title"></h2><p id="confirm-message"></p>
+      <div class="dialog-actions"><button class="button" type="submit" value="cancel" autofocus>Cancel</button><button id="confirm-action" class="button button-primary" type="submit" value="confirm"></button></div>
+    </form>
+  </dialog>
+  <dialog id="help-dialog" class="dialog" aria-labelledby="help-title">
+    <div class="dialog-content">
+      <div class="dialog-heading"><h2 id="help-title">Help &amp; sources</h2><form method="dialog"><button type="submit" class="button button-icon" aria-label="Close help" autofocus><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button></form></div>
+      <dl class="shortcuts">
+        <div><dt><kbd>/</kbd></dt><dd>Search the library</dd></div>
+        <div><dt><kbd>R</kbd></dt><dd>Pick an unplayed game from the results</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>Open this help</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Close a dialog</dd></div>
+      </dl>
+      <label class="shortcut-toggle"><input id="shortcuts-enabled" type="checkbox" checked> Enable single-key shortcuts</label>
+      <p>Queue and cleared games are saved in this browser. Export a backup from Play queue to move them to another device.</p>
+      <p>Release metadata comes from Wikidata or the matching Steam edition. Steam ratings are the share of Steam-purchaser reviews that recommend a game. PC Metascores are shown when Steam supplies them. Main-story times come from IGDB when available.</p>
+      <ul class="help-sources">
+        <li><a href="https://www.wikidata.org/wiki/Wikidata:Main_Page" target="_blank" rel="noopener noreferrer">Wikidata</a></li>
+        <li><a href="https://partner.steamgames.com/doc/webapi/IUserReviewsService" target="_blank" rel="noopener noreferrer">Steamworks</a></li>
+        <li><a href="https://api-docs.igdb.com/#game-time-to-beat" target="_blank" rel="noopener noreferrer">IGDB</a></li>
+        <li><a href="./artwork-sources.json" target="_blank" rel="noopener noreferrer">Artwork credits</a></li>
+      </ul>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" hidden><p id="toast-message"></p><button id="undo" class="button" type="button" hidden>Undo</button><button id="dismiss-toast" class="button button-icon" type="button" aria-label="Dismiss message"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button></div>
+  <div id="announcements" role="status" class="sr-only"></div>
+</body>
+</html>

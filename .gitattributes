@@ -1,0 +1,5 @@
+* text=auto
+*.json text eol=lf
+*.webp binary
+*.woff2 binary
+*-OFL.txt -text

@@ -1,0 +1,7 @@
+{
+  "wikidata": "https://www.wikidata.org/w/api.php",
+  "steamStore": "https://store.steampowered.com/api/appdetails",
+  "steamReviews": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "twitchToken": "https://id.twitch.tv/oauth2/token",
+  "igdb": "https://api.igdb.com/v4/"
+}

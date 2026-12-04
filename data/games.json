@@ -1,0 +1,3430 @@
+[
+  {
+    "id": "half-life",
+    "title": "Half-Life",
+    "genre": "fps",
+    "note": "Play as physicist Gordon Freeman after an experiment at Black Mesa opens the way to hostile creatures and a military cleanup. Fighting, exploration and environmental puzzles unfold without taking you away from Gordon’s perspective.",
+    "setup": "PC Native / Black Mesa optional",
+    "wikidata": {
+      "id": "Q279744",
+      "page": "Half-Life (video game)"
+    }
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "genre": "platform",
+    "note": "Explore Hallownest as a small knight, opening routes with new movement abilities and challenging difficult bosses. Charms let you alter your build while fragments of dialogue and scenery reveal the kingdom’s history.",
+    "setup": "Voidheart Edition (PC Native)",
+    "wikidata": {
+      "id": "Q29300592",
+      "page": "Hollow Knight"
+    }
+  },
+  {
+    "id": "bg3",
+    "title": "Baldur's Gate 3",
+    "genre": "rpg",
+    "note": "Explore the Forgotten Realms with a custom hero or an origin character. Turn-based battles, character choices and the environment interact in a campaign that can be played alone or cooperatively.",
+    "setup": "PC Native",
+    "wikidata": {
+      "id": "Q64441774",
+      "page": "Baldur's Gate 3"
+    }
+  },
+  {
+    "id": "hades",
+    "title": "Hades",
+    "genre": "classics",
+    "note": "Each escape attempt combines fast combat with temporary boons from the gods. New conversations and permanent upgrades make repeated runs advance both the story and your options.",
+    "setup": "PC Native",
+    "wikidata": {
+      "id": "Q59756366",
+      "page": "Hades (video game)"
+    }
+  },
+  {
+    "id": "re4",
+    "title": "Resident Evil 4",
+    "genre": "horror",
+    "note": "Leon Kennedy fights through crowds of enemies while managing ammunition, inventory space and weapons. The original and its remake share the premise but differ in controls, presentation and encounter design.",
+    "setup": "This entry tracks the 2005 original. The 2023 remake is a separate release.",
+    "wikidata": {
+      "id": "Q275950",
+      "page": "Resident Evil 4"
+    },
+    "steam": {
+      "id": 254700,
+      "name": "Resident Evil 4 (2005)"
+    }
+  },
+  {
+    "id": "celeste",
+    "title": "Celeste",
+    "genre": "platform",
+    "note": "Run, jump, climb and dash through compact platforming rooms with quick restarts after each mistake. The story follows Madeline’s struggle on the mountain, and optional challenges extend the climb.",
+    "setup": "PC Native + Chapter 9",
+    "wikidata": {
+      "id": "Q28451532",
+      "page": "Celeste (video game)"
+    }
+  },
+  {
+    "id": "elden-ring",
+    "title": "Elden Ring + Shadow",
+    "genre": "rpg",
+    "note": "The Tarnished crosses the Lands Between, discovering dungeons, bosses and optional paths at a largely self-directed pace. Builds, summoned allies and weapon skills offer many ways through its encounters.",
+    "group": true,
+    "setup": "PC Native + Shadow of Erdtree",
+    "wikidata": {
+      "id": "Q64826862",
+      "page": "Elden Ring"
+    }
+  },
+  {
+    "id": "portal",
+    "title": "Portal / Portal 2",
+    "genre": "platform",
+    "note": "Portal and Portal 2 turn momentum and spatial reasoning into puzzles inside Aperture Science. The sequel expands the tools and story and includes a separate cooperative campaign.",
+    "group": true,
+    "setup": "PC Native (Co-op included)",
+    "wikidata": {
+      "id": "Q274897",
+      "page": "Portal (video game)"
+    }
+  },
+  {
+    "id": "the-witness",
+    "title": "The Witness",
+    "genre": "platform",
+    "note": "Island of environmental puzzles with deep discovery.",
+    "wikidata": {
+      "id": "Q1711359",
+      "page": "The Witness (2016 video game)"
+    }
+  },
+  {
+    "id": "outer-wilds",
+    "title": "Outer Wilds",
+    "genre": "platform",
+    "note": "Time-loop space exploration mystery. Best experienced blind.",
+    "wikidata": {
+      "id": "Q19631660",
+      "page": "Outer Wilds"
+    }
+  },
+  {
+    "id": "dishonored",
+    "title": "Dishonored / Dishonored 2",
+    "genre": "fps",
+    "note": "The two Dishonored campaigns place an assassin in dense, multi-route missions. Teleportation, observation and improvised gadgets let you avoid enemies or confront them, with consequences for the world.",
+    "group": true,
+    "setup": "Definitive Edition (D1)",
+    "wikidata": {
+      "id": "Q323264",
+      "page": "Dishonored"
+    }
+  },
+  {
+    "id": "stardew",
+    "title": "Stardew Valley",
+    "genre": "classics",
+    "note": "Grow crops, fish, explore mines and get to know the residents of Pelican Town. The seasons set a gentle rhythm, but you can choose which projects and relationships to pursue.",
+    "setup": "PC Native v1.6+",
+    "wikidata": {
+      "id": "Q23013817",
+      "page": "Stardew Valley"
+    }
+  },
+  {
+    "id": "half-life-2",
+    "title": "Half-Life 2 + Episodes",
+    "genre": "fps",
+    "note": "Gordon Freeman joins the resistance in City 17 and its surroundings, using improvised weapons and the gravity gun against the Combine. The episodes continue the story with tighter, character-focused campaigns.",
+    "group": true,
+    "setup": "Steam 20th Anniversary Update",
+    "wikidata": {
+      "id": "Q193581",
+      "page": "Half-Life 2"
+    }
+  },
+  {
+    "id": "doom",
+    "title": "Doom / Doom II",
+    "genre": "fps",
+    "note": "Doom and Doom II send a lone marine through sprawling, secret-filled levels. Resource management, enemy infighting and constant movement keep their combat direct and demanding.",
+    "group": true,
+    "setup": "For the original campaigns, compare the official re-release with GZDoom.",
+    "wikidata": {
+      "id": "Q189784",
+      "page": "Doom (1993 video game)"
+    }
+  },
+  {
+    "id": "quake",
+    "title": "Quake",
+    "genre": "fps",
+    "note": "Quake trades the military bases of Doom for gothic fortresses and otherworldly dimensions. Its fast movement, rocket jumps and deathmatch arenas helped establish the shape of the arena shooter.",
+    "setup": "Quakespasm / Nightdive Remaster",
+    "wikidata": {
+      "id": "Q217423",
+      "page": "Quake (video game)"
+    }
+  },
+  {
+    "id": "bioshock",
+    "title": "BioShock",
+    "genre": "fps",
+    "note": "After a plane crash, investigate the ruined city and confront its altered inhabitants. Firearms, genetic powers and environmental hazards offer different ways to approach each encounter.",
+    "setup": "BioShock Remastered",
+    "wikidata": {
+      "id": "Q57270",
+      "page": "BioShock"
+    }
+  },
+  {
+    "id": "deus-ex",
+    "title": "Deus Ex",
+    "genre": "fps",
+    "note": "As augmented agent JC Denton, investigate a global crisis through missions that allow combat, stealth, hacking and conversation. Character upgrades and decisions open different routes through the story.",
+    "setup": "Kentie Launcher / GMDX",
+    "wikidata": {
+      "id": "Q644793",
+      "page": "Deus Ex (video game)"
+    },
+    "steam": {
+      "id": 6910,
+      "name": "Deus Ex: Game of the Year Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "system-shock-2",
+    "title": "System Shock 2",
+    "genre": "fps",
+    "note": "Explore the Von Braun while managing ammunition, equipment and cybernetic abilities. Audio logs gradually reveal what happened aboard the ship as you confront its infected crew and the AI SHODAN.",
+    "setup": "Nightdive Remaster / Patches",
+    "wikidata": {
+      "id": "Q1371495",
+      "page": "System Shock 2"
+    },
+    "steam": {
+      "id": 238210,
+      "name": "System Shock® 2 (1999)"
+    }
+  },
+  {
+    "id": "doom-eternal",
+    "title": "Doom Eternal",
+    "genre": "fps",
+    "note": "As the Doom Slayer, combine movement, weapon switching and close-range executions against relentless enemy formations. Different tools replenish health, armor and ammunition, pushing you to stay on the offensive.",
+    "setup": "PC Native + Ancient Gods DLC",
+    "wikidata": {
+      "id": "Q55662649",
+      "page": "Doom Eternal"
+    }
+  },
+  {
+    "id": "prey-2017",
+    "title": "Prey",
+    "genre": "fps",
+    "note": "Morgan Yu searches Talos I for answers while creatures called Typhon infiltrate its rooms and systems. Improvised tools, alien abilities and interconnected routes support both careful exploration and combat.",
+    "setup": "PC Native + Mooncrash DLC",
+    "wikidata": {
+      "id": "Q4047343",
+      "page": "Prey (2017 video game)"
+    },
+    "steam": {
+      "id": 480490,
+      "name": "Prey"
+    }
+  },
+  {
+    "id": "bg2",
+    "title": "Baldur's Gate II + ToB",
+    "genre": "rpg",
+    "note": "In and around Athkatla, assemble companions, pursue the mage Irenicus and navigate quests with real tactical depth. Throne of Bhaal continues the story toward the conclusion of the Bhaalspawn saga.",
+    "group": true,
+    "setup": "Enhanced Edition",
+    "wikidata": {
+      "id": "Q804859",
+      "page": "Baldur's Gate II: Shadows of Amn"
+    }
+  },
+  {
+    "id": "planescape",
+    "title": "Planescape: Torment",
+    "genre": "rpg",
+    "note": "As the Nameless One, explore the strange city of Sigil and question its inhabitants about identity and mortality. Dialogue, companions and unusual quests carry as much weight as combat.",
+    "setup": "Enhanced Edition",
+    "wikidata": {
+      "id": "Q847638",
+      "page": "Planescape: Torment"
+    }
+  },
+  {
+    "id": "mass-effect",
+    "title": "Mass Effect Legendary Edition",
+    "genre": "rpg",
+    "note": "Commander Shepard assembles a crew to confront a threat to the galaxy. The Legendary Edition brings together the three campaigns, combining squad-based action, exploration and relationships that carry across games.",
+    "setup": "Legendary Edition (ME1-3)",
+    "wikidata": {
+      "id": "Q101246186",
+      "page": "Mass Effect Legendary Edition"
+    }
+  },
+  {
+    "id": "dao",
+    "title": "Dragon Age: Origins",
+    "genre": "rpg",
+    "note": "Choose an origin and build a party to confront the Blight in Ferelden. Conversations, companion loyalties and tactical combat shape a dark-fantasy campaign with several possible outcomes.",
+    "setup": "Ultimate Edition + 4GB Patch",
+    "wikidata": {
+      "id": "Q735926",
+      "page": "Dragon Age: Origins"
+    },
+    "steam": {
+      "id": 47810,
+      "name": "Dragon Age: Origins - Ultimate Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "witcher-3",
+    "title": "The Witcher 3: Wild Hunt (Complete Edition)",
+    "genre": "rpg",
+    "note": "As Geralt, follow contracts and investigate villages, cities and wilderness across the Continent. Decisions often complicate the difference between monsters and people; the expansions add substantial new stories.",
+    "setup": "Complete Edition (HoS + B&W)",
+    "wikidata": {
+      "id": "Q4267401",
+      "page": "The Witcher 3: Wild Hunt"
+    },
+    "wikiScope": "Base game, The Witcher 3: Wild Hunt",
+    "noTime": true
+  },
+  {
+    "id": "dark-souls",
+    "title": "Dark Souls: Remastered",
+    "genre": "rpg",
+    "note": "Fight through Lordran with deliberate attacks, limited resources and repeated trips from bonfires. Shortcuts slowly reveal how its areas fit together, while its story is scattered through the world.",
+    "setup": "Remastered Edition",
+    "wikidata": {
+      "id": "Q55728812",
+      "label": "Dark Souls: Remastered"
+    },
+    "steam": {
+      "id": 570940,
+      "name": "DARK SOULS: REMASTERED",
+      "storeRelease": true
+    }
+  },
+  {
+    "id": "dark-souls-3",
+    "title": "Dark Souls III",
+    "genre": "rpg",
+    "note": "Dark Souls III emphasizes brisker combat and a wide variety of bosses while retaining the series’ stamina management and interconnected routes. Its expansions add new areas and late-game challenges.",
+    "setup": "The Fire Fades / Deluxe",
+    "wikidata": {
+      "id": "Q20112508",
+      "page": "Dark Souls III"
+    }
+  },
+  {
+    "id": "sekiro",
+    "title": "Sekiro: Shadows Die Twice",
+    "genre": "rpg",
+    "note": "Set in a fictionalized Sengoku-era Japan, Sekiro centers on sword clashes, deflections and breaking an enemy’s posture. A grappling hook opens vertical routes and supports stealth before direct duels.",
+    "setup": "GOTY Edition",
+    "wikidata": {
+      "id": "Q54906424",
+      "page": "Sekiro: Shadows Die Twice"
+    },
+    "steam": {
+      "id": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "new-vegas",
+    "title": "Fallout: New Vegas Ultimate",
+    "genre": "rpg",
+    "note": "After surviving an ambush, travel between settlements and rival factions around New Vegas. Skills, reputation and dialogue influence quests, while the expansions explore different corners of the wasteland.",
+    "setup": "Check the edition and the Viva New Vegas guide before installing community patches.",
+    "wikidata": {
+      "id": "Q753749",
+      "page": "Fallout: New Vegas"
+    },
+    "wikiScope": "Base game, Fallout: New Vegas",
+    "steam": {
+      "id": 22380,
+      "name": "Fallout: New Vegas",
+      "scope": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "morrowind",
+    "title": "The Elder Scrolls III: Morrowind",
+    "genre": "rpg",
+    "note": "Morrowind gives you a largely self-directed role in a society shaped by great houses, religious orders and an ancient prophecy. Directions, skills and exploration matter more than following a waypoint.",
+    "setup": "OpenMW is an alternative engine. It requires the original game data.",
+    "wikidata": {
+      "id": "Q718448",
+      "page": "The Elder Scrolls III: Morrowind"
+    },
+    "steam": {
+      "id": 22320,
+      "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "oblivion",
+    "title": "The Elder Scrolls IV: Oblivion",
+    "genre": "rpg",
+    "note": "Create a character, join guilds and travel through an imperial province threatened by invading Daedra. The Shivering Isles expansion adds a distinct realm ruled by the unpredictable Sheogorath.",
+    "setup": "GOTY Deluxe + Shivering Isles",
+    "wikidata": {
+      "id": "Q49607",
+      "page": "The Elder Scrolls IV: Oblivion"
+    },
+    "steam": {
+      "id": 22330,
+      "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
+      "scope": true
+    }
+  },
+  {
+    "id": "skyrim",
+    "title": "The Elder Scrolls V: Skyrim",
+    "genre": "rpg",
+    "note": "As the Dragonborn, follow the main conflict or wander through mountains, tombs and towns at your own pace. Skills improve through use, and factions offer separate quest lines.",
+    "setup": "Special / Anniversary Edition",
+    "wikidata": {
+      "id": "Q323862",
+      "page": "The Elder Scrolls V: Skyrim"
+    }
+  },
+  {
+    "id": "cyberpunk",
+    "title": "Cyberpunk 2077 + Phantom",
+    "genre": "rpg",
+    "note": "As V, navigate corporate power, street gangs and a dangerous piece of technology lodged in your head. Combat, hacking and conversation support different builds; Phantom Liberty adds a spy-thriller story.",
+    "group": true,
+    "setup": "Ultimate Edition (2.0+)",
+    "wikidata": {
+      "id": "Q3182559",
+      "page": "Cyberpunk 2077"
+    }
+  },
+  {
+    "id": "dos2",
+    "title": "Divinity: Original Sin 2",
+    "genre": "rpg",
+    "note": "Explore a reactive fantasy world with up to four characters, each with their own motives. Turn-based combat rewards combining elemental surfaces, spells, movement and the surrounding terrain.",
+    "setup": "Definitive Edition",
+    "wikidata": {
+      "id": "Q20899735",
+      "page": "Divinity: Original Sin II"
+    },
+    "steam": {
+      "id": 435150,
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "wrath",
+    "title": "Pathfinder: Wrath of the Righteous",
+    "genre": "rpg",
+    "note": "Build a party from a broad range of tabletop-inspired classes and abilities. Mythic paths change the commander’s powers and story as the campaign moves between tactical encounters and crusade management.",
+    "setup": "Enhanced / GOTY Edition",
+    "wikidata": {
+      "id": "Q106795987",
+      "page": "Pathfinder: Wrath of the Righteous"
+    },
+    "steam": {
+      "id": 1184370,
+      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "starcraft",
+    "title": "StarCraft / Brood War",
+    "genre": "strategy",
+    "note": "The Terrans, Zerg and Protoss each field distinct units and economies across an interwoven campaign. Brood War continues the conflict and adds units that became central to competitive play.",
+    "group": true,
+    "setup": "StarCraft: Remastered",
+    "wikidata": {
+      "id": "Q165929",
+      "page": "StarCraft (video game)"
+    }
+  },
+  {
+    "id": "warcraft-3",
+    "title": "Warcraft III + Frozen Throne",
+    "genre": "strategy",
+    "note": "Warcraft III combines base building with named heroes who gain levels and items. Its campaigns follow several factions, while The Frozen Throne continues the story and expands their options.",
+    "group": true,
+    "setup": "Classic 1.27 / Custom Maps",
+    "wikidata": {
+      "id": "Q207948",
+      "page": "Warcraft III: Reign of Chaos"
+    }
+  },
+  {
+    "id": "aoe2",
+    "title": "Age of Empires II: Definitive Edition",
+    "genre": "strategy",
+    "note": "Gather resources, advance your civilization and balance production with battlefield tactics. The Definitive Edition collects a wide range of campaigns, civilizations and skirmish options.",
+    "setup": "Definitive Edition",
+    "wikidata": {
+      "id": "Q63463133",
+      "page": "Age of Empires II: Definitive Edition"
+    },
+    "steam": {
+      "id": 813780,
+      "name": "Age of Empires II: Definitive Edition"
+    }
+  },
+  {
+    "id": "civ",
+    "title": "Civilization V / VI",
+    "genre": "strategy",
+    "note": "Civilization V and VI ask you to manage cities, research, diplomacy and military power from antiquity onward. Each offers several routes to victory and a strong reason to plan one turn ahead.",
+    "group": true,
+    "setup": "Complete / Anthology",
+    "wikidata": {
+      "id": "Q2385",
+      "page": "Civilization V"
+    }
+  },
+  {
+    "id": "xcom2",
+    "title": "XCOM 2 + WotC",
+    "genre": "strategy",
+    "note": "Manage a mobile headquarters and send a customizable squad into turn-based missions where mistakes can cost soldiers permanently. War of the Chosen adds new factions, enemies and campaign systems.",
+    "group": true,
+    "setup": "War of the Chosen + AML",
+    "wikidata": {
+      "id": "Q20030150",
+      "page": "XCOM 2"
+    }
+  },
+  {
+    "id": "tw-warhammer",
+    "title": "Total War: Warhammer III",
+    "genre": "strategy",
+    "note": "Total War: Warhammer III pairs a turn-based campaign of diplomacy and conquest with real-time battles. Its factions range from human kingdoms to demons and other armies from the setting.",
+    "setup": "Immortal Empires Campaign",
+    "wikidata": {
+      "id": "Q105427208",
+      "page": "Total War: Warhammer III"
+    }
+  },
+  {
+    "id": "tw-warhammer-2",
+    "title": "Total War: Warhammer II",
+    "genre": "strategy",
+    "note": "The second Total War: Warhammer combines turn-based campaigns with real-time battles. Its Mortal Empires campaign brings together the first two games for players who own both.",
+    "setup": "PC native; Mortal Empires requires the first game",
+    "wikidata": {
+      "id": "Q29061507",
+      "page": "Total War: Warhammer II"
+    }
+  },
+  {
+    "id": "coh",
+    "title": "Company of Heroes",
+    "genre": "strategy",
+    "note": "Company of Heroes makes cover, suppression and control points central to its real-time tactics. Units gain experience as you manage resources and adapt to a destructible battlefield.",
+    "setup": "Complete Pack",
+    "wikidata": {
+      "id": "Q500851",
+      "page": "Company of Heroes (video game)"
+    }
+  },
+  {
+    "id": "coh-2",
+    "title": "Company of Heroes 2",
+    "genre": "strategy",
+    "note": "Company of Heroes 2 combines cover, suppression and resource control with a Soviet campaign and multiplayer battles. Weather and sightlines affect some encounters.",
+    "setup": "PC native",
+    "wikidata": {
+      "id": "Q2096469",
+      "page": "Company of Heroes 2"
+    }
+  },
+  {
+    "id": "coh-3",
+    "title": "Company of Heroes 3",
+    "genre": "strategy",
+    "note": "Company of Heroes 3 combines real-time battles with campaigns in Italy and North Africa. Cover, combined arms and control of territory shape its engagements.",
+    "setup": "PC native",
+    "wikidata": {
+      "id": "Q107518015",
+      "page": "Company of Heroes 3"
+    }
+  },
+  {
+    "id": "zelda-lttp",
+    "title": "The Legend of Zelda: A Link to the Past",
+    "genre": "platform",
+    "note": "Guide Link through dungeons, acquire tools and use them to reach new areas in the Light and Dark Worlds. Its secrets and item-based progression became a model for later action adventures.",
+    "setup": "RetroArch (bsnes / Snes9x)",
+    "wikidata": {
+      "id": "Q370055",
+      "page": "The Legend of Zelda: A Link to the Past"
+    }
+  },
+  {
+    "id": "zelda-oot",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "genre": "platform",
+    "note": "Link explores a three-dimensional Hyrule, solves themed dungeons and learns songs on the ocarina. The two time periods change the world and open different routes through the adventure.",
+    "setup": "Ship of Harkinian PC / Dolphin",
+    "wikidata": {
+      "id": "Q213911",
+      "page": "The Legend of Zelda: Ocarina of Time"
+    }
+  },
+  {
+    "id": "super-metroid",
+    "title": "Super Metroid",
+    "genre": "platform",
+    "note": "As Samus Aran, descend through the interconnected regions of Zebes and find upgrades that unlock new routes. Sparse dialogue leaves the environment and its dangers to tell much of the story.",
+    "setup": "RetroArch (bsnes)",
+    "wikidata": {
+      "id": "Q1194825",
+      "page": "Super Metroid"
+    }
+  },
+  {
+    "id": "sotn",
+    "title": "Castlevania: Symphony of the Night",
+    "genre": "platform",
+    "note": "Explore a large gothic castle, uncover secrets and collect weapons and abilities that change how you fight and move. Role-playing progression gives this Castlevania a different rhythm from its stage-based predecessors.",
+    "setup": "DuckStation (PS1) / Requiem",
+    "wikidata": {
+      "id": "Q2007022",
+      "page": "Castlevania: Symphony of the Night"
+    }
+  },
+  {
+    "id": "mario-canon",
+    "title": "Super Mario World / 64 / Odyssey",
+    "genre": "platform",
+    "note": "Super Mario World, Super Mario 64 and Super Mario Odyssey each use jumping and exploration differently. Their courses reward experimentation, whether in side-scrolling stages or open three-dimensional spaces.",
+    "group": true,
+    "setup": "RetroArch / SM64 PC / Ryujinx",
+    "wikidata": {
+      "id": "Q853143",
+      "page": "Super Mario World"
+    }
+  },
+  {
+    "id": "gta-sa",
+    "title": "Grand Theft Auto: San Andreas",
+    "genre": "openworld",
+    "note": "As CJ, follow a story of family, gangs and corruption while exploring a large fictionalized version of California and Nevada. Missions mix driving, combat and side activities across the state.",
+    "setup": "Original PC v1.0 + SilentPatch",
+    "wikidata": {
+      "id": "Q83265",
+      "page": "Grand Theft Auto: San Andreas"
+    }
+  },
+  {
+    "id": "gta-v",
+    "title": "Grand Theft Auto V",
+    "genre": "openworld",
+    "note": "Switch between Michael, Franklin and Trevor as their lives intersect in a sprawling modern city. Story missions, exploration and side activities fill the surrounding countryside and streets.",
+    "setup": "PC Enhanced",
+    "wikidata": {
+      "id": "Q17452",
+      "page": "Grand Theft Auto V"
+    },
+    "steam": {
+      "id": 271590,
+      "name": "Grand Theft Auto V Legacy",
+      "scope": true
+    }
+  },
+  {
+    "id": "rdr2",
+    "title": "Red Dead Redemption 2",
+    "genre": "openworld",
+    "note": "Arthur Morgan travels with the Van der Linde gang through a detailed landscape of towns, camps and wilderness. Slow-burn character writing sits alongside gunfights, hunting and exploration.",
+    "setup": "PC Native",
+    "wikidata": {
+      "id": "Q27438121",
+      "page": "Red Dead Redemption 2"
+    }
+  },
+  {
+    "id": "mgs1",
+    "title": "Metal Gear Solid",
+    "genre": "openworld",
+    "note": "Solid Snake sneaks through Shadow Moses, avoiding patrols and confronting a group of unusual specialists. Radio conversations and inventive boss encounters give the stealth mission its distinctive character.",
+    "setup": "DuckStation (PS1) / Master Col.",
+    "wikidata": {
+      "id": "Q6582527",
+      "page": "Metal Gear Solid (video game)"
+    }
+  },
+  {
+    "id": "mgs3",
+    "title": "Metal Gear Solid 3",
+    "genre": "openworld",
+    "note": "Snake Eater takes stealth into the wilderness, where camouflage, injuries and supplies matter. Its Cold War story builds toward a series of memorable confrontations and a costly final mission.",
+    "setup": "PCSX2 / Master Collection",
+    "wikidata": {
+      "id": "Q247935",
+      "page": "Metal Gear Solid 3: Snake Eater"
+    },
+    "steam": {
+      "id": 2131650,
+      "name": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version",
+      "scope": true
+    }
+  },
+  {
+    "id": "botw",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "genre": "openworld",
+    "note": "Breath of the Wild gives Link a broad landscape to climb, explore and experiment with. Weather, physics and simple tools interact across shrines, wilderness encounters and the journey toward Hyrule Castle.",
+    "setup": "Cemu (Wii U) / Switch",
+    "wikidata": {
+      "id": "Q17185964",
+      "page": "The Legend of Zelda: Breath of the Wild"
+    }
+  },
+  {
+    "id": "sh2",
+    "title": "Silent Hill 2",
+    "genre": "horror",
+    "note": "Silent Hill 2 blends exploration, puzzles and scarce combat resources with a story about grief and guilt. The original and the later remake each interpret its locations and atmosphere differently.",
+    "setup": "This entry tracks the 2001 original. The 2024 remake is a separate release.",
+    "wikidata": {
+      "id": "Q752835",
+      "page": "Silent Hill 2"
+    }
+  },
+  {
+    "id": "alien-iso",
+    "title": "Alien: Isolation",
+    "genre": "horror",
+    "note": "Amanda Ripley searches Sevastopol for answers about her mother while scavenging tools and avoiding threats. The alien’s unpredictable presence makes sound, concealment and careful movement central to survival.",
+    "setup": "PC Native + Alias Isolation",
+    "wikidata": {
+      "id": "Q15613717",
+      "page": "Alien: Isolation"
+    }
+  },
+  {
+    "id": "stalker",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "genre": "horror",
+    "note": "Shadow of Chernobyl combines exploration, harsh gunfights and scavenging around a fictionalized exclusion zone. Community modifications offer different ways to revisit its atmosphere and survival systems.",
+    "setup": "ZRP Bugfix or GAMMA Modpack",
+    "wikidata": {
+      "id": "Q215861",
+      "page": "S.T.A.L.K.E.R.: Shadow of Chernobyl"
+    }
+  },
+  {
+    "id": "stalker-cop",
+    "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+    "genre": "horror",
+    "note": "Call of Pripyat follows an undercover agent through dangerous open areas, settlements and anomalies. Scavenging, faction encounters and quests give the expedition its unpredictable rhythm.",
+    "setup": "PC original or Enhanced Edition",
+    "wikidata": {
+      "id": "Q788762",
+      "page": "S.T.A.L.K.E.R.: Call of Pripyat"
+    }
+  },
+  {
+    "id": "thief",
+    "title": "Thief: The Dark Project / Thief II",
+    "genre": "classics",
+    "note": "As Garrett, listen to patrols, avoid light and find routes through detailed missions. Thief and its sequel reward patience and observation over a direct fight.",
+    "group": true,
+    "setup": "TFix / NewDark Engine",
+    "wikidata": {
+      "id": "Q931737",
+      "page": "Thief: The Dark Project"
+    }
+  },
+  {
+    "id": "grim-fandango",
+    "title": "Grim Fandango Remastered",
+    "genre": "classics",
+    "note": "Manny Calavera navigates a noir-inspired afterlife filled with strange characters and puzzles. The remaster updates presentation and controls while preserving the original adventure’s story.",
+    "setup": "Remastered Edition",
+    "wikidata": {
+      "id": "Q107424189",
+      "label": "Grim Fandango Remastered"
+    },
+    "steam": {
+      "id": 316790,
+      "name": "Grim Fandango Remastered",
+      "storeRelease": true
+    }
+  },
+  {
+    "id": "kotor",
+    "title": "Star Wars: Knights of the Old Republic",
+    "genre": "classics",
+    "note": "Travel with a party of companions, make choices along the light and dark sides and develop your character’s abilities. The adventure is set thousands of years before the Star Wars films.",
+    "setup": "PC Native + Widescreen Fix",
+    "wikidata": {
+      "id": "Q725902",
+      "page": "Star Wars: Knights of the Old Republic (video game)"
+    }
+  },
+  {
+    "id": "ff-golden",
+    "title": "Final Fantasy VI / VII / IX",
+    "genre": "classics",
+    "note": "Final Fantasy VI follows an ensemble resisting an empire; VII moves through an industrial world threatened by catastrophe; IX returns to a more storybook fantasy. Each combines party-building, exploration and turn-based combat.",
+    "group": true,
+    "setup": "Pixel Remaster / 7th Heaven / Moguri",
+    "wikidata": {
+      "id": "Q535940",
+      "page": "Final Fantasy VI"
+    }
+  },
+  {
+    "id": "chrono-trigger",
+    "title": "Chrono Trigger",
+    "genre": "classics",
+    "note": "Move between periods of the same world, recruit allies and combine characters’ abilities in combat. Choices and discoveries can lead to several different endings.",
+    "setup": "SNES (RetroArch) / Patched Steam",
+    "wikidata": {
+      "id": "Q761815",
+      "page": "Chrono Trigger"
+    }
+  },
+  {
+    "id": "persona",
+    "title": "Persona 4 Golden / 5 Royal",
+    "genre": "classics",
+    "note": "Persona 4 Golden and Persona 5 Royal combine a calendar of daily activities with turn-based dungeon exploration. Building relationships strengthens the abilities you bring into combat.",
+    "group": true,
+    "setup": "Golden / Royal Editions",
+    "wikidata": {
+      "id": "Q568609",
+      "page": "Persona 4"
+    }
+  },
+  {
+    "id": "counter-strike",
+    "title": "Counter-Strike 1.6 / Global Offensive / CS2",
+    "genre": "classics",
+    "note": "Counter-Strike 1.6, Global Offensive and Counter-Strike 2 pit attackers against defenders in objective-based rounds. Weapon purchases, utility and map knowledge reward teamwork as much as aiming.",
+    "group": true,
+    "setup": "Steam; Global Offensive is a legacy version of CS2",
+    "wikidata": {
+      "id": "Q163628",
+      "page": "Counter-Strike (video game)"
+    }
+  },
+  {
+    "id": "counter-strike-source",
+    "title": "Counter-Strike: Source",
+    "genre": "classics",
+    "note": "Source carries the team-based bomb and hostage scenarios into updated maps with new physics and presentation. It remains a separate entry in the series.",
+    "setup": "Steam native",
+    "wikidata": {
+      "id": "Q473673",
+      "page": "Counter-Strike: Source"
+    },
+    "noTime": true
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft",
+    "genre": "classics",
+    "note": "Explore generated landscapes, craft tools and construct anything from a shelter to a redstone machine. Play alone or with others, using survival’s resources and dangers or creative mode’s open palette.",
+    "setup": "Java Edition + Sodium/Iris",
+    "wikidata": {
+      "id": "Q49740",
+      "page": "Minecraft"
+    }
+  },
+  {
+    "id": "half-life-alyx",
+    "title": "Half-Life: Alyx",
+    "genre": "fps",
+    "note": "VR's flagship. Interaction detail and set-piece pacing that nothing else in VR touches.",
+    "wikidata": {
+      "id": "Q75653574",
+      "page": "Half-Life: Alyx"
+    }
+  },
+  {
+    "id": "doom-2016",
+    "title": "Doom (2016)",
+    "genre": "fps",
+    "note": "Revived the series with fast, aggressive glory-kill combat and great level design.",
+    "wikidata": {
+      "id": "Q513867",
+      "page": "Doom (2016 video game)"
+    }
+  },
+  {
+    "id": "doom-3",
+    "title": "Doom 3",
+    "genre": "fps",
+    "note": "Dark, slow-burn sci-fi horror shooter with a superb atmosphere. Play the BFG Edition.",
+    "wikidata": {
+      "id": "Q203310",
+      "page": "Doom 3"
+    }
+  },
+  {
+    "id": "quake-ii",
+    "title": "Quake II",
+    "genre": "fps",
+    "note": "Industrial sci-fi campaign, tight movement, and a strong multiplayer scene.",
+    "wikidata": {
+      "id": "Q737103",
+      "page": "Quake II"
+    }
+  },
+  {
+    "id": "unreal",
+    "title": "Unreal",
+    "genre": "fps",
+    "note": "Gorgeous 90s sci-fi worlds, atmospheric exploration, and a classic single-player campaign.",
+    "wikidata": {
+      "id": "Q588147",
+      "page": "Unreal (1998 video game)"
+    },
+    "steam": {
+      "id": 13250,
+      "name": "Unreal Gold",
+      "scope": true
+    }
+  },
+  {
+    "id": "duke-nukem-3d",
+    "title": "Duke Nukem 3D",
+    "genre": "fps",
+    "note": "Interactive levels, attitude, and creative weapons. Run it through EDuke32.",
+    "wikidata": {
+      "id": "Q728061",
+      "page": "Duke Nukem 3D"
+    }
+  },
+  {
+    "id": "wolfenstein-3d-return-to-castle-wolfenstein",
+    "title": "Wolfenstein 3D / Return to Castle Wolfenstein",
+    "genre": "fps",
+    "note": "The first corridor shooter and a superb WWII-occult follow-up.",
+    "group": true,
+    "wikidata": {
+      "id": "Q18940",
+      "page": "Wolfenstein 3D"
+    }
+  },
+  {
+    "id": "serious-sam-the-second-encounter",
+    "title": "Serious Sam: The Second Encounter",
+    "genre": "fps",
+    "note": "Arena-sized hordes and wide-open run-and-gun joy.",
+    "wikidata": {
+      "id": "Q840206",
+      "page": "Serious Sam: The Second Encounter"
+    },
+    "steam": {
+      "id": 41060,
+      "name": "Serious Sam Classic: The Second Encounter"
+    }
+  },
+  {
+    "id": "painkiller",
+    "title": "Painkiller",
+    "genre": "fps",
+    "note": "Maximum-speed, gothic arena campaign with ridiculous weapons.",
+    "wikidata": {
+      "id": "Q939447",
+      "page": "Painkiller (video game)"
+    }
+  },
+  {
+    "id": "halo-combat-evolved-master-chief-collection",
+    "title": "Halo: Combat Evolved (Master Chief Collection)",
+    "genre": "fps",
+    "note": "Defined console FPS: two-weapon limit, regenerating shield, vehicles, great AI.",
+    "group": true,
+    "wikidata": {
+      "id": "Q276217",
+      "page": "Halo: Combat Evolved"
+    }
+  },
+  {
+    "id": "call-of-duty-4-modern-warfare",
+    "title": "Call of Duty 4: Modern Warfare",
+    "genre": "fps",
+    "note": "Redefined the modern shooter with a tight campaign and a hugely influential multiplayer.",
+    "wikidata": {
+      "id": "Q76255",
+      "page": "Call of Duty 4: Modern Warfare"
+    },
+    "steam": {
+      "id": 7940,
+      "name": "Call of Duty® 4: Modern Warfare® (2007)"
+    }
+  },
+  {
+    "id": "crysis",
+    "title": "Crysis",
+    "genre": "fps",
+    "note": "Sandbox tactical shooter with a nanosuit and a technical showpiece that aged well.",
+    "wikidata": {
+      "id": "Q237484",
+      "page": "Crysis (video game)"
+    }
+  },
+  {
+    "id": "far-cry-3",
+    "title": "Far Cry 3",
+    "genre": "fps",
+    "note": "The open-world shooter template: outposts, hunting, crafting, and a great villain.",
+    "wikidata": {
+      "id": "Q796529",
+      "page": "Far Cry 3"
+    }
+  },
+  {
+    "id": "titanfall-2",
+    "title": "Titanfall 2",
+    "genre": "fps",
+    "note": "Best movement-driven shooter campaign in years, with excellent mech combat.",
+    "wikidata": {
+      "id": "Q24044813",
+      "page": "Titanfall 2"
+    }
+  },
+  {
+    "id": "metro-2033-metro-last-light",
+    "title": "Metro 2033 / Metro: Last Light",
+    "genre": "fps",
+    "note": "Bleak post-apocalyptic tunnels, scarce ammo, and sharp atmosphere. Redux editions.",
+    "group": true,
+    "wikidata": {
+      "id": "Q162751",
+      "page": "Metro 2033 (video game)"
+    }
+  },
+  {
+    "id": "metro-exodus",
+    "title": "Metro Exodus",
+    "genre": "fps",
+    "note": "Hub-style open levels with the series' best gunplay and atmosphere.",
+    "wikidata": {
+      "id": "Q30238508",
+      "page": "Metro Exodus"
+    }
+  },
+  {
+    "id": "black-mesa",
+    "title": "Black Mesa",
+    "genre": "fps",
+    "note": "Full fan remake of Half-Life with a gorgeous reworked Xen.",
+    "wikidata": {
+      "id": "Q211229",
+      "page": "Black Mesa (video game)"
+    }
+  },
+  {
+    "id": "borderlands-2",
+    "title": "Borderlands 2",
+    "genre": "fps",
+    "note": "Loot-shooter template with great co-op, humor, and a brilliant villain.",
+    "wikidata": {
+      "id": "Q893422",
+      "page": "Borderlands 2"
+    }
+  },
+  {
+    "id": "mirror-s-edge",
+    "title": "Mirror's Edge",
+    "genre": "fps",
+    "note": "First-person parkour with unmatched flow and a distinct art style.",
+    "wikidata": {
+      "id": "Q526350",
+      "page": "Mirror's Edge"
+    }
+  },
+  {
+    "id": "goldeneye-007",
+    "title": "GoldenEye 007",
+    "genre": "fps",
+    "note": "Console FPS landmark with objective-driven levels and split-screen legend.",
+    "wikidata": {
+      "id": "Q369086",
+      "page": "GoldenEye 007"
+    }
+  },
+  {
+    "id": "perfect-dark",
+    "title": "Perfect Dark",
+    "genre": "fps",
+    "note": "GoldenEye's deeper successor with secondary fire modes and simulants.",
+    "wikidata": {
+      "id": "Q1408723",
+      "page": "Perfect Dark"
+    }
+  },
+  {
+    "id": "dusk",
+    "title": "DUSK",
+    "genre": "fps",
+    "note": "Retro-FPS revival with razor-sharp movement and level design.",
+    "wikidata": {
+      "id": "Q30599476",
+      "page": "Dusk (video game)"
+    }
+  },
+  {
+    "id": "ultrakill",
+    "title": "ULTRAKILL",
+    "genre": "fps",
+    "note": "Movement-and-style shooter with extremely high skill ceiling.",
+    "wikidata": {
+      "id": "Q107921253",
+      "page": "Ultrakill"
+    }
+  },
+  {
+    "id": "star-wars-jedi-knight-ii-jedi-academy",
+    "title": "Star Wars Jedi Knight II / Jedi Academy",
+    "genre": "fps",
+    "note": "Best lightsaber duelling in a game, with a customizable Jedi.",
+    "group": true,
+    "wikidata": {
+      "id": "Q55298",
+      "page": "Star Wars Jedi Knight II: Jedi Outcast"
+    }
+  },
+  {
+    "id": "timesplitters-2",
+    "title": "TimeSplitters 2",
+    "genre": "fps",
+    "note": "Fast, funny, content-packed console shooter with great map maker.",
+    "wikidata": {
+      "id": "Q282008",
+      "page": "TimeSplitters 2"
+    }
+  },
+  {
+    "id": "f-e-a-r",
+    "title": "F.E.A.R.",
+    "genre": "fps",
+    "note": "Slow-mo gunplay with arguably the best enemy AI of its era.",
+    "wikidata": {
+      "id": "Q817163",
+      "page": "F.E.A.R. (video game)"
+    }
+  },
+  {
+    "id": "deus-ex-human-revolution",
+    "title": "Deus Ex: Human Revolution",
+    "genre": "fps",
+    "note": "Strong modern immersive sim with multiple approaches and a great aesthetic.",
+    "wikidata": {
+      "id": "Q642107",
+      "page": "Deus Ex: Human Revolution"
+    }
+  },
+  {
+    "id": "system-shock-2023-remake",
+    "title": "System Shock (2023 remake)",
+    "genre": "fps",
+    "note": "Foundation of the immersive sim, rebuilt for modern play.",
+    "wikidata": {
+      "id": "Q26206438",
+      "page": "System Shock (2023 video game)"
+    }
+  },
+  {
+    "id": "baldur-s-gate-enhanced-edition",
+    "title": "Baldur's Gate (Enhanced Edition)",
+    "genre": "rpg",
+    "note": "The game that revived the CRPG. Wide-open map and tactical real-time-with-pause combat.",
+    "wikidata": {
+      "id": "Q5242331",
+      "page": "Baldur's Gate: Enhanced Edition"
+    }
+  },
+  {
+    "id": "icewind-dale-enhanced-edition",
+    "title": "Icewind Dale (Enhanced Edition)",
+    "genre": "rpg",
+    "note": "Combat-focused, tough party-building experience on the Infinity Engine.",
+    "wikidata": {
+      "id": "Q19636615",
+      "page": "Icewind Dale: Enhanced Edition"
+    }
+  },
+  {
+    "id": "neverwinter-nights-2-mask-of-the-betrayer",
+    "title": "Neverwinter Nights 2 + Mask of the Betrayer",
+    "genre": "rpg",
+    "note": "Mask of the Betrayer is one of the best RPG expansions ever written.",
+    "group": true,
+    "wikidata": {
+      "id": "Q629577",
+      "page": "Neverwinter Nights 2"
+    }
+  },
+  {
+    "id": "fallout",
+    "title": "Fallout",
+    "genre": "rpg",
+    "note": "The post-apocalyptic CRPG that started it all.",
+    "wikidata": {
+      "id": "Q60102",
+      "page": "Fallout (video game)"
+    },
+    "steam": {
+      "id": 38400,
+      "name": "Fallout: A Post Nuclear Role Playing Game"
+    }
+  },
+  {
+    "id": "fallout-2",
+    "title": "Fallout 2",
+    "genre": "rpg",
+    "note": "Bigger, funnier, denser follow-up with huge freedom.",
+    "wikidata": {
+      "id": "Q910938",
+      "page": "Fallout 2"
+    },
+    "steam": {
+      "id": 38410,
+      "name": "Fallout 2: A Post Nuclear Role Playing Game"
+    }
+  },
+  {
+    "id": "fallout-3",
+    "title": "Fallout 3",
+    "genre": "rpg",
+    "note": "Wasteland exploration and atmosphere that reinvented the series in 3D.",
+    "wikidata": {
+      "id": "Q221164",
+      "page": "Fallout 3"
+    }
+  },
+  {
+    "id": "fallout-4",
+    "title": "Fallout 4",
+    "genre": "rpg",
+    "note": "Best gunplay of the series plus settlement building. Mod-friendly.",
+    "wikidata": {
+      "id": "Q10493813",
+      "page": "Fallout 4"
+    }
+  },
+  {
+    "id": "the-witcher-enhanced-edition",
+    "title": "The Witcher (Enhanced Edition)",
+    "genre": "rpg",
+    "note": "Gritty moral-choice RPG that launched the studio.",
+    "wikidata": {
+      "id": "Q287637",
+      "page": "The Witcher (video game)"
+    },
+    "wikiScope": "Original release, The Witcher",
+    "steam": {
+      "id": 20900,
+      "name": "The Witcher: Enhanced Edition Director’s Cut",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "the-witcher-2-assassins-of-kings",
+    "title": "The Witcher 2: Assassins of Kings",
+    "genre": "rpg",
+    "note": "Branching story with dramatically different second acts.",
+    "wikidata": {
+      "id": "Q917272",
+      "page": "The Witcher 2: Assassins of Kings"
+    },
+    "steam": {
+      "id": 20920,
+      "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "star-wars-kotor-ii-the-sith-lords",
+    "title": "Star Wars: Knights of the Old Republic II",
+    "genre": "rpg",
+    "note": "Darker, more philosophical sequel. Install the Restored Content Mod.",
+    "wikidata": {
+      "id": "Q74669",
+      "page": "Star Wars Knights of the Old Republic II: The Sith Lords"
+    }
+  },
+  {
+    "id": "vampire-the-masquerade-bloodlines",
+    "title": "Vampire: The Masquerade - Bloodlines",
+    "genre": "rpg",
+    "note": "Cult-classic RPG with outstanding writing and atmosphere. Use the unofficial patch.",
+    "wikidata": {
+      "id": "Q1755927",
+      "page": "Vampire: The Masquerade – Bloodlines"
+    }
+  },
+  {
+    "id": "arcanum-of-steamworks-and-magick-obscura",
+    "title": "Arcanum: Of Steamworks and Magick Obscura",
+    "genre": "rpg",
+    "note": "Steampunk fantasy with unmatched character-building freedom.",
+    "wikidata": {
+      "id": "Q631704",
+      "page": "Arcanum: Of Steamworks and Magick Obscura"
+    }
+  },
+  {
+    "id": "gothic-ii-night-of-the-raven",
+    "title": "Gothic II: Night of the Raven",
+    "genre": "rpg",
+    "note": "Hand-crafted world, tough progression, and a dedicated cult following.",
+    "wikidata": {
+      "id": "Q2662055",
+      "page": "Gothic II: Night of the Raven"
+    }
+  },
+  {
+    "id": "pillars-of-eternity",
+    "title": "Pillars of Eternity",
+    "genre": "rpg",
+    "note": "Modern Infinity Engine spiritual successor with deep lore.",
+    "wikidata": {
+      "id": "Q2617930",
+      "page": "Pillars of Eternity"
+    }
+  },
+  {
+    "id": "pathfinder-kingmaker",
+    "title": "Pathfinder: Kingmaker",
+    "genre": "rpg",
+    "note": "Kingdom management meets full tabletop-style CRPG depth.",
+    "wikidata": {
+      "id": "Q39059386",
+      "page": "Pathfinder: Kingmaker"
+    },
+    "steam": {
+      "id": 640820,
+      "name": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "underrail",
+    "title": "Underrail",
+    "genre": "rpg",
+    "note": "Brutally deep isometric RPG in the Fallout/Arcanum tradition.",
+    "wikidata": {
+      "id": "Q18758128",
+      "page": "Underrail"
+    }
+  },
+  {
+    "id": "wizardry-8",
+    "title": "Wizardry 8",
+    "genre": "rpg",
+    "note": "Peak first-person party dungeon crawler with a huge world.",
+    "wikidata": {
+      "id": "Q2026848",
+      "page": "Wizardry 8"
+    }
+  },
+  {
+    "id": "kingdom-come-deliverance",
+    "title": "Kingdom Come: Deliverance",
+    "genre": "rpg",
+    "note": "Realistic medieval RPG with no magic and a gripping sense of consequence.",
+    "wikidata": {
+      "id": "Q15408545",
+      "page": "Kingdom Come: Deliverance"
+    }
+  },
+  {
+    "id": "kingdom-come-deliverance-ii",
+    "title": "Kingdom Come: Deliverance II",
+    "genre": "rpg",
+    "note": "Bigger, more polished realism-RPG with excellent quest design.",
+    "wikidata": {
+      "id": "Q125430996",
+      "page": "Kingdom Come: Deliverance II"
+    }
+  },
+  {
+    "id": "mount-blade-warband-bannerlord",
+    "title": "Mount & Blade: Warband / Bannerlord",
+    "genre": "rpg",
+    "note": "Sandbox medieval warfare and kingdom-building. Mods galore.",
+    "group": true,
+    "wikidata": {
+      "id": "Q2666353",
+      "page": "Mount & Blade: Warband"
+    }
+  },
+  {
+    "id": "sid-meier-s-civilization-iv",
+    "title": "Sid Meier's Civilization IV",
+    "genre": "strategy",
+    "note": "Arguably the best-balanced Civ. Great expansions and mods.",
+    "wikidata": {
+      "id": "Q2377",
+      "page": "Civilization IV"
+    }
+  },
+  {
+    "id": "sid-meier-s-alpha-centauri",
+    "title": "Sid Meier's Alpha Centauri",
+    "genre": "strategy",
+    "note": "Sci-fi 4X with superb faction writing and philosophical themes.",
+    "wikidata": {
+      "id": "Q372412",
+      "page": "Sid Meier's Alpha Centauri"
+    },
+    "steam": {
+      "id": 2204130,
+      "name": "Sid Meier's Alpha Centauri™ Planetary Pack",
+      "scope": true
+    }
+  },
+  {
+    "id": "master-of-orion-ii",
+    "title": "Master of Orion II",
+    "genre": "strategy",
+    "note": "The classic space 4X: tech, ship design, and aliens.",
+    "wikidata": {
+      "id": "Q2493744",
+      "page": "Master of Orion II: Battle at Antares"
+    },
+    "steam": {
+      "id": 410980,
+      "name": "Master of Orion 2"
+    }
+  },
+  {
+    "id": "rome-total-war-medieval-ii-total-war",
+    "title": "Rome: Total War / Medieval II: Total War",
+    "genre": "strategy",
+    "note": "Classic campaign-and-battle formula, rich with mods.",
+    "group": true,
+    "wikidata": {
+      "id": "Q471803",
+      "page": "Rome: Total War"
+    }
+  },
+  {
+    "id": "total-war-shogun-2",
+    "title": "Total War: Shogun 2",
+    "genre": "strategy",
+    "note": "Tight, focused, beautiful: peak of the formula.",
+    "wikidata": {
+      "id": "Q754403",
+      "page": "Total War: Shogun 2"
+    }
+  },
+  {
+    "id": "starcraft-ii-campaigns",
+    "title": "StarCraft II Campaigns",
+    "genre": "strategy",
+    "note": "Polished RTS campaigns and the best-balanced esports RTS.",
+    "group": true,
+    "wikidata": {
+      "id": "Q239288",
+      "page": "StarCraft II: Wings of Liberty"
+    }
+  },
+  {
+    "id": "command-conquer-red-alert-2-yuri-s-revenge",
+    "title": "Command & Conquer: Red Alert 2 + Yuri's Revenge",
+    "genre": "strategy",
+    "note": "Cheesy, fast, and endlessly fun base-building.",
+    "group": true,
+    "wikidata": {
+      "id": "Q684904",
+      "page": "Command & Conquer: Red Alert 2"
+    }
+  },
+  {
+    "id": "command-conquer-generals-zero-hour",
+    "title": "Command & Conquer: Generals - Zero Hour",
+    "genre": "strategy",
+    "note": "Three asymmetric factions with great skirmish and mod scene.",
+    "wikidata": {
+      "id": "Q1069497",
+      "page": "Command & Conquer: Generals – Zero Hour"
+    }
+  },
+  {
+    "id": "supreme-commander",
+    "title": "Supreme Commander",
+    "genre": "strategy",
+    "note": "Huge-scale RTS with strategic zoom and thousands of units.",
+    "wikidata": {
+      "id": "Q728983",
+      "page": "Supreme Commander (video game)"
+    }
+  },
+  {
+    "id": "homeworld-remastered-collection",
+    "title": "Homeworld Remastered Collection",
+    "genre": "strategy",
+    "note": "True 3D space RTS with unforgettable atmosphere.",
+    "wikidata": {
+      "id": "Q113579036",
+      "label": "Homeworld Remastered Collection"
+    },
+    "steam": {
+      "id": 244160,
+      "name": "Homeworld Remastered Collection",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "warhammer-40-000-dawn-of-war",
+    "title": "Warhammer 40,000: Dawn of War",
+    "genre": "strategy",
+    "note": "Fast, squad-based RTS with cover and meaty faction fantasy.",
+    "wikidata": {
+      "id": "Q1061708",
+      "page": "Warhammer 40,000: Dawn of War"
+    },
+    "steam": {
+      "id": 4570,
+      "name": "Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)",
+      "scope": true
+    }
+  },
+  {
+    "id": "age-of-mythology",
+    "title": "Age of Mythology",
+    "genre": "strategy",
+    "note": "Build a civilization and command mythical units inspired by Greek, Egyptian, and Norse traditions.",
+    "wikidata": {
+      "id": "Q271062",
+      "page": "Age of Mythology"
+    }
+  },
+  {
+    "id": "rise-of-nations",
+    "title": "Rise of Nations",
+    "genre": "strategy",
+    "note": "RTS with 4X-style borders and eras. Beautifully built.",
+    "wikidata": {
+      "id": "Q454621",
+      "page": "Rise of Nations"
+    },
+    "steam": {
+      "id": 287450,
+      "name": "Rise of Nations: Extended Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "stellaris",
+    "title": "Stellaris",
+    "genre": "strategy",
+    "note": "Deep space grand strategy with emergent stories.",
+    "wikidata": {
+      "id": "Q20829312",
+      "page": "Stellaris (video game)"
+    }
+  },
+  {
+    "id": "crusader-kings-iii",
+    "title": "Crusader Kings III",
+    "genre": "strategy",
+    "note": "A dynasty sim that generates absurd, wonderful stories.",
+    "wikidata": {
+      "id": "Q71701894",
+      "page": "Crusader Kings III"
+    }
+  },
+  {
+    "id": "europa-universalis-iv",
+    "title": "Europa Universalis IV",
+    "genre": "strategy",
+    "note": "Sprawling early-modern grand strategy.",
+    "wikidata": {
+      "id": "Q2625075",
+      "page": "Europa Universalis IV"
+    }
+  },
+  {
+    "id": "hearts-of-iron-iv",
+    "title": "Hearts of Iron IV",
+    "genre": "strategy",
+    "note": "WWII grand strategy with deep production and logistics.",
+    "wikidata": {
+      "id": "Q15712701",
+      "page": "Hearts of Iron IV"
+    }
+  },
+  {
+    "id": "heroes-of-might-and-magic-iii",
+    "title": "Heroes of Might and Magic III",
+    "genre": "strategy",
+    "note": "Perfect turn-based fantasy strategy. Still played worldwide.",
+    "wikidata": {
+      "id": "Q220965",
+      "page": "Heroes of Might and Magic III"
+    }
+  },
+  {
+    "id": "ufo-enemy-unknown-x-com",
+    "title": "UFO: Enemy Unknown (X-COM)",
+    "genre": "strategy",
+    "note": "The original squad tactics + base-building masterpiece.",
+    "wikidata": {
+      "id": "Q1261715",
+      "page": "UFO: Enemy Unknown"
+    },
+    "steam": {
+      "id": 7760,
+      "name": "X-COM: UFO Defense"
+    }
+  },
+  {
+    "id": "xcom-enemy-unknown",
+    "title": "XCOM: Enemy Unknown",
+    "genre": "strategy",
+    "note": "Streamlined modern XCOM with brutal consequences.",
+    "wikidata": {
+      "id": "Q26097",
+      "page": "XCOM: Enemy Unknown"
+    }
+  },
+  {
+    "id": "jagged-alliance-2",
+    "title": "Jagged Alliance 2",
+    "genre": "strategy",
+    "note": "Mercenary tactics with big personality. Try the 1.13 mod.",
+    "wikidata": {
+      "id": "Q2996015",
+      "page": "Jagged Alliance 2"
+    },
+    "steam": {
+      "id": 1620,
+      "name": "Jagged Alliance 2 Gold",
+      "scope": true
+    }
+  },
+  {
+    "id": "battletech",
+    "title": "BattleTech",
+    "genre": "strategy",
+    "note": "Turn-based mech tactics with a rich mercenary campaign.",
+    "wikidata": {
+      "id": "Q21043311",
+      "page": "BattleTech (video game)"
+    }
+  },
+  {
+    "id": "the-battle-for-wesnoth",
+    "title": "The Battle for Wesnoth",
+    "genre": "strategy",
+    "note": "Free open-source turn-based fantasy with great campaigns.",
+    "wikidata": {
+      "id": "Q214142",
+      "page": "The Battle for Wesnoth"
+    },
+    "steam": {
+      "id": 599390,
+      "name": "Battle for Wesnoth"
+    }
+  },
+  {
+    "id": "ori-and-the-blind-forest-ori-and-the-will-of-the-wisps",
+    "title": "Ori and the Blind Forest / Ori and the Will of the Wisps",
+    "genre": "platform",
+    "note": "Gorgeous, fluid Metroidvania platformers.",
+    "group": true,
+    "wikidata": {
+      "id": "Q17513672",
+      "page": "Ori and the Blind Forest"
+    }
+  },
+  {
+    "id": "hollow-knight-silksong",
+    "title": "Hollow Knight: Silksong",
+    "genre": "platform",
+    "note": "The long-awaited follow-up, faster and harder.",
+    "wikidata": {
+      "id": "Q63294487",
+      "page": "Hollow Knight: Silksong"
+    }
+  },
+  {
+    "id": "cuphead",
+    "title": "Cuphead",
+    "genre": "platform",
+    "note": "1930s cartoon boss-rush with gorgeous hand-drawn animation.",
+    "wikidata": {
+      "id": "Q18149495",
+      "page": "Cuphead"
+    }
+  },
+  {
+    "id": "shovel-knight",
+    "title": "Shovel Knight",
+    "genre": "platform",
+    "note": "Modern 8-bit love letter with excellent level design.",
+    "wikidata": {
+      "id": "Q13427374",
+      "page": "Shovel Knight"
+    },
+    "steam": {
+      "id": 589500,
+      "name": "Shovel Knight: Shovel of Hope",
+      "scope": true
+    }
+  },
+  {
+    "id": "rayman-legends-rayman-origins",
+    "title": "Rayman Legends / Rayman Origins",
+    "genre": "platform",
+    "note": "Hand-drawn, music-driven platforming joy.",
+    "group": true,
+    "wikidata": {
+      "id": "Q2255492",
+      "page": "Rayman Legends"
+    }
+  },
+  {
+    "id": "super-meat-boy",
+    "title": "Super Meat Boy",
+    "genre": "platform",
+    "note": "Brutally precise platformer with tight controls.",
+    "wikidata": {
+      "id": "Q1784048",
+      "page": "Super Meat Boy"
+    }
+  },
+  {
+    "id": "braid",
+    "title": "Braid",
+    "genre": "platform",
+    "note": "Time-manipulation puzzle platformer that changed indie games.",
+    "wikidata": {
+      "id": "Q897376",
+      "page": "Braid (video game)"
+    }
+  },
+  {
+    "id": "inside-limbo",
+    "title": "Inside / Limbo",
+    "genre": "platform",
+    "note": "Atmospheric puzzle-platformers with impeccable pacing.",
+    "group": true,
+    "wikidata": {
+      "id": "Q22019785",
+      "page": "Inside (video game)"
+    }
+  },
+  {
+    "id": "the-talos-principle",
+    "title": "The Talos Principle",
+    "genre": "platform",
+    "note": "Smart first-person puzzles wrapped in philosophy.",
+    "wikidata": {
+      "id": "Q18620506",
+      "page": "The Talos Principle"
+    }
+  },
+  {
+    "id": "return-of-the-obra-dinn",
+    "title": "Return of the Obra Dinn",
+    "genre": "platform",
+    "note": "Inventive 1-bit deduction mystery.",
+    "wikidata": {
+      "id": "Q48987695",
+      "page": "Return of the Obra Dinn"
+    }
+  },
+  {
+    "id": "shadow-of-the-colossus-ico",
+    "title": "Shadow of the Colossus / ICO",
+    "genre": "platform",
+    "note": "Minimalist storytelling and unforgettable scale.",
+    "group": true,
+    "wikidata": {
+      "id": "Q846051",
+      "page": "Shadow of the Colossus"
+    }
+  },
+  {
+    "id": "metroid-prime",
+    "title": "Metroid Prime",
+    "genre": "platform",
+    "note": "Flawless transition of Metroid to first-person exploration. Remastered is the best way to play.",
+    "wikidata": {
+      "id": "Q1765733",
+      "page": "Metroid Prime"
+    }
+  },
+  {
+    "id": "metroid-dread",
+    "title": "Metroid Dread",
+    "genre": "platform",
+    "note": "Fast, tense 2D Metroid with excellent boss design.",
+    "wikidata": {
+      "id": "Q17006956",
+      "page": "Metroid Dread"
+    }
+  },
+  {
+    "id": "the-legend-of-zelda-majora-s-mask",
+    "title": "The Legend of Zelda: Majora's Mask",
+    "genre": "platform",
+    "note": "Three-day time loop, weird and wonderful.",
+    "wikidata": {
+      "id": "Q732943",
+      "page": "The Legend of Zelda: Majora's Mask"
+    }
+  },
+  {
+    "id": "the-legend-of-zelda-the-wind-waker",
+    "title": "The Legend of Zelda: The Wind Waker",
+    "genre": "platform",
+    "note": "Gorgeous cel-shaded sailing adventure.",
+    "wikidata": {
+      "id": "Q852563",
+      "page": "The Legend of Zelda: The Wind Waker"
+    }
+  },
+  {
+    "id": "the-legend-of-zelda-tears-of-the-kingdom",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "genre": "platform",
+    "note": "Build-anything physics and enormous creative freedom.",
+    "wikidata": {
+      "id": "Q64577191",
+      "page": "The Legend of Zelda: Tears of the Kingdom"
+    }
+  },
+  {
+    "id": "blasphemous",
+    "title": "Blasphemous",
+    "genre": "platform",
+    "note": "Dark, Spanish-gothic Metroidvania.",
+    "wikidata": {
+      "id": "Q67317244",
+      "page": "Blasphemous (video game)"
+    }
+  },
+  {
+    "id": "grand-theft-auto-iii",
+    "title": "Grand Theft Auto III",
+    "genre": "openworld",
+    "note": "The 3D open-world revolution.",
+    "wikidata": {
+      "id": "Q149106",
+      "page": "Grand Theft Auto III"
+    }
+  },
+  {
+    "id": "grand-theft-auto-vice-city",
+    "title": "Grand Theft Auto: Vice City",
+    "genre": "openworld",
+    "note": "80s neon sandbox with a stellar soundtrack and personality.",
+    "wikidata": {
+      "id": "Q94671",
+      "page": "Grand Theft Auto: Vice City"
+    }
+  },
+  {
+    "id": "grand-theft-auto-iv",
+    "title": "Grand Theft Auto IV",
+    "genre": "openworld",
+    "note": "Heavy, grounded, physics-driven crime story.",
+    "wikidata": {
+      "id": "Q94797",
+      "page": "Grand Theft Auto IV"
+    },
+    "steam": {
+      "id": 12210,
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "red-dead-redemption",
+    "title": "Red Dead Redemption",
+    "genre": "openworld",
+    "note": "The Wild West done right. Great ending.",
+    "wikidata": {
+      "id": "Q548203",
+      "page": "Red Dead Redemption"
+    }
+  },
+  {
+    "id": "bully",
+    "title": "Bully",
+    "genre": "openworld",
+    "note": "Charming, mischievous school sandbox.",
+    "wikidata": {
+      "id": "Q822849",
+      "page": "Bully (video game)"
+    },
+    "steam": {
+      "id": 12200,
+      "name": "Bully: Scholarship Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "l-a-noire",
+    "title": "L.A. Noire",
+    "genre": "openworld",
+    "note": "Period detective game with a distinct feel.",
+    "wikidata": {
+      "id": "Q1129094",
+      "page": "L.A. Noire"
+    }
+  },
+  {
+    "id": "mafia-mafia-definitive-edition",
+    "title": "Mafia / Mafia: Definitive Edition",
+    "genre": "openworld",
+    "note": "Gangster storytelling with period detail.",
+    "group": true,
+    "wikidata": {
+      "id": "Q213217",
+      "page": "Mafia (video game)"
+    }
+  },
+  {
+    "id": "mafia-ii",
+    "title": "Mafia II",
+    "genre": "openworld",
+    "note": "Cinematic 1940s-50s crime story.",
+    "wikidata": {
+      "id": "Q59154",
+      "page": "Mafia II"
+    },
+    "steam": {
+      "id": 50130,
+      "name": "Mafia II (Classic)",
+      "scope": true
+    }
+  },
+  {
+    "id": "just-cause-2",
+    "title": "Just Cause 2",
+    "genre": "openworld",
+    "note": "Grapple-hook-and-parachute chaos sandbox.",
+    "wikidata": {
+      "id": "Q1114167",
+      "page": "Just Cause 2"
+    }
+  },
+  {
+    "id": "saints-row-iv",
+    "title": "Saints Row IV",
+    "genre": "openworld",
+    "note": "Pure superpowered open-world absurdity.",
+    "wikidata": {
+      "id": "Q13060351",
+      "page": "Saints Row IV"
+    },
+    "steam": {
+      "id": 206420,
+      "name": "Saints Row IV: Re-Elected",
+      "scope": true
+    }
+  },
+  {
+    "id": "sleeping-dogs",
+    "title": "Sleeping Dogs",
+    "genre": "openworld",
+    "note": "Hong Kong open-world with excellent martial-arts combat.",
+    "wikidata": {
+      "id": "Q960786",
+      "page": "Sleeping Dogs (video game)"
+    }
+  },
+  {
+    "id": "assassin-s-creed-ii",
+    "title": "Assassin's Creed II",
+    "genre": "openworld",
+    "note": "Renaissance Italy and the best Ezio story.",
+    "wikidata": {
+      "id": "Q211735",
+      "page": "Assassin's Creed II"
+    },
+    "steam": {
+      "id": 33230,
+      "name": "Assassin's Creed 2"
+    }
+  },
+  {
+    "id": "assassin-s-creed-iv-black-flag",
+    "title": "Assassin's Creed IV: Black Flag",
+    "genre": "openworld",
+    "note": "Pirates, naval combat, and open seas.",
+    "wikidata": {
+      "id": "Q6052688",
+      "page": "Assassin's Creed IV: Black Flag"
+    }
+  },
+  {
+    "id": "middle-earth-shadow-of-mordor",
+    "title": "Middle-earth: Shadow of Mordor",
+    "genre": "openworld",
+    "note": "Nemesis system that creates personal enemies.",
+    "wikidata": {
+      "id": "Q15709637",
+      "page": "Middle-earth: Shadow of Mordor"
+    }
+  },
+  {
+    "id": "dying-light",
+    "title": "Dying Light",
+    "genre": "openworld",
+    "note": "Parkour, zombie-night tension, and satisfying melee.",
+    "wikidata": {
+      "id": "Q13415292",
+      "page": "Dying Light"
+    }
+  },
+  {
+    "id": "yakuza-0",
+    "title": "Yakuza 0",
+    "genre": "openworld",
+    "note": "Beat-'em-up crime drama with absurd side content.",
+    "wikidata": {
+      "id": "Q17634308",
+      "page": "Yakuza 0"
+    }
+  },
+  {
+    "id": "resident-evil-1996-2002-remake",
+    "title": "Resident Evil (1996 / 2002 remake)",
+    "genre": "horror",
+    "note": "The survival-horror template. The remake is superb.",
+    "group": true,
+    "wikidata": {
+      "id": "Q1248594",
+      "page": "Resident Evil (1996 video game)"
+    }
+  },
+  {
+    "id": "resident-evil-2-2019-remake",
+    "title": "Resident Evil 2 (2019 remake)",
+    "genre": "horror",
+    "note": "Tense, atmospheric remake and a modern horror benchmark.",
+    "wikidata": {
+      "id": "Q54920200",
+      "page": "Resident Evil 2 (2019 video game)"
+    }
+  },
+  {
+    "id": "resident-evil-7-biohazard",
+    "title": "Resident Evil 7: Biohazard",
+    "genre": "horror",
+    "note": "Intimate first-person horror return to form.",
+    "wikidata": {
+      "id": "Q24577667",
+      "page": "Resident Evil 7: Biohazard"
+    }
+  },
+  {
+    "id": "dead-space-2023-remake",
+    "title": "Dead Space (2023 remake)",
+    "genre": "horror",
+    "note": "Industrial sci-fi horror with satisfying dismemberment combat.",
+    "wikidata": {
+      "id": "Q107616212",
+      "page": "Dead Space (2023 video game)"
+    }
+  },
+  {
+    "id": "amnesia-the-dark-descent",
+    "title": "Amnesia: The Dark Descent",
+    "genre": "horror",
+    "note": "Defenseless horror that redefined the genre.",
+    "wikidata": {
+      "id": "Q22986",
+      "page": "Amnesia: The Dark Descent"
+    }
+  },
+  {
+    "id": "soma",
+    "title": "SOMA",
+    "genre": "horror",
+    "note": "Philosophical sci-fi horror at the bottom of the ocean.",
+    "wikidata": {
+      "id": "Q15121353",
+      "page": "Soma (video game)"
+    }
+  },
+  {
+    "id": "alan-wake-alan-wake-2",
+    "title": "Alan Wake / Alan Wake 2",
+    "genre": "horror",
+    "note": "Stylish thriller-horror with excellent atmosphere.",
+    "group": true,
+    "wikidata": {
+      "id": "Q575505",
+      "page": "Alan Wake"
+    }
+  },
+  {
+    "id": "fatal-frame-ii-crimson-butterfly",
+    "title": "Fatal Frame II: Crimson Butterfly",
+    "genre": "horror",
+    "note": "Camera-based ghost-hunting with beautiful dread.",
+    "wikidata": {
+      "id": "Q2289776",
+      "page": "Fatal Frame II: Crimson Butterfly"
+    }
+  },
+  {
+    "id": "darkwood",
+    "title": "Darkwood",
+    "genre": "horror",
+    "note": "Top-down survival horror with unsettling atmosphere.",
+    "wikidata": {
+      "id": "Q26694917",
+      "page": "Darkwood"
+    }
+  },
+  {
+    "id": "bloodborne",
+    "title": "Bloodborne",
+    "genre": "rpg",
+    "note": "Aggressive, Gothic-horror Souls variant.",
+    "wikidata": {
+      "id": "Q17154554",
+      "page": "Bloodborne"
+    }
+  },
+  {
+    "id": "demon-s-souls-2020-remake",
+    "title": "Demon's Souls (2020 remake)",
+    "genre": "rpg",
+    "note": "Where it all started, beautifully remade.",
+    "wikidata": {
+      "id": "Q96227146",
+      "page": "Demon's Souls (2020 video game)"
+    }
+  },
+  {
+    "id": "dark-souls-ii-scholar-of-the-first-sin",
+    "title": "Dark Souls II: Scholar of the First Sin",
+    "genre": "rpg",
+    "note": "Huge build variety and strong DLC.",
+    "wikidata": {
+      "id": "Q3702740",
+      "page": "Dark Souls II"
+    },
+    "wikiScope": "Original release, Dark Souls II",
+    "steam": {
+      "id": 335300,
+      "name": "DARK SOULS II: Scholar of the First Sin",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "armored-core-vi-fires-of-rubicon",
+    "title": "Armored Core VI: Fires of Rubicon",
+    "genre": "rpg",
+    "note": "Mech combat and build-crafting at its peak.",
+    "wikidata": {
+      "id": "Q115641899",
+      "page": "Armored Core VI: Fires of Rubicon"
+    }
+  },
+  {
+    "id": "nioh-2",
+    "title": "Nioh 2",
+    "genre": "rpg",
+    "note": "Deep samurai action with great loot and combat.",
+    "wikidata": {
+      "id": "Q67482292",
+      "page": "Nioh 2"
+    },
+    "steam": {
+      "id": 1325200,
+      "name": "Nioh 2 – The Complete Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "lies-of-p",
+    "title": "Lies of P",
+    "genre": "rpg",
+    "note": "Polished Souls-like with a Pinocchio twist.",
+    "wikidata": {
+      "id": "Q109820884",
+      "page": "Lies of P"
+    }
+  },
+  {
+    "id": "black-myth-wukong",
+    "title": "Black Myth: Wukong",
+    "genre": "rpg",
+    "note": "Cinematic action RPG based on Journey to the West.",
+    "wikidata": {
+      "id": "Q98582386",
+      "page": "Black Myth: Wukong"
+    }
+  },
+  {
+    "id": "diablo-ii-resurrected",
+    "title": "Diablo II: Resurrected",
+    "genre": "rpg",
+    "note": "Defined the loot ARPG.",
+    "wikidata": {
+      "id": "Q105592900",
+      "page": "Diablo II: Resurrected"
+    },
+    "steam": {
+      "id": 2536520,
+      "name": "Diablo II: Resurrected – Infernal Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "grim-dawn",
+    "title": "Grim Dawn",
+    "genre": "rpg",
+    "note": "Dark, deep ARPG with rich class combinations.",
+    "wikidata": {
+      "id": "Q5609186",
+      "page": "Grim Dawn"
+    }
+  },
+  {
+    "id": "titan-quest-anniversary-edition",
+    "title": "Titan Quest Anniversary Edition",
+    "genre": "rpg",
+    "note": "Mythological ARPG with great class pairing.",
+    "wikidata": {
+      "id": "Q118905576",
+      "label": "Titan Quest Anniversary Edition"
+    },
+    "steam": {
+      "id": 475150,
+      "name": "Titan Quest Anniversary Edition",
+      "storeRelease": true
+    }
+  },
+  {
+    "id": "torchlight-ii",
+    "title": "Torchlight II",
+    "genre": "rpg",
+    "note": "Bright, fast, mod-friendly ARPG.",
+    "wikidata": {
+      "id": "Q226805",
+      "page": "Torchlight II"
+    }
+  },
+  {
+    "id": "last-epoch",
+    "title": "Last Epoch",
+    "genre": "rpg",
+    "note": "Modern ARPG with excellent crafting and time-travel.",
+    "wikidata": {
+      "id": "Q65040605",
+      "page": "Last Epoch"
+    }
+  },
+  {
+    "id": "monster-hunter-world",
+    "title": "Monster Hunter: World",
+    "genre": "rpg",
+    "note": "Deep hunting combat and a landmark co-op loop.",
+    "wikidata": {
+      "id": "Q30252256",
+      "page": "Monster Hunter: World"
+    }
+  },
+  {
+    "id": "dragon-s-dogma-dark-arisen",
+    "title": "Dragon’s Dogma: Dark Arisen",
+    "genre": "rpg",
+    "note": "Awesome climbing-on-monsters action RPG.",
+    "wikidata": {
+      "id": "Q3083413",
+      "page": "Dragon's Dogma"
+    },
+    "wikiScope": "Original release, Dragon’s Dogma",
+    "steam": {
+      "id": 367500,
+      "name": "Dragon’s Dogma: Dark Arisen",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "hades-ii",
+    "title": "Hades II",
+    "genre": "rpg",
+    "note": "Even bigger roguelite follow-up.",
+    "wikidata": {
+      "id": "Q115641620",
+      "page": "Hades II"
+    }
+  },
+  {
+    "id": "max-payne-max-payne-2",
+    "title": "Max Payne / Max Payne 2",
+    "genre": "action",
+    "note": "Bullet-time noir with a perfect tone.",
+    "group": true,
+    "wikidata": {
+      "id": "Q1175156",
+      "page": "Max Payne (video game)"
+    }
+  },
+  {
+    "id": "max-payne-3",
+    "title": "Max Payne 3",
+    "genre": "action",
+    "note": "Brutal, polished shooting with a superb bullet-time.",
+    "wikidata": {
+      "id": "Q736040",
+      "page": "Max Payne 3"
+    }
+  },
+  {
+    "id": "hitman-blood-money",
+    "title": "Hitman: Blood Money",
+    "genre": "action",
+    "note": "The pinnacle of the classic Hitman formula.",
+    "wikidata": {
+      "id": "Q239889",
+      "page": "Hitman: Blood Money"
+    }
+  },
+  {
+    "id": "hitman-world-of-assassination",
+    "title": "Hitman World of Assassination",
+    "genre": "action",
+    "note": "Huge social-stealth sandbox levels with endless replay value.",
+    "wikidata": {
+      "id": "Q96216496",
+      "page": "Hitman 3"
+    },
+    "steam": {
+      "id": 1659040,
+      "name": "HITMAN World of Assassination",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "splinter-cell-chaos-theory",
+    "title": "Splinter Cell: Chaos Theory",
+    "genre": "action",
+    "note": "The best Splinter Cell for stealth and co-op.",
+    "wikidata": {
+      "id": "Q533304",
+      "page": "Tom Clancy's Splinter Cell: Chaos Theory"
+    }
+  },
+  {
+    "id": "metal-gear-solid-2-sons-of-liberty",
+    "title": "Metal Gear Solid 2: Sons of Liberty",
+    "genre": "action",
+    "note": "Ahead of its time and endlessly discussed.",
+    "wikidata": {
+      "id": "Q907226",
+      "page": "Metal Gear Solid 2: Sons of Liberty"
+    }
+  },
+  {
+    "id": "metal-gear-solid-v-the-phantom-pain",
+    "title": "Metal Gear Solid V: The Phantom Pain",
+    "genre": "action",
+    "note": "Best stealth-gameplay in the series. Open-world sandbox.",
+    "wikidata": {
+      "id": "Q717600",
+      "page": "Metal Gear Solid V: The Phantom Pain"
+    }
+  },
+  {
+    "id": "metal-gear-rising-revengeance",
+    "title": "Metal Gear Rising: Revengeance",
+    "genre": "action",
+    "note": "Slice-everything character action.",
+    "wikidata": {
+      "id": "Q930345",
+      "page": "Metal Gear Rising: Revengeance"
+    }
+  },
+  {
+    "id": "batman-arkham-asylum-arkham-city",
+    "title": "Batman: Arkham Asylum / Arkham City",
+    "genre": "action",
+    "note": "The best superhero-game combat system.",
+    "group": true,
+    "wikidata": {
+      "id": "Q746228",
+      "page": "Batman: Arkham Asylum"
+    }
+  },
+  {
+    "id": "uncharted-2-among-thieves",
+    "title": "Uncharted 2: Among Thieves",
+    "genre": "action",
+    "note": "Set-piece-driven adventure at its peak.",
+    "wikidata": {
+      "id": "Q17146",
+      "page": "Uncharted 2: Among Thieves"
+    }
+  },
+  {
+    "id": "uncharted-4-a-thief-s-end",
+    "title": "Uncharted 4: A Thief's End",
+    "genre": "action",
+    "note": "Gorgeous, polished conclusion.",
+    "wikidata": {
+      "id": "Q16681843",
+      "page": "Uncharted 4: A Thief's End"
+    }
+  },
+  {
+    "id": "god-of-war-2005",
+    "title": "God of War (2005)",
+    "genre": "action",
+    "note": "Brutal, kinetic mythology action classic.",
+    "wikidata": {
+      "id": "Q817369",
+      "page": "God of War (2005 video game)"
+    }
+  },
+  {
+    "id": "god-of-war-2018",
+    "title": "God of War (2018)",
+    "genre": "action",
+    "note": "Weighty combat in a reinvented Norse setting.",
+    "wikidata": {
+      "id": "Q18345138",
+      "page": "God of War (2018 video game)"
+    }
+  },
+  {
+    "id": "god-of-war-ragnarok",
+    "title": "God of War Ragnarök",
+    "genre": "action",
+    "note": "Epic conclusion to the Norse saga.",
+    "wikidata": {
+      "id": "Q99397916",
+      "page": "God of War Ragnarök"
+    }
+  },
+  {
+    "id": "devil-may-cry-3-special-edition",
+    "title": "Devil May Cry 3: Special Edition",
+    "genre": "action",
+    "note": "Stylish combat that defined character action.",
+    "wikidata": {
+      "id": "Q112064791",
+      "label": "Devil May Cry 3: Special Edition"
+    },
+    "steam": {
+      "id": 6550,
+      "name": "Devil May Cry® 3 Special Edition"
+    }
+  },
+  {
+    "id": "devil-may-cry-5",
+    "title": "Devil May Cry 5",
+    "genre": "action",
+    "note": "Peak flashy character action with three playstyles.",
+    "wikidata": {
+      "id": "Q55076932",
+      "page": "Devil May Cry 5"
+    }
+  },
+  {
+    "id": "bayonetta",
+    "title": "Bayonetta",
+    "genre": "action",
+    "note": "Elegant, over-the-top combat design.",
+    "wikidata": {
+      "id": "Q791569",
+      "page": "Bayonetta (video game)"
+    }
+  },
+  {
+    "id": "ninja-gaiden-black",
+    "title": "Ninja Gaiden Black",
+    "genre": "action",
+    "note": "Punishing, precise ninja action classic.",
+    "wikidata": {
+      "id": "Q6043187",
+      "label": "Ninja Gaiden Black"
+    }
+  },
+  {
+    "id": "nier-automata",
+    "title": "NieR: Automata",
+    "genre": "action",
+    "note": "Genre-blending action RPG with an amazing soundtrack.",
+    "wikidata": {
+      "id": "Q21078985",
+      "page": "Nier: Automata"
+    },
+    "steam": {
+      "id": 524220,
+      "name": "NieR:Automata™"
+    }
+  },
+  {
+    "id": "prince-of-persia-the-sands-of-time",
+    "title": "Prince of Persia: The Sands of Time",
+    "genre": "action",
+    "note": "Time-rewind platforming at its finest.",
+    "wikidata": {
+      "id": "Q715292",
+      "page": "Prince of Persia: The Sands of Time"
+    }
+  },
+  {
+    "id": "tomb-raider-1996-remastered",
+    "title": "Tomb Raider I–III Remastered",
+    "genre": "action",
+    "note": "The 3D adventure that launched a legend.",
+    "wikidata": {
+      "id": "Q123272433",
+      "page": "Tomb Raider I–III Remastered"
+    },
+    "steam": {
+      "id": 2478970,
+      "name": "Tomb Raider I-III Remastered Starring Lara Croft",
+      "storeRelease": true
+    },
+    "noTime": true
+  },
+  {
+    "id": "star-wars-jedi-fallen-order",
+    "title": "Star Wars Jedi: Fallen Order",
+    "genre": "action",
+    "note": "Dark-Souls-lite lightsaber action.",
+    "wikidata": {
+      "id": "Q55449345",
+      "page": "Star Wars Jedi: Fallen Order"
+    }
+  },
+  {
+    "id": "control",
+    "title": "Control",
+    "genre": "action",
+    "note": "Telekinetic action in a shifting brutalist building.",
+    "wikidata": {
+      "id": "Q54935655",
+      "page": "Control (video game)"
+    },
+    "steam": {
+      "id": 870780,
+      "name": "CONTROL Ultimate Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "ghost-of-tsushima",
+    "title": "Ghost of Tsushima",
+    "genre": "action",
+    "note": "Gorgeous samurai open world with fantastic duelling.",
+    "wikidata": {
+      "id": "Q42564798",
+      "page": "Ghost of Tsushima"
+    }
+  },
+  {
+    "id": "marvel-s-spider-man",
+    "title": "Marvel's Spider-Man",
+    "genre": "action",
+    "note": "The best web-swinging traversal ever made.",
+    "wikidata": {
+      "id": "Q25340029",
+      "page": "Marvel's Spider-Man (video game)"
+    }
+  },
+  {
+    "id": "star-wars-republic-commando",
+    "title": "Star Wars: Republic Commando",
+    "genre": "action",
+    "note": "Squad-based tactical shooter in the Star Wars galaxy.",
+    "wikidata": {
+      "id": "Q862542",
+      "page": "Star Wars: Republic Commando"
+    }
+  },
+  {
+    "id": "shadow-tactics-blades-of-the-shogun",
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "genre": "action",
+    "note": "Real-time tactics stealth in feudal Japan.",
+    "wikidata": {
+      "id": "Q28032616",
+      "page": "Shadow Tactics: Blades of the Shogun"
+    }
+  },
+  {
+    "id": "final-fantasy-x",
+    "title": "Final Fantasy X",
+    "genre": "jrpg",
+    "note": "Cinematic, emotional JRPG with the Sphere Grid.",
+    "wikidata": {
+      "id": "Q223381",
+      "page": "Final Fantasy X"
+    }
+  },
+  {
+    "id": "final-fantasy-tactics",
+    "title": "Final Fantasy Tactics",
+    "genre": "jrpg",
+    "note": "The tactical RPG gold standard.",
+    "wikidata": {
+      "id": "Q591378",
+      "page": "Final Fantasy Tactics"
+    }
+  },
+  {
+    "id": "dragon-quest-xi-s",
+    "title": "Dragon Quest XI S: Echoes of an Elusive Age",
+    "genre": "jrpg",
+    "note": "A warm, polished classic JRPG.",
+    "wikidata": {
+      "id": "Q125554306",
+      "label": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition"
+    },
+    "steam": {
+      "id": 1295510,
+      "name": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition"
+    }
+  },
+  {
+    "id": "chrono-cross",
+    "title": "Chrono Cross",
+    "genre": "jrpg",
+    "note": "Gorgeous, ambitious follow-up with a legendary soundtrack.",
+    "wikidata": {
+      "id": "Q1088142",
+      "page": "Chrono Cross"
+    }
+  },
+  {
+    "id": "xenoblade-chronicles-definitive-edition",
+    "title": "Xenoblade Chronicles: Definitive Edition",
+    "genre": "jrpg",
+    "note": "Huge open-world JRPG with a memorable story.",
+    "wikidata": {
+      "id": "Q1287714",
+      "page": "Xenoblade Chronicles (video game)"
+    },
+    "wikiScope": "Original release, Xenoblade Chronicles",
+    "noTime": true
+  },
+  {
+    "id": "earthbound",
+    "title": "EarthBound",
+    "genre": "jrpg",
+    "note": "Quirky, heartfelt SNES cult classic.",
+    "wikidata": {
+      "id": "Q2529000",
+      "page": "EarthBound"
+    }
+  },
+  {
+    "id": "suikoden-ii",
+    "title": "Suikoden II",
+    "genre": "jrpg",
+    "note": "Epic 108-character war story.",
+    "wikidata": {
+      "id": "Q3503174",
+      "page": "Suikoden II"
+    }
+  },
+  {
+    "id": "pokemon-gold-silver-heartgold-soulsilver",
+    "title": "Pokémon Gold / Silver & HeartGold / SoulSilver",
+    "genre": "jrpg",
+    "note": "Two regions and the benchmark of the series.",
+    "group": true,
+    "wikidata": {
+      "id": "Q837346",
+      "page": "Pokémon Gold and Silver"
+    }
+  },
+  {
+    "id": "shin-megami-tensei-iii-nocturne",
+    "title": "Shin Megami Tensei III: Nocturne",
+    "genre": "jrpg",
+    "note": "Brutal, stylish demon-collecting classic.",
+    "wikidata": {
+      "id": "Q1067771",
+      "page": "Shin Megami Tensei III: Nocturne"
+    }
+  },
+  {
+    "id": "valkyria-chronicles",
+    "title": "Valkyria Chronicles",
+    "genre": "jrpg",
+    "note": "Beautiful watercolor tactical-action hybrid.",
+    "wikidata": {
+      "id": "Q1154150",
+      "page": "Valkyria Chronicles (video game)"
+    }
+  },
+  {
+    "id": "vagrant-story",
+    "title": "Vagrant Story",
+    "genre": "jrpg",
+    "note": "Dark, stylish dungeon RPG with a unique combat system.",
+    "wikidata": {
+      "id": "Q1536626",
+      "page": "Vagrant Story"
+    }
+  },
+  {
+    "id": "terraria",
+    "title": "Terraria",
+    "genre": "simulation",
+    "note": "Deep 2D sandbox with endless content.",
+    "wikidata": {
+      "id": "Q332697",
+      "page": "Terraria"
+    }
+  },
+  {
+    "id": "valheim",
+    "title": "Valheim",
+    "genre": "simulation",
+    "note": "Viking survival and co-op exploration.",
+    "wikidata": {
+      "id": "Q105100327",
+      "page": "Valheim"
+    }
+  },
+  {
+    "id": "subnautica",
+    "title": "Subnautica",
+    "genre": "simulation",
+    "note": "Ocean survival with unmatched atmosphere.",
+    "wikidata": {
+      "id": "Q21039915",
+      "page": "Subnautica"
+    }
+  },
+  {
+    "id": "project-zomboid",
+    "title": "Project Zomboid",
+    "genre": "simulation",
+    "note": "The deepest zombie survival sim.",
+    "wikidata": {
+      "id": "Q3603390",
+      "page": "Project Zomboid"
+    }
+  },
+  {
+    "id": "satisfactory",
+    "title": "Satisfactory",
+    "genre": "simulation",
+    "note": "First-person factory building.",
+    "wikidata": {
+      "id": "Q62049495",
+      "page": "Satisfactory"
+    }
+  },
+  {
+    "id": "factorio",
+    "title": "Factorio",
+    "genre": "simulation",
+    "note": "The factory-automation classic.",
+    "wikidata": {
+      "id": "Q16972008",
+      "page": "Factorio"
+    }
+  },
+  {
+    "id": "rimworld",
+    "title": "RimWorld",
+    "genre": "simulation",
+    "note": "A colony-story generator.",
+    "wikidata": {
+      "id": "Q19581568",
+      "page": "RimWorld"
+    }
+  },
+  {
+    "id": "dwarf-fortress",
+    "title": "Dwarf Fortress",
+    "genre": "simulation",
+    "note": "The deepest simulation ever made.",
+    "wikidata": {
+      "id": "Q248810",
+      "page": "Dwarf Fortress"
+    },
+    "steam": {
+      "id": 975370,
+      "name": "Dwarf Fortress",
+      "scope": true
+    }
+  },
+  {
+    "id": "cities-skylines",
+    "title": "Cities: Skylines",
+    "genre": "simulation",
+    "note": "The modern city builder.",
+    "wikidata": {
+      "id": "Q18149274",
+      "page": "Cities: Skylines"
+    }
+  },
+  {
+    "id": "simcity-2000",
+    "title": "SimCity 2000",
+    "genre": "simulation",
+    "note": "Classic city-building.",
+    "wikidata": {
+      "id": "Q1767176",
+      "page": "SimCity 2000"
+    }
+  },
+  {
+    "id": "the-sims-2",
+    "title": "The Sims 2",
+    "genre": "simulation",
+    "note": "Life-sim at its most charming.",
+    "wikidata": {
+      "id": "Q182771",
+      "page": "The Sims 2"
+    },
+    "steam": {
+      "id": 3314070,
+      "name": "The Sims™ 2 Legacy Collection",
+      "scope": true
+    }
+  },
+  {
+    "id": "openttd-transport-tycoon-deluxe",
+    "title": "OpenTTD",
+    "genre": "simulation",
+    "note": "The ultimate logistics sandbox.",
+    "wikidata": {
+      "id": "Q725120",
+      "page": "OpenTTD"
+    },
+    "noTime": true
+  },
+  {
+    "id": "rollercoaster-tycoon-2",
+    "title": "RollerCoaster Tycoon 2",
+    "genre": "simulation",
+    "note": "Theme-park management classic.",
+    "wikidata": {
+      "id": "Q928874",
+      "page": "RollerCoaster Tycoon 2"
+    },
+    "steam": {
+      "id": 285330,
+      "name": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
+      "scope": true
+    }
+  },
+  {
+    "id": "anno-1800",
+    "title": "Anno 1800",
+    "genre": "simulation",
+    "note": "Gorgeous, deep city-builder.",
+    "wikidata": {
+      "id": "Q52432849",
+      "page": "Anno 1800"
+    }
+  },
+  {
+    "id": "frostpunk",
+    "title": "Frostpunk",
+    "genre": "simulation",
+    "note": "Survival city-builder with brutal decisions.",
+    "wikidata": {
+      "id": "Q50356175",
+      "page": "Frostpunk"
+    }
+  },
+  {
+    "id": "kenshi",
+    "title": "Kenshi",
+    "genre": "simulation",
+    "note": "Open-ended, sandbox RPG with endless freedom.",
+    "wikidata": {
+      "id": "Q60770258",
+      "page": "Kenshi (video game)"
+    }
+  },
+  {
+    "id": "the-long-dark",
+    "title": "The Long Dark",
+    "genre": "simulation",
+    "note": "Quiet, brutal wilderness survival.",
+    "wikidata": {
+      "id": "Q18085691",
+      "page": "The Long Dark"
+    }
+  },
+  {
+    "id": "euro-truck-simulator-2",
+    "title": "Euro Truck Simulator 2",
+    "genre": "simulation",
+    "note": "Weirdly relaxing and endlessly moddable.",
+    "wikidata": {
+      "id": "Q2632206",
+      "page": "Euro Truck Simulator 2"
+    },
+    "noTime": true
+  },
+  {
+    "id": "freelancer",
+    "title": "Freelancer",
+    "genre": "space",
+    "note": "Space-action adventure with a classic feel.",
+    "wikidata": {
+      "id": "Q937066",
+      "page": "Freelancer (video game)"
+    }
+  },
+  {
+    "id": "freespace-2",
+    "title": "Freespace 2",
+    "genre": "space",
+    "note": "The best space dogfighter and campaign. Source-code-project updated.",
+    "wikidata": {
+      "id": "Q1354428",
+      "page": "FreeSpace 2"
+    }
+  },
+  {
+    "id": "star-wars-tie-fighter",
+    "title": "Star Wars: TIE Fighter",
+    "genre": "space",
+    "note": "Imperial-side space combat classic.",
+    "wikidata": {
+      "id": "Q55312",
+      "page": "Star Wars: TIE Fighter"
+    },
+    "steam": {
+      "id": 355250,
+      "name": "STAR WARS™: TIE Fighter Special Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "kerbal-space-program",
+    "title": "Kerbal Space Program",
+    "genre": "space",
+    "note": "Spaceflight physics as a delightful sandbox.",
+    "wikidata": {
+      "id": "Q1471545",
+      "page": "Kerbal Space Program"
+    }
+  },
+  {
+    "id": "microsoft-flight-simulator-2020",
+    "title": "Microsoft Flight Simulator (2020)",
+    "genre": "space",
+    "note": "The whole planet in stunning detail.",
+    "wikidata": {
+      "id": "Q69523972",
+      "page": "Microsoft Flight Simulator (2020 video game)"
+    },
+    "noTime": true,
+    "steam": {
+      "id": 1250410,
+      "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "dcs-world",
+    "title": "DCS World",
+    "genre": "space",
+    "note": "The most detailed combat flight sim.",
+    "wikidata": {
+      "id": "Q684607",
+      "page": "Digital Combat Simulator"
+    },
+    "noTime": true,
+    "steam": {
+      "id": 223750,
+      "name": "DCS World Steam Edition",
+      "scope": true
+    }
+  },
+  {
+    "id": "no-man-s-sky",
+    "title": "No Man's Sky",
+    "genre": "space",
+    "note": "Transformed by years of free updates.",
+    "wikidata": {
+      "id": "Q15297043",
+      "page": "No Man's Sky"
+    }
+  },
+  {
+    "id": "starsector",
+    "title": "Starsector",
+    "genre": "space",
+    "note": "Top-down space trading and fleet combat.",
+    "wikidata": {
+      "id": "Q96406433",
+      "page": "Starsector"
+    }
+  },
+  {
+    "id": "the-secret-of-monkey-island-monkey-island-2",
+    "title": "The Secret of Monkey Island / Monkey Island 2",
+    "genre": "adventure",
+    "note": "The gold standard of adventure-game humor.",
+    "group": true,
+    "wikidata": {
+      "id": "Q179247",
+      "page": "The Secret of Monkey Island"
+    }
+  },
+  {
+    "id": "day-of-the-tentacle",
+    "title": "Day of the Tentacle",
+    "genre": "adventure",
+    "note": "Time-travel cartoon puzzle classic.",
+    "wikidata": {
+      "id": "Q845645",
+      "page": "Day of the Tentacle"
+    },
+    "steam": {
+      "id": 388210,
+      "name": "Day of the Tentacle Remastered",
+      "scope": true
+    }
+  },
+  {
+    "id": "indiana-jones-and-the-fate-of-atlantis",
+    "title": "Indiana Jones and the Fate of Atlantis",
+    "genre": "adventure",
+    "note": "Best Indy game with multiple paths.",
+    "wikidata": {
+      "id": "Q74401",
+      "page": "Indiana Jones and the Fate of Atlantis"
+    }
+  },
+  {
+    "id": "full-throttle",
+    "title": "Full Throttle",
+    "genre": "adventure",
+    "note": "Biker-noir adventure.",
+    "wikidata": {
+      "id": "Q847471",
+      "page": "Full Throttle (1995 video game)"
+    }
+  },
+  {
+    "id": "sam-max-hit-the-road",
+    "title": "Sam & Max Hit the Road",
+    "genre": "adventure",
+    "note": "Madcap comic-strip adventure.",
+    "wikidata": {
+      "id": "Q1430706",
+      "page": "Sam & Max Hit the Road"
+    }
+  },
+  {
+    "id": "myst-riven",
+    "title": "Myst / Riven",
+    "genre": "adventure",
+    "note": "Atmospheric puzzle-adventure gold.",
+    "group": true,
+    "wikidata": {
+      "id": "Q6497116",
+      "page": "Myst"
+    }
+  },
+  {
+    "id": "broken-sword-shadow-of-the-templars",
+    "title": "Broken Sword: Shadow of the Templars",
+    "genre": "adventure",
+    "note": "Conspiracy-thriller adventure.",
+    "wikidata": {
+      "id": "Q2291123",
+      "page": "Broken Sword: The Shadow of the Templars"
+    }
+  },
+  {
+    "id": "beneath-a-steel-sky",
+    "title": "Beneath a Steel Sky",
+    "genre": "adventure",
+    "note": "Dystopian cyberpunk adventure (freeware).",
+    "wikidata": {
+      "id": "Q816823",
+      "page": "Beneath a Steel Sky"
+    },
+    "steam": {
+      "id": 1368340,
+      "name": "Beneath a Steel Sky (1994)"
+    }
+  },
+  {
+    "id": "machinarium",
+    "title": "Machinarium",
+    "genre": "adventure",
+    "note": "Hand-drawn robot puzzle adventure.",
+    "wikidata": {
+      "id": "Q856950",
+      "page": "Machinarium"
+    }
+  },
+  {
+    "id": "thimbleweed-park",
+    "title": "Thimbleweed Park",
+    "genre": "adventure",
+    "note": "Modern love-letter to LucasArts adventures.",
+    "wikidata": {
+      "id": "Q18558295",
+      "page": "Thimbleweed Park"
+    }
+  },
+  {
+    "id": "dead-cells",
+    "title": "Dead Cells",
+    "genre": "indie",
+    "note": "Fast, fluid roguelite action.",
+    "wikidata": {
+      "id": "Q30639210",
+      "page": "Dead Cells"
+    }
+  },
+  {
+    "id": "slay-the-spire",
+    "title": "Slay the Spire",
+    "genre": "indie",
+    "note": "Roguelike deck-builder that launched a genre.",
+    "wikidata": {
+      "id": "Q48078440",
+      "page": "Slay the Spire"
+    }
+  },
+  {
+    "id": "into-the-breach",
+    "title": "Into the Breach",
+    "genre": "indie",
+    "note": "Puzzle-like tactical mech combat.",
+    "wikidata": {
+      "id": "Q30591391",
+      "page": "Into the Breach"
+    }
+  },
+  {
+    "id": "the-binding-of-isaac-rebirth",
+    "title": "The Binding of Isaac: Rebirth",
+    "genre": "indie",
+    "note": "Twin-stick roguelike with endless unlocks.",
+    "wikidata": {
+      "id": "Q16267631",
+      "page": "The Binding of Isaac: Rebirth"
+    }
+  },
+  {
+    "id": "spelunky",
+    "title": "Spelunky",
+    "genre": "indie",
+    "note": "Perfect platform-roguelike.",
+    "wikidata": {
+      "id": "Q2700296",
+      "page": "Spelunky"
+    }
+  },
+  {
+    "id": "vampire-survivors",
+    "title": "Vampire Survivors",
+    "genre": "indie",
+    "note": "Addictive minimalist horde survival.",
+    "wikidata": {
+      "id": "Q110726215",
+      "page": "Vampire Survivors"
+    }
+  },
+  {
+    "id": "balatro",
+    "title": "Balatro",
+    "genre": "indie",
+    "note": "Poker-based roguelike deckbuilder.",
+    "wikidata": {
+      "id": "Q124357469",
+      "page": "Balatro"
+    }
+  },
+  {
+    "id": "hotline-miami",
+    "title": "Hotline Miami",
+    "genre": "indie",
+    "note": "Brutal, stylish top-down shooter.",
+    "wikidata": {
+      "id": "Q3389836",
+      "page": "Hotline Miami"
+    }
+  },
+  {
+    "id": "superhot",
+    "title": "Superhot",
+    "genre": "indie",
+    "note": "Time moves when you move.",
+    "wikidata": {
+      "id": "Q16267745",
+      "page": "Superhot"
+    }
+  },
+  {
+    "id": "darkest-dungeon",
+    "title": "Darkest Dungeon",
+    "genre": "indie",
+    "note": "Stress-driven gothic party management.",
+    "wikidata": {
+      "id": "Q16259390",
+      "page": "Darkest Dungeon"
+    }
+  },
+  {
+    "id": "risk-of-rain-2",
+    "title": "Risk of Rain 2",
+    "genre": "indie",
+    "note": "Co-op 3D roguelike with crazy item synergies.",
+    "wikidata": {
+      "id": "Q62569141",
+      "page": "Risk of Rain 2"
+    }
+  },
+  {
+    "id": "ftl-faster-than-light",
+    "title": "FTL: Faster Than Light",
+    "genre": "indie",
+    "note": "Starship-crew roguelike with great tension.",
+    "wikidata": {
+      "id": "Q4308783",
+      "page": "FTL: Faster Than Light"
+    }
+  },
+  {
+    "id": "noita",
+    "title": "Noita",
+    "genre": "indie",
+    "note": "Every pixel is simulated.",
+    "wikidata": {
+      "id": "Q68680176",
+      "page": "Noita (video game)"
+    }
+  },
+  {
+    "id": "enter-the-gungeon",
+    "title": "Enter the Gungeon",
+    "genre": "indie",
+    "note": "Bullet-hell roguelike with a ton of guns.",
+    "wikidata": {
+      "id": "Q23759338",
+      "page": "Enter the Gungeon"
+    }
+  },
+  {
+    "id": "cave-story",
+    "title": "Cave Story",
+    "genre": "indie",
+    "note": "Landmark freeware metroidvania.",
+    "wikidata": {
+      "id": "Q1051853",
+      "page": "Cave Story"
+    }
+  },
+  {
+    "id": "super-mario-bros-3",
+    "title": "Super Mario Bros. 3",
+    "genre": "retro",
+    "note": "Peak 8-bit platforming.",
+    "wikidata": {
+      "id": "Q639619",
+      "page": "Super Mario Bros. 3"
+    }
+  },
+  {
+    "id": "sonic-the-hedgehog-3-knuckles",
+    "title": "Sonic the Hedgehog 3 & Knuckles",
+    "genre": "retro",
+    "note": "Peak Genesis platformer.",
+    "wikidata": {
+      "id": "Q856562",
+      "page": "Sonic the Hedgehog 3"
+    },
+    "wikiScope": "Sonic the Hedgehog 3 standalone",
+    "noTime": true
+  },
+  {
+    "id": "streets-of-rage-2",
+    "title": "Streets of Rage 2",
+    "genre": "retro",
+    "note": "Beat-'em-up with a legendary soundtrack.",
+    "wikidata": {
+      "id": "Q2569030",
+      "page": "Streets of Rage 2"
+    }
+  },
+  {
+    "id": "mega-man-2",
+    "title": "Mega Man 2",
+    "genre": "retro",
+    "note": "Perfect NES run-and-gun platformer.",
+    "wikidata": {
+      "id": "Q2014882",
+      "page": "Mega Man 2"
+    }
+  },
+  {
+    "id": "mega-man-x",
+    "title": "Mega Man X",
+    "genre": "retro",
+    "note": "Fast, tight 16-bit evolution.",
+    "wikidata": {
+      "id": "Q1196400",
+      "page": "Mega Man X (video game)"
+    }
+  },
+  {
+    "id": "castlevania-iii-rondo-of-blood-aria-of-sorrow",
+    "title": "Castlevania III / Rondo of Blood / Aria of Sorrow",
+    "genre": "retro",
+    "note": "The best classic Castlevania entries.",
+    "group": true,
+    "wikidata": {
+      "id": "Q2321818",
+      "page": "Castlevania III: Dracula's Curse"
+    }
+  },
+  {
+    "id": "contra-iii-the-alien-wars",
+    "title": "Contra III: The Alien Wars",
+    "genre": "retro",
+    "note": "Run-and-gun spectacle.",
+    "wikidata": {
+      "id": "Q1368099",
+      "page": "Contra III: The Alien Wars"
+    }
+  },
+  {
+    "id": "metal-slug-3",
+    "title": "Metal Slug 3",
+    "genre": "retro",
+    "note": "Arcade sprite-art masterpiece.",
+    "wikidata": {
+      "id": "Q1334705",
+      "page": "Metal Slug 3"
+    }
+  },
+  {
+    "id": "ikaruga",
+    "title": "Ikaruga",
+    "genre": "retro",
+    "note": "Polarity-switching shmup classic.",
+    "wikidata": {
+      "id": "Q1658068",
+      "page": "Ikaruga"
+    }
+  },
+  {
+    "id": "gunstar-heroes",
+    "title": "Gunstar Heroes",
+    "genre": "retro",
+    "note": "Frantic Genesis run-and-gun.",
+    "wikidata": {
+      "id": "Q1069752",
+      "page": "Gunstar Heroes"
+    }
+  },
+  {
+    "id": "r-type-gradius-iii",
+    "title": "R-Type / Gradius III",
+    "genre": "retro",
+    "note": "Classic horizontal shmups.",
+    "group": true,
+    "wikidata": {
+      "id": "Q55673",
+      "page": "R-Type"
+    }
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "genre": "retro",
+    "note": "Rotate and stack falling pieces to clear lines. This catalogue entry covers the game’s many releases.",
+    "group": true,
+    "wikidata": {
+      "id": "Q71910",
+      "page": "Tetris"
+    }
+  },
+  {
+    "id": "donkey-kong-country-2",
+    "title": "Donkey Kong Country 2",
+    "genre": "retro",
+    "note": "SNES platforming at its best.",
+    "wikidata": {
+      "id": "Q1072051",
+      "page": "Donkey Kong Country 2"
+    }
+  },
+  {
+    "id": "banjo-kazooie",
+    "title": "Banjo-Kazooie",
+    "genre": "retro",
+    "note": "N64 collect-a-thon charm.",
+    "wikidata": {
+      "id": "Q129000",
+      "page": "Banjo-Kazooie (video game)"
+    }
+  },
+  {
+    "id": "star-fox-64",
+    "title": "Star Fox 64",
+    "genre": "retro",
+    "note": "Arcade rail shooter with great branching.",
+    "wikidata": {
+      "id": "Q1141963",
+      "page": "Star Fox 64"
+    }
+  },
+  {
+    "id": "advance-wars",
+    "title": "Advance Wars",
+    "genre": "retro",
+    "note": "The tactical-wargame classic.",
+    "wikidata": {
+      "id": "Q953229",
+      "page": "Advance Wars"
+    }
+  },
+  {
+    "id": "the-legend-of-zelda-link-s-awakening",
+    "title": "The Legend of Zelda: Link's Awakening",
+    "genre": "retro",
+    "note": "Dreamlike handheld Zelda.",
+    "wikidata": {
+      "id": "Q1060323",
+      "page": "The Legend of Zelda: Link's Awakening"
+    }
+  }
+]
